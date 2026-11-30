@@ -1,0 +1,7 @@
+failure_type,total_questions,avg_models_correct,all_models_failed
+conceptual_chemistry,1,1.0,0
+graph_or_diagram,8,0.5,6
+molecular_structure,6,0.8333333333333334,3
+numerical_reasoning,1,2.0,0
+other,3,1.3333333333333333,0
+stereochemistry,3,0.6666666666666666,1

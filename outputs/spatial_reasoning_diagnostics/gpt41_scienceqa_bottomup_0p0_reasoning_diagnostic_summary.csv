@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_reflections,benchmark_time_sec,avg_latency_sec
+GPT-4.1,scienceqa,bottomup,0.0,bottomup_0p0,94,84,0.8936170212765957,89.36170212765957,10,226.4719810821116,2.0955126207876713

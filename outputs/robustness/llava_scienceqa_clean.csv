@@ -1,0 +1,1350 @@
+idx,model,dataset,perturbation,ground_truth,prediction,correct,raw_output,latency_sec,output_tokens_est,tokens_per_sec_est,question,choices
+0,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. carbon tetrachloride
+B. acetaldehyde
+C. bromine
+
+Output only the correct option letter.
+ [/INST] A ",1.024164317175746,3,2.9292174602146406,Look at the models of molecules below. Select the elementary substance.,carbon tetrachloride | acetaldehyde | bromine
+1,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2716117352247238,3,11.045178138263744,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+2,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.3100057076662779,3,9.677241179151157,"Complete the statement.
+Hydrogen is ().",an elementary substance | a compound
+3,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethane is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.26869775727391243,3,11.164961071639233,"Complete the statement.
+Ethane is ().",an elementary substance | a compound
+4,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2729571871459484,3,10.990734596029961,Which solution has a higher concentration of pink particles?,neither; their concentrations are the same | Solution B | Solution A
+5,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.27132575772702694,3,11.056819762089134,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+6,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Beryllium is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.28824713081121445,3,10.407735860395537,"Complete the statement.
+Beryllium is ().",an elementary substance | a compound
+7,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.2728415075689554,3,10.995394457134818,Which solution has a higher concentration of green particles?,Solution A | neither; their concentrations are the same | Solution B
+8,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. acetaldehyde
+B. hydrazine
+C. ozone
+
+Output only the correct option letter.
+ [/INST] B ",0.2929440140724182,3,10.240864656337967,Look at the models of molecules below. Select the elementary substance.,acetaldehyde | hydrazine | ozone
+9,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. cyclopropane
+B. chloroform
+C. nitrogen
+
+Output only the correct option letter.
+ [/INST] C ",0.29431978054344654,3,10.192994825086688,Look at the models of molecules below. Select the elementary substance.,cyclopropane | chloroform | nitrogen
+10,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.268568966537714,3,11.170315165876481,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution A | Solution B
+11,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.26860204711556435,3,11.168939448586066,Which solution has a higher concentration of green particles?,Solution A | neither; their concentrations are the same | Solution B
+12,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. fluoromethanol
+B. tetraphosphorus
+C. methane
+
+Output only the correct option letter.
+ [/INST] C ",0.2964515369385481,3,10.119697914137902,Look at the models of molecules below. Select the elementary substance.,fluoromethanol | tetraphosphorus | methane
+13,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+ [/INST] B ",0.3679075241088867,3,8.154223013694368,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the right than to the left | to the left than to the right
+14,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2730883415788412,3,10.98545614454176,Which solution has a higher concentration of blue particles?,Solution B | Solution A | neither; their concentrations are the same
+15,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2688623946160078,3,11.15812423036934,Which solution has a higher concentration of purple particles?,Solution B | Solution A | neither; their concentrations are the same
+16,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2722049914300442,3,11.021105763855878,Which solution has a higher concentration of yellow particles?,neither; their concentrations are the same | Solution B | Solution A
+17,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2682863846421242,3,11.182080685912542,Which solution has a higher concentration of pink particles?,Solution B | neither; their concentrations are the same | Solution A
+18,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2731300722807646,3,10.983777710555959,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+19,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. carbon tetrachloride
+B. nitrogen
+C. fluoromethanol
+
+Output only the correct option letter.
+ [/INST] B ",0.2958019357174635,3,10.141921460802958,Look at the models of molecules below. Select the elementary substance.,carbon tetrachloride | nitrogen | fluoromethanol
+20,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. silane
+B. nitrogen
+C. ethane
+
+Output only the correct option letter.
+ [/INST] A ",0.292329179123044,3,10.262403530840391,Look at the models of molecules below. Select the elementary substance.,silane | nitrogen | ethane
+21,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2709965202957392,3,11.070252845778583,Which solution has a higher concentration of blue particles?,Solution B | neither; their concentrations are the same | Solution A
+22,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.26771107129752636,3,11.206111071386683,Which solution has a higher concentration of yellow particles?,Solution A | Solution B | neither; their concentrations are the same
+23,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",0.36042884923517704,3,8.32341807922962,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+24,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.2736014164984226,3,10.96485551279043,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution A | Solution B
+25,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Silicon carbide is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] A ",0.38052731938660145,3,7.883796634722336,"Complete the statement.
+Silicon carbide is ().",a compound | an elementary substance
+26,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.27039541117846966,3,11.094862841514361,Which solution has a higher concentration of pink particles?,Solution B | Solution A | neither; their concentrations are the same
+27,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. propane
+B. hydrazine
+C. iodine
+
+Output only the correct option letter.
+ [/INST] C ",0.29695213958621025,3,10.102638102491426,Look at the models of molecules below. Select the elementary substance.,propane | hydrazine | iodine
+28,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",0.36133329197764397,3,8.302583976086025,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+29,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2712543848901987,3,11.059729048119802,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+30,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. He2O2
+B. HO3
+C. H2O2
+D. CH2O2
+
+Output only the correct option letter.
+ [/INST] C ",0.2917683534324169,3,10.282129520585233,Select the chemical formula for this molecule.,He2O2 | HO3 | H2O2 | CH2O2
+31,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethane is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.2957045044749975,3,10.145263107595497,"Complete the statement.
+Ethane is ().",an elementary substance | a compound
+32,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. oxygen
+B. fluoromethane
+C. carbon tetrachloride
+
+Output only the correct option letter.
+ [/INST] C ",0.2926575541496277,3,10.250888649421922,Look at the models of molecules below. Select the elementary substance.,oxygen | fluoromethane | carbon tetrachloride
+33,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethanol is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.2802585419267416,3,10.704401654898309,"Complete the statement.
+Ethanol is ().",an elementary substance | a compound
+34,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. BF3
+B. BFe3
+C. HB3F
+D. B2F3
+
+Output only the correct option letter.
+ [/INST] C ",0.2500539943575859,3,11.997408830470013,Select the chemical formula for this molecule.,BF3 | BFe3 | HB3F | B2F3
+35,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+ [/INST] B ",0.364070737734437,3,8.240156895521444,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the right than to the left | to the left than to the right
+36,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2687668576836586,3,11.162090541427661,Which solution has a higher concentration of purple particles?,neither; their concentrations are the same | Solution B | Solution A
+37,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",0.3620266243815422,3,8.286683348565768,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+38,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.27214284613728523,3,11.023622493044037,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution A | Solution B
+39,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] B ",0.27000889368355274,3,11.110745127958506,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution B | Solution A
+40,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Nickel is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.3652542941272259,3,8.21345579842803,"Complete the statement.
+Nickel is ().",an elementary substance | a compound
+41,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen fluoride is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.30336594581604004,3,9.88904668231677,"Complete the statement.
+Hydrogen fluoride is ().",an elementary substance | a compound
+42,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",0.36025738157331944,3,8.32737968309871,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+43,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which of the following statements is true?
+
+Options:
+A. A flavorant might be both found in nature and made in a chemical factory.
+B. A substance's chemical structure depends only on the number and types of atoms in each molecule of the substance.
+
+Output only the correct option letter.
+ [/INST] A ",0.26837723329663277,3,11.178295428227145,Which of the following statements is true?,A flavorant might be both found in nature and made in a chemical factory. | A substance's chemical structure depends only on the number and types of atoms in each molecule of the substance.
+44,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Iodine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.26554701291024685,3,11.29743455639616,"Complete the statement.
+Iodine is ().",an elementary substance | a compound
+45,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.27051339112222195,3,11.090024000492292,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+46,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.2677914220839739,3,11.202748679004594,Which solution has a higher concentration of yellow particles?,Solution A | neither; their concentrations are the same | Solution B
+47,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. tetraphosphorus
+B. fluoromethane
+C. chloromethane
+
+Output only the correct option letter.
+ [/INST] C ",0.2954080756753683,3,10.155443425645474,Look at the models of molecules below. Select the elementary substance.,tetraphosphorus | fluoromethane | chloromethane
+48,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. bromine
+B. hydrazine
+C. trichlorofluoromethane
+
+Output only the correct option letter.
+ [/INST] B ",0.29285805113613605,3,10.243870668269386,Look at the models of molecules below. Select the elementary substance.,bromine | hydrazine | trichlorofluoromethane
+49,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.2684964668005705,3,11.173331387739609,Which solution has a higher concentration of pink particles?,neither; their concentrations are the same | Solution A | Solution B
+50,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Potassium bromide is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.38207568041980267,3,7.851847562513724,"Complete the statement.
+Potassium bromide is ().",an elementary substance | a compound
+51,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Chloroform is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] A ",0.2705488372594118,3,11.088571033567199,"Complete the statement.
+Chloroform is ().",a compound | an elementary substance
+52,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2709576953202486,3,11.071839079728882,Which solution has a higher concentration of purple particles?,Solution B | neither; their concentrations are the same | Solution A
+53,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+ [/INST] B ",0.35935077629983425,3,8.348388810761513,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the right than to the left | to the left than to the right
+54,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.27089424803853035,3,11.074432261748496,Which solution has a higher concentration of yellow particles?,neither; their concentrations are the same | Solution A | Solution B
+55,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] A ",0.27108841203153133,3,11.066500325550834,Which solution has a higher concentration of yellow particles?,Solution A | Solution B | neither; their concentrations are the same
+56,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2706872057169676,3,11.082902836334352,Which solution has a higher concentration of purple particles?,neither; their concentrations are the same | Solution B | Solution A
+57,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.2693595886230469,3,11.137528147172537,Which solution has a higher concentration of yellow particles?,Solution A | neither; their concentrations are the same | Solution B
+58,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.26953424140810966,3,11.130311252207887,Which solution has a higher concentration of yellow particles?,Solution B | neither; their concentrations are the same | Solution A
+59,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. bromomethane
+B. trichlorofluoromethane
+C. tetraphosphorus
+
+Output only the correct option letter.
+ [/INST] A ",0.2937100548297167,3,10.214154914578257,Look at the models of molecules below. Select the elementary substance.,bromomethane | trichlorofluoromethane | tetraphosphorus
+60,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2695919871330261,3,11.127927175816598,Which solution has a higher concentration of yellow particles?,Solution B | Solution A | neither; their concentrations are the same
+61,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Phosphine is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] B ",0.2942825723439455,3,10.194283596562157,"Complete the statement.
+Phosphine is ().",a compound | an elementary substance
+62,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.26958553679287434,3,11.128193432368498,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+63,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.27334739081561565,3,10.975045311567019,Which solution has a higher concentration of green particles?,Solution A | neither; their concentrations are the same | Solution B
+64,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",0.3603565040975809,3,8.325089087854039,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+65,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2709660716354847,3,11.071496818375586,Which solution has a higher concentration of pink particles?,Solution A | Solution B | neither; their concentrations are the same
+66,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen peroxide is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] A ",0.29247046262025833,3,10.257446078906025,"Complete the statement.
+Hydrogen peroxide is ().",a compound | an elementary substance
+67,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. PCl5N
+B. PCl5
+C. P2Cl6
+D. Cl6
+
+Output only the correct option letter.
+ [/INST] A ",0.2622136753052473,3,11.441050877715092,Select the chemical formula for this molecule.,PCl5N | PCl5 | P2Cl6 | Cl6
+68,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",0.3643164522945881,3,8.234599291646003,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+69,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.27099682949483395,3,11.070240214958638,Which solution has a higher concentration of blue particles?,Solution A | Solution B | neither; their concentrations are the same
+70,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.27072429843246937,3,11.081384335910775,Which solution has a higher concentration of blue particles?,Solution B | neither; their concentrations are the same | Solution A
+71,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrazine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.2735726311802864,3,10.966009235123295,"Complete the statement.
+Hydrazine is ().",an elementary substance | a compound
+72,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. oxygen
+B. bromomethane
+C. methane
+
+Output only the correct option letter.
+ [/INST] C ",0.29284770227968693,3,10.244232673319123,Look at the models of molecules below. Select the elementary substance.,oxygen | bromomethane | methane
+73,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.2704158388078213,3,11.094024718470857,Which solution has a higher concentration of purple particles?,Solution A | neither; their concentrations are the same | Solution B
+74,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Iodine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.24171528778970242,3,12.411296064194605,"Complete the statement.
+Iodine is ().",an elementary substance | a compound
+75,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2729479782283306,3,10.991105409435912,Which solution has a higher concentration of pink particles?,Solution A | Solution B | neither; their concentrations are the same
+76,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2727079465985298,3,11.000779542432934,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+77,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2687354478985071,3,11.16339516598869,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+78,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Oxygen is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.24368013255298138,3,12.311221142937184,"Complete the statement.
+Oxygen is ().",an elementary substance | a compound
+79,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Gold is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.36274144798517227,3,8.270353489140371,"Complete the statement.
+Gold is ().",an elementary substance | a compound
+80,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Silver is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.3627028688788414,3,8.271233170207239,"Complete the statement.
+Silver is ().",an elementary substance | a compound
+81,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. H3S2
+B. He2S2
+C. H2S
+D. H2SN
+
+Output only the correct option letter.
+ [/INST] C ",0.2758476920425892,3,10.875566794797829,Select the chemical formula for this molecule.,H3S2 | He2S2 | H2S | H2SN
+82,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Magnesium is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",0.29792557656764984,3,10.069628913913643,"Complete the statement.
+Magnesium is ().",an elementary substance | a compound
+83,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.26970011182129383,3,11.123465910862626,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+84,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] B ",0.27033492736518383,3,11.097345168230627,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution B | Solution A
+85,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.27079868502914906,3,11.078340353377554,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+86,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",0.2718256674706936,3,11.03648536179329,Which solution has a higher concentration of green particles?,Solution B | Solution A | neither; their concentrations are the same
+87,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.2700570225715637,3,11.108764998714356,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution B | Solution A
+88,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. acetaldehyde
+B. chloroform
+C. oxygen
+
+Output only the correct option letter.
+ [/INST] C ",0.2943925764411688,3,10.190474353212904,Look at the models of molecules below. Select the elementary substance.,acetaldehyde | chloroform | oxygen
+89,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Carbon tetrachloride is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.26664556004107,3,11.250890506250792,"Complete the statement.
+Carbon tetrachloride is ().",an elementary substance | a compound
+90,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",0.270130280405283,3,11.105752363263488,Which solution has a higher concentration of green particles?,neither; their concentrations are the same | Solution A | Solution B
+91,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,C,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. fluoromethanol
+B. dichloromethane
+C. chlorine
+
+Output only the correct option letter.
+ [/INST] B ",0.2964023444801569,3,10.121377431280202,Look at the models of molecules below. Select the elementary substance.,fluoromethanol | dichloromethane | chlorine
+92,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,B,A,False,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Calcium oxide is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",0.3831949830055237,3,7.828912519861346,"Complete the statement.
+Calcium oxide is ().",an elementary substance | a compound
+93,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,clean,A,A,True,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",0.26942072808742523,3,11.135000715410879,Which solution has a higher concentration of blue particles?,Solution B | neither; their concentrations are the same | Solution A

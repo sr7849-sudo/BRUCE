@@ -1,0 +1,7 @@
+model,failure_type,count,percentage
+gpt41_mathvista,algebraic_reasoning_failure,7,7.000000000000001
+gpt41_mathvista,arithmetic_computation_error,2,2.0
+gpt41_mathvista,geometric_reasoning_failure,58,57.99999999999999
+gpt41_mathvista,logical_reasoning_failure,5,5.0
+gpt41_mathvista,statistical_reasoning_failure,7,7.000000000000001
+gpt41_mathvista,visual_grounding_failure,21,21.0

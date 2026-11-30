@@ -1,0 +1,4 @@
+model,failure_type,count,percentage
+internvl_mmjee,chemistry_concept_error,32,82.05128205128204
+internvl_mmjee,distractor_confusion,1,2.564102564102564
+internvl_mmjee,molecular_structure_reasoning,6,15.384615384615385

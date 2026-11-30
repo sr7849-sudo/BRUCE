@@ -1,0 +1,47 @@
+idx,question_id,model,dataset,perturbation,question_type,ground_truth,prediction,correct,latency_sec,raw_output,input_tokens,output_tokens,total_tokens
+0,2019_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page12,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,C,A,False,2.4724704064428806,Answer: A,805,4,809
+1,2019_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,B,True,1.4266210198402405,(B) I > II > III > IV,465,10,475
+2,2019_P1_English_Chemistry_MCQ-Multiple_q8_MCQ-Multiple_page17,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,BD,False,1.104405239224434,BD,813,2,815
+3,2019_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page15,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AC,AC,True,0.9117474928498268,AC,473,2,475
+4,2019_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page16,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AB,AC,False,2.257643908262253,AC,813,2,815
+5,2019_P2_English_Chemistry_MCQ-Multiple_q7_MCQ-Multiple_page17,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,BC,False,1.6564158201217651,BC,813,2,815
+6,2020_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,B,True,1.016885507851839,B,465,2,467
+7,2020_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,C,C,True,1.8702150359749794,Answer: (C) R and S,805,9,814
+8,2020_P1_English_Chemistry_MCQ-Single_q5_MCQ-Single_page13,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,D,D,True,1.3732780516147614,D,465,2,467
+9,2020_P1_English_Chemistry_MCQ-Single_q6_MCQ-Single_page14,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,C,C,True,1.1481975205242634,Answer: C,805,4,809
+10,2020_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page15,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,ABC,AC,False,1.6494824439287186,AC,473,2,475
+11,2020_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page16,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,BD,BD,True,1.0203639678657055,BD,813,2,815
+12,2020_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page17,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AC,ABC,False,1.0896193198859692,ABC,473,2,475
+13,2020_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page12,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,ABC,AB,False,0.8412571549415588,AB,813,2,815
+14,2020_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page13,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,A,AB,False,1.076655812561512,AB,813,2,815
+15,2020_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page14,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,ABC,False,0.9247965961694717,ABC,473,2,475
+16,2020_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page14,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,BC,BC,True,0.9938550367951393,BC,813,2,815
+17,2021_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,A,False,0.9489362835884094,Answer: (A),805,6,811
+18,2021_P1_English_Chemistry_MCQ-Single_q2_MCQ-Single_page12,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,B,True,1.1754450537264347,Answer: B,465,4,469
+19,2021_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page13,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,C,False,1.6142829209566116,Answer: C,805,4,809
+20,2021_P1_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page18,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,BD,False,1.4026483707129955,BD,813,2,815
+21,2021_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page18,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AD,BC,False,3.292853981256485,BC,473,2,475
+22,2021_P1_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,ABD,AD,False,3.8533556051552296,AD,813,2,815
+23,2021_P2_English_Chemistry_MCQ-Single_q7_MCQ-Single_page16,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,A,B,False,2.001051016151905,Answer: B,805,4,809
+24,2021_P2_English_Chemistry_MCQ-Single_q8_MCQ-Single_page16,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,D,B,False,1.3721407614648342,(B),805,3,808
+25,2021_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page10,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AB,AB,True,1.5912189930677414,AB,473,2,475
+26,2021_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page11,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,BD,False,1.2588147595524788,BD,473,2,475
+27,2022_P1_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page26,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,BCD,AB,False,1.6422125659883022,AB,473,2,475
+28,2022_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page27,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,ABC,BCD,False,3.6426664739847183,BCD,813,2,815
+29,2022_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page26,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,C,A,False,1.3756169863045216,Answer: A,805,4,809
+30,2022_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page24,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AC,CD,False,1.4786989018321037,CD,473,2,475
+31,2023_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page22,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,B,BC,False,1.9508128389716148,BC,1153,2,1155
+32,2023_P2_English_Chemistry_MCQ-Single_q1_MCQ-Single_page22,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,C,A,False,2.214207898825407,A,805,2,807
+33,2023_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page23,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,A,False,1.1256854683160782,(A),805,3,808
+34,2023_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,A,A,True,2.1565418392419815,A,805,2,807
+35,2023_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,AB,False,3.0707728564739227,AB,813,2,815
+36,2024_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page20,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,A,False,1.2684819214046001,A,805,2,807
+37,2024_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,ABD,AB,False,1.7339756824076176,AB,473,2,475
+38,2024_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page19,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,D,A,False,1.5007627718150616,Answer: (A),465,6,471
+39,2024_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,CD,A,False,1.242818709462881,A,473,2,475
+40,2025_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,B,A,False,1.0716213919222355,A,465,2,467
+41,2025_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,B,AC,False,3.554358161985874,AC,473,2,475
+42,2025_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page17,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,D,C,False,1.2457622848451138,C,805,2,807
+43,2025_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page17,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Single,C,B,False,1.8342552594840527,B,465,2,467
+44,2025_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page19,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,AC,AB,False,1.1723554357886314,AB,473,2,475
+45,2025_P2_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,GPT-4.1,MMJEE-Chemistry-MCQ,crop,MCQ-Multiple,BC,AC,False,1.0656058639287949,AC,473,2,475

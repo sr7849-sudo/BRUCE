@@ -1,0 +1,7 @@
+model,domain,num_questions,correct,accuracy,accuracy_percent
+LLaVA-NeXT-Mistral-7B,stereochemistry,7,0,0.0,0.0
+LLaVA-NeXT-Mistral-7B,molecular_geometry,4,1,0.25,25.0
+LLaVA-NeXT-Mistral-7B,symbolic_reasoning,31,2,0.06451612903225806,6.451612903225806
+LLaVA-NeXT-Mistral-7B,graph_interpretation,4,0,0.0,0.0
+LLaVA-NeXT-Mistral-7B,coulombic_reasoning,1,0,0.0,0.0
+LLaVA-NeXT-Mistral-7B,reaction_mechanisms,24,0,0.0,0.0

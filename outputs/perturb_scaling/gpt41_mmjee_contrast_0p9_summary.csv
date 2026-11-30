@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,benchmark_time_sec,avg_latency_sec
+GPT-4.1,mmjee,contrast,0.9,contrast_0p9,46,8,0.17391304347826086,17.391304347826086,71.62627147883177,1.5485201620942224

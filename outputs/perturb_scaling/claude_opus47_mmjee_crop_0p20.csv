@@ -1,0 +1,161 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,C,I,I,False,6.376576639711857,I need to analyze the graphs showing the relationship between molar conductivity (Λm) and the square root of concentration (√c) for different types,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,6.3476132452487946,"I need to analyze the acidity of these four carboxylic acids.
+
+The compounds shown are:
+- I: A cyclopropane car",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,UNKNOWN,UNKNOWN,False,6.188029393553734,"Looking at this reaction scheme:
+
+1. Starting material R undergoes HBr addition with benzoyl peroxide to form Δ
+2.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AC,I,I,False,10.831752333790064,"I need to analyze each reaction to determine which ones produce propane (C₃H₈).
+
+1. First reaction: C₃H",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AB,I,I,False,5.600568529218435,"I need to analyze each reaction to determine which ones proceed.
+
+First reaction: 1,1-dibromoethane with:
+i) al",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,AI,AI,False,6.6097905077040195,"I need to analyze the chemical structures shown and determine which ones are correct.
+
+Looking at the structures:
+
+Q: Shows a compound with an OH group attache",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,5.7656175121665,"I need to analyze this Maxwell-Boltzmann distribution curve showing the fraction of molecules vs speed.
+
+The graph shows a typical Maxwell-Boltz",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,C,I,I,False,5.750274017453194,"I need to analyze the conformational structures shown in the image.
+
+Looking at structure P:
+- It shows a cyclohexane ring in chair con",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,D,I,I,False,6.039063200354576,"I need to analyze the structures shown in the image to determine which one represents the correct product.
+
+Looking at structure (B), I can see:
+-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,C,I,I,False,6.176007449626923,"I need to analyze the stereochemical relationships between D-Erythrose and compounds P, Q, R, and S.
+
+D-Er",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,ABC,I,I,False,6.410995218902826,"I need to analyze the acidity of compound I and identify which statements are correct.
+
+Compound I is triphenylmethane (trityl-",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,BD,AI,AI,False,6.736456491053104,"I need to analyze this reaction sequence step by step.
+
+Starting material P is a bicyclic compound with two tert-butyl groups.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AC,UNKNOWN,UNKNOWN,False,7.103108659386635,"Looking at the crystal structure shown:
+
+- There are 2 M atoms (black circles) visible in the unit cell
+- There are 3",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,ABC,AI,AI,False,6.025865271687508,"I need to analyze the magnetic properties of substance X based on its behavior in the presence of a magnetic field.
+
+From the images:
+- Image (I",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,A,AI,AI,False,5.5442248322069645,"I need to analyze the given structures and graphs to determine which statements are correct.
+
+Looking at structures P and Q:
+- P appears to be a cyc",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,I,I,False,5.295088112354279,"I need to analyze the basicity of these compounds.
+
+Compound I: Aniline (C6H5NH2)
+- NH2",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,BC,AI,AI,False,6.287806522101164,"I need to analyze the given reaction scheme and identify compounds X and R.
+
+From the reaction scheme:
+- A compound undergoes reaction with H₃",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,5.86736660823226,"I need to analyze what happens when cyclobutane and propene react with Na in liquid NH₃.
+
+Na in liquid NH₃ is",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,5.671747926622629,"I need to analyze the Newman projections shown in the image to determine which ones represent the same molecule.
+
+Looking at the four Newman projections (A),",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,5.957462918013334,"Looking at the image, I can see a unit cell with atoms labeled X and Y. 
+
+From the structure:
+- X atom is at the center",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,ADI,ADI,False,6.733680035918951,"I need to analyze which compound(s), when reacted with HNO₃, will give a product with [α]D = -52.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AD,I,I,False,5.758476730436087,"I need to analyze which compounds can undergo nucleophilic aromatic substitution (SNAr) reactions.
+
+For SNAr to occur, we",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,ABD,AI,AI,False,6.527819734066725,"I need to analyze the phase diagrams shown and identify which ones represent systems with two phases in equilibrium at the triple point.
+
+A triple point is where",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,A,I,I,False,6.072243332862854,I need to analyze the bond dissociation energies (BDEs) given in the image and match them with the C-H bonds in Column J,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,D,I,I,False,6.300167638808489,"I need to analyze the given reaction and the bond dissociation energies provided.
+
+Given reaction: CH₄(g) + Cl₂",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AB,I,I,False,5.6253191865980625,"I need to analyze the reaction sequence starting from aniline (C6H5NH2).
+
+Step 1: NaNO2/HC",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,I,I,False,5.652148276567459,"I need to analyze this reaction sequence step by step.
+
+Starting with PhCH₃ (toluene):
+1. Br₂",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,BCD,I,I,False,6.200511172413826,"I need to analyze this organic chemistry reaction sequence.
+
+Starting material: An alcohol (OH group shown)
+
+Step 1: Br₂, re",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,ABC,I,I,False,6.459125120192766,"I need to analyze the chemical transformations shown in the image.
+
+Starting material: Benzoic acid (benzene ring with COOH group)",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,C,I,I,False,7.680302981287241,"I need to analyze the three sets of sugar structures shown to determine their relationship.
+
+Looking at the first set:
+- Left structure: Has two OH groups",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AC,AI,AI,False,6.147967800498009,"I need to analyze this reaction sequence step by step.
+
+Starting with benzene and a cyclic anhydride (appears to be succinic anhy",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,AI,AI,False,6.658430248498917,"I need to analyze the chemical transformations shown in the image.
+
+Looking at the reactions:
+1. The first transformation shows a phenylacetam",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,C,I,I,False,6.3691198490560055,"I need to analyze the molecular orbital diagrams shown in the image to determine which molecules are represented.
+
+Looking at diagram (A):
+- Shows 2",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,UNKNOWN,UNKNOWN,False,6.7320191115140915,"Looking at the three reaction sequences starting from RCl:
+
+**For Q:**
+1. RCl + Mg in dry ether → R",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,A,I,I,False,6.146643795073032,"I need to analyze the structures shown to identify which disaccharide they represent.
+
+Looking at the structures:
+- Each shows two sugar units connected by",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,AI,AI,False,5.814786948263645,"I need to analyze each reaction to determine the products P, Q, R, and S.
+
+For P:
+- Starting with a benzene ring with",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,6.2484963200986385,"I need to identify which structure represents the dipeptide formed from phenylalanine and aspartic acid.
+
+When forming a dipeptide,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,ABD,I,I,False,5.894275102764368,"I need to analyze the chemical reactions described in the question.
+
+Given information:
+- P produces compound R and calcium salt S
+- We need to identify",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,D,I,I,False,6.214504063129425,I need to analyze what happens when benzene is treated with Cl₂ in the presence of Cr₂O₃ catalyst at,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,CD,I,I,False,6.132354371249676,"I need to analyze the transformation from compound P to compound Q.
+
+Starting material P has:
+- Two triple bonds (alkynes)
+- An",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,5.4904755391180515,"I need to analyze the molecular structures shown in the image to determine which one corresponds to the correct answer.
+
+Looking at the structures:
+- Option (A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,B,I,I,False,6.098429836332798,"I need to analyze the Swarts reaction and the resulting compounds P, Q, and R.
+
+The Swarts reaction typically involves the fluorination of",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,D,I,I,False,5.800980415195227,"I need to analyze each reaction step by step.
+
+For the first reaction:
+- Starting material: Acetaldehyde (CH₃CHO",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,C,I,I,False,6.046781223267317,"I need to analyze these organic chemistry reactions.
+
+For the first reaction:
+- Starting with an alkyl chloride (CH₃CH₂",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,AC,AHI,AHI,False,6.473223812878132,"I need to analyze this reaction sequence step by step.
+
+Starting with compound A:
+- A reacts with KMnO₄, H",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,crop,0.20,crop_0p20,BC,AI,AI,False,5.606158882379532,"I need to analyze this reaction sequence step by step.
+
+Starting with compound O (which appears to be a carboxylic acid based on the reagents",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

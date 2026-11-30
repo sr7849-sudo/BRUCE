@@ -1,0 +1,4 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,raw_output,question_type,metadata
+0,GPT-4.1,mmjee,topdown,0.2,topdown_0p2,C,A,False,4.730806216597557,A,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,GPT-4.1,mmjee,topdown,0.2,topdown_0p2,B,A,False,2.6427554860711098,(A) III > II > I > IV,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,GPT-4.1,mmjee,topdown,0.2,topdown_0p2,CD,BD,False,2.427166312932968,BD,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

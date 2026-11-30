@@ -1,0 +1,165 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata
+0,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,C,A,False,4.72119059972465,85,18.003933161469348,"REASONING: The image shows a chemical reaction involving a strong acid (HCl) and a strong base (NaOH). The reaction produces water (H2O) and a salt (NaCl). The arrow pointing to the right indicates the direction of the reaction, which is from reactants to products. The correct answer is the one that correctly identifies the direction of the reaction.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,5.395950386300683,110,20.38565815565495,"REASONING: The image shows two chemical structures labeled III and IV. Structure III contains a carboxylic acid group (-COOH) attached to a benzene ring, which is a characteristic of carboxylic acids. Structure IV, on the other hand, contains a hydroxyl group (-OH) attached to a carbon chain, which is characteristic of alcohols. Therefore, the correct answer is the structure that contains a carboxylic acid group, which is structure III.
+
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,A,False,4.43497771769762,90,20.293224843240633,"REASONING: The image shows a series of chemical reactions and their products. The question asks which of the given structures (U, S, T) are major products of the reactions. The major product of the first reaction is U, the major product of the second reaction is S, and the major product of the third reaction is T. Therefore, the correct options are U, S, and T.
+
+FINAL_ANSWER: UST",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AC,AC,True,3.709597183391452,75,20.217828592222567,"REASONING: The image shows a process diagram for the production of propane. The process involves the electrolysis of a substance, which is likely water, to produce hydrogen and oxygen. The hydrogen is then used in a reaction with carbon dioxide to produce propane. This indicates that the major product of the process is propane.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AB,AC,False,4.77170404791832,97,20.32816767886448,"REASONING: The image shows a reaction where a compound is heated to 873 K, and the major product is formed. The major product is indicated as K. This suggests that the compound is likely potassium chlorate (KClO₃), which decomposes to form potassium chloride (KCl) and oxygen (O₂) when heated. The correct answer is option C, which states that the compound is potassium chlorate.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AB,False,6.802908802405,139,20.432436188305214,"REASONING: The image shows a sequence of reactions involving the formation of a compound. The first step involves the reaction of SOCl₂ with pyridine, which is a common method for converting alcohols to chlorides. The second step shows the reaction of the resulting chloride with Zn-Hg in conc. HCl, which is a typical method for converting alkyl chlorides to alkyl halides. The final product is an alkyl halide, which is a common intermediate in organic synthesis.
+
+The correct answer is B, as it correctly identifies the sequence of reactions leading to the formation of an alkyl halide.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,3.9479471389204264,80,20.263695836078533,"REASONING: The graph shows two curves representing the yield of a reaction over time. The ratio of the areas under the curves indicates the ratio of the yields. The area under the curve for the first reaction is 1.224 times the area under the curve for the second reaction. Therefore, the ratio of the yields is 1.224:1.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,C,C,True,5.589016044512391,114,20.397150248285936,"REASONING: To determine if the molecules Q and S are identical, we need to compare their structural formulas. Both molecules have the same number of carbon (C) and hydrogen (H) atoms, and the same connectivity. The only difference is the arrangement of the hydroxyl (OH) group and the isopropyl (CH(CH3)2) group. However, the structural formula shows that these groups are interchangeable, meaning the molecules are identical in terms of connectivity and structure.
+
+FINAL_ANSWER: (B) Q and S",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,D,B,False,4.95794359780848,101,20.371349130442752,"REASONING: The image shows two chemical structures labeled (B) and (D). The question asks for the IUPAC name of the compound that is an acid. The structure labeled (D) contains a carboxylic acid group (-COOH), which is characteristic of an acid. The structure labeled (B) does not have a carboxylic acid group, so it is not an acid. Therefore, the correct answer is (D).
+
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,C,A,False,6.833239084109664,140,20.488087461415276,"REASONING: The image shows a sequence of hydroxyl groups (OH) and a carboxyl group (COOH) in a molecule. The question asks to identify the relationship between the hydroxyl groups in Column I and the terms in Column II. The terms ""Diastereomer,"" ""Identical,"" and ""Enantiomer"" are used to describe the relationship between stereoisomers. The correct answer is ""Identical"" because the hydroxyl groups in the molecule are identical, as they are all the same type of hydroxyl group (OH) and not enantiomers or diastereomers.
+FINAL_ANSWER: 2",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,ABC,ADI,False,6.403821296989918,131,20.456535859546214,"REASONING: The image shows a series of chemical structures labeled I, II, III, IV, and V. The question asks for the correct statement about these structures. The correct statement is that the conjugate base of the structure with a -NO2 substituent is more stable than the others. This is because the -NO2 group is a strong electron-withdrawing group, which stabilizes the negative charge on the conjugate base. The other structures do not have a -NO2 substituent, so their conjugate bases are less stable. Therefore, the correct answer is option D.
+FINAL_ANSWER: D",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,BD,AB,False,5.285338830202818,108,20.43388389460277,"REASONING: The image shows a series of chemical reactions leading to the formation of compound S. The first reaction involves the reduction of a ketone to an alcohol using Zn-Hg/HCl. The second reaction is the formation of a Grignard reagent from the alcohol. The third reaction is the addition of water to the Grignard reagent, followed by the formation of compound S. The structure of compound S matches the given structure in the image.
+
+The correct answer is B.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AC,AC,True,5.348371561616659,109,20.380035071282975,"REASONING: The image shows a molecular structure with a central atom M and surrounding atoms X. The bond angles and lengths are given, and the question asks for the correct statement about the geometry. The bond angles are 109.5°, which is typical for a tetrahedral geometry. The bond lengths are 0.866 and 0.414, which are consistent with typical bond lengths in a tetrahedral arrangement. Therefore, the correct statement is that the geometry is tetrahedral.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,ABC,AC,False,3.849826779216528,78,20.26065183532067,"REASONING: The image shows a setup where a pan containing a compound (X) is subjected to a magnetic field, resulting in a downward deflection. This indicates that the compound (X) is paramagnetic, meaning it is attracted to the magnetic field. The correct answer is the option that correctly identifies the compound (X) as paramagnetic.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,A,ABD,False,5.9295102171599865,121,20.406407202036068,"REASONING: The image shows a reaction scheme and three graphs. The first graph (A) shows a reaction with a decreasing concentration of reactant over time, indicating a first-order reaction. The second graph (B) shows a constant initial rate, which is characteristic of a zero-order reaction. The third graph (D) shows a linear relationship between the natural logarithm of the concentration ratio and time, which is indicative of a first-order reaction. The given reaction is a zero-order reaction because the rate is independent of the concentration of the reactant.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,BI,False,2.8389261178672314,57,20.078014584902885,"REASONING: The image shows three chemical structures labeled I, II, and III. The question asks which compound is more than that between III and IV. The correct answer is II, as it is positioned between III and IV in the sequence.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,BC,ABCD,False,9.925675684586167,204,20.552756959085087,"REASONING: The image shows a chemical reaction where X is converted to a product with an optically active acid (CaH₂O₆). The reaction conditions include KMnO₄, H₂SO₄, and Δ (heat). The product is optically active, indicating the presence of a chiral center. The correct option must match this description.
+
+Option A: The structure shows a chiral center, which is consistent with the product being optically active.
+Option B: The structure does not show a chiral center, making it unlikely to be the correct answer.
+Option C: The structure does not show a chiral center, making it unlikely to be the correct answer.
+Option D: The structure shows a chiral center, which is consistent with the product being optically active.
+
+Both options A and D have chiral centers, but option A is the correct answer as it matches the given product structure.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,5.1012785863131285,104,20.387045765160696,"REASONING: The reaction shows sodium amide (NaNH₂) reacting with liquid ammonia (NH₃) to produce sodium (Na) and ammonia (NH₃). This is a well-known reaction in inorganic chemistry where NaNH₂ reacts with NH₃ to form Na and NH₃. The reaction is often used in the synthesis of various compounds and is a classic example of a reaction involving amides and ammonia.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,3.6105134952813387,73,20.218730686204424,"REASONING: The most stable carbocation is the one with the most alkyl groups attached to the positively charged carbon. In the given image, the top structure has two methyl groups (Me) attached to the positively charged carbon, making it more stable than the bottom structure, which has only one methyl group attached.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,5.8189095593988895,119,20.450567032406852,"REASONING: The image shows a close-packed structure with cations (X) and anions (Y). The packing fraction is the ratio of the volume occupied by the particles to the total volume of the structure. In a close-packed structure, the packing fraction is typically around 0.74. However, the given options are 0.48, 0.52, 0.68, and 0.74. The closest value to 0.74 is 0.68, which is option (C).
+FINAL_ANSWER: (C)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,A,False,3.264403996989131,66,20.21808577028885,"REASONING: The image shows two structures of alcohols. The first structure has a degree of 3, and the second structure has a degree of 4. The question asks which structure will give the product having degree 3. Therefore, the correct answer is the first structure.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AD,A,False,3.8397166952490807,78,20.313998711548216,"REASONING: The image shows the chemical structures of two compounds. The major product is the one with the higher yield or concentration in the reaction mixture. The structure on the top is the major product, as it is more abundant in the reaction mixture. The structure on the bottom is the minor product, as it is less abundant in the reaction mixture.
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,ABD,BI,False,5.527406431734562,113,20.443584418043116,"REASONING: The correct answer is B. The image shows two processes: one is an isothermal expansion from state I to state II, and the other is an isenthalpic (constant enthalpy) process from state II to state III. In an isothermal process, the temperature remains constant, and the entropy increases. In an isenthalpic process, the enthalpy remains constant, and the entropy decreases. Therefore, the correct state III is the one with lower entropy than state II.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,A,A,True,4.6642899345606565,95,20.367516027699153,"REASONING: The image shows a table with bond dissociation energies (BDEs) for different bonds. The question asks to match the bonds in Column J with their corresponding BDEs. By examining the table, we can see that the bond labeled ""S"" has a BDE of 400 kcal mol⁻¹. Therefore, the correct answer is option ""S – iv"".
+FINAL_ANSWER: S – iv",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,D,A,False,10.657728489488363,220,20.64229729787021,"REASONING: The question asks for the energy change (ΔH) for the formation of a compound. The image provides the bond dissociation energies (BDEs) for the bonds broken and formed. To find ΔH, we need to calculate the total energy required to break the bonds in the reactants and subtract the total energy released when new bonds are formed in the products.
+
+From the image:
+- The BDE for the C-H bond is 58 kcal mol⁻¹.
+- The BDE for the C-Cl bond is 25 kcal mol⁻¹.
+
+The formation of the C-Cl bond releases 25 kcal mol⁻¹, and the formation of the C-H bond requires 58 kcal mol⁻¹. Therefore, the energy change for the reaction is:
+
+ΔH = (BDE of C-H bond) - (BDE of C-Cl bond)
+ΔH = 58 kcal mol⁻¹ - 25 kcal mol⁻",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AB,A,False,7.735484071075916,159,20.55462832565628,"REASONING: The image shows two different reaction sequences. The first sequence involves a bromo-substituted benzene reacting with magnesium, carbon dioxide, and water to form a cyclic carbonate. This carbonate is then treated with sulfuric acid to form a dihydroxy compound, which is subsequently hydrogenated to form a cyclohexene derivative. The second sequence involves a bromo-substituted benzene reacting with ozone and zinc/hydrogen peroxide to form a dihydroxy compound, which is then treated with ammonia and potassium hydroxide to form a cyclohexene derivative. Both sequences result in the formation of cyclohexene as the major product.
+FINAL_ANSWER: AB",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,ABCD,False,10.443944809958339,215,20.58609116691202,"REASONING: The image shows a reaction scheme where a compound \( R \) reacts with \( CHCl_3 \) and \( KOH \) to produce a foul-smelling substance. This suggests a reaction involving a sulfur-containing compound, as sulfur compounds often have a foul odor. The options provided are:
+
+(A) \( R = \text{benzenamine}, V = \text{KCN} \)
+(B) \( R = \text{benzenamine}, V = \text{KCN} \)
+(C) \( R = \text{benzenamine}, V = \text{KCN} \)
+(D) \( W = \text{LiAlH}_4, V = \text{AgCN} \)
+
+Since the reaction involves a foul-smelling product, and benzenamine (aniline) can react with \( CHCl_3 \) and \( KOH \) to form a sulfur-containing compound, the correct option is (B).
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,BCD,A,False,7.219270061701536,148,20.500687567451568,"REASONING: The image shows a chemical reaction where a compound is treated with NaOH and H₃O⁺ to produce Q and a benzene ring with a carboxylic acid group. The reaction involves the cleavage of a carbon-nitrogen bond, which is typical in the presence of a strong base like NaOH. The product Q is likely to be a carboxylic acid, as indicated by the presence of the COOH group. The reaction also involves the release of nitrogen gas (N₂), which is a common byproduct in such reactions. Therefore, the correct statements are that the reaction involves acidification and produces N₂.
+
+FINAL_ANSWER: AC",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,ABC,ABCD,False,6.597200982272625,135,20.46322377668336,"REASONING: The image shows a series of chemical reactions and their corresponding reagents. The question asks which of the given options correctly represents the reagents and conditions for the reaction shown in the image. The correct option should match the reagents and conditions provided in the image.
+
+Option A: The reagents and conditions are correct for the reaction shown in the image.
+
+Option B: The reagents and conditions are incorrect for the reaction shown in the image.
+
+Option C: The reagents and conditions are incorrect for the reaction shown in the image.
+
+Option D: The reagents and conditions are incorrect for the reaction shown in the image.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,C,A,False,4.905576623976231,100,20.384963413117514,"REASONING: The image shows a mixture of monosaccharides, which are simple sugars. Monosaccharides are the simplest form of carbohydrates and cannot be broken down into simpler sugars. They are the building blocks of more complex carbohydrates like disaccharides and polysaccharides. The structures shown in the image are typical representations of monosaccharides, such as glucose, fructose, and galactose.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AC,A,False,10.628004541620612,219,20.605937750813734,"REASONING: 
+To determine the correct statement(s), we need to analyze the given chemical reactions and identify the corresponding oximes and tertiary alcohols.
+
+1. **HCl → Q**: This reaction suggests that HCl is reacting with a substance to form Q. Since HCl is a strong acid, it can react with bases or certain compounds to form salts. However, without additional context, it's not clear what Q is.
+
+2. **SOCl₂ → R**: Sulfur dioxide (SO₂) reacts with chlorine (Cl₂) to form sulfur trioxide (SO₃) and hydrochloric acid (HCl). This reaction is not directly related to oximes or tertiary alcohols.
+
+3. **Zn/Hg, HCl → S**: This reaction involves zinc (Zn) or mercury (Hg) reacting with hydrochloric acid (HCl) to form hydrogen gas (H₂) and a",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,ABCD,False,6.400876509025693,131,20.465947095726758,"REASONING: The image shows a question about the major products of a reaction, specifically the reaction of acetaldehyde with sodium hydroxide. The correct products of this reaction are ethanol and sodium acetate. The options provided are:
+A. Ethanol and Sodium Acetate
+B. Acetaldehyde and Sodium Acetate
+C. Ethanol and Acetone
+D. Ethanol and Sodium Hydroxide
+
+The correct answer is A, as acetaldehyde reacts with sodium hydroxide to form ethanol and sodium acetate.
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,C,A,False,4.085689060389996,83,20.314810738944807,"REASONING: The ground state of a molecule is the lowest energy state. In the given image, the energy levels are shown with the lowest energy level at the bottom. The ground state electron configuration is 1s² 2s² 2p⁶ 3s² 3p⁶. The correct diagram showing this configuration is (D).
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,3.078249977901578,62,20.141314202904656,"REASONING: The image shows a chemical reaction where the major products are labeled as ""S"" and ""C."" Since the question asks for the eight-carbon product, and ""C"" is the only option that fits this description, the correct answer is ""C.""
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,A,A,True,3.700150541961193,75,20.269445567003256,"REASONING: The image shows the acid hydrolysis of a compound leading to the formation of water. The chemical equation indicates that the compound (X) reacts with water in the presence of an acid to produce water (H₂O) and another product. The correct option is the one that correctly represents this reaction.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AC,False,5.965904455631971,122,20.44953969801323,"REASONING: The image shows a chemical reaction where a compound labeled ""P"" reacts with nitric acid (HNO₃) and water (H₂O) to form a product labeled ""S."" The reaction is described as a Cannizzaro reaction, which typically involves the oxidation of an aldehyde to a carboxylic acid. However, the image explicitly states that the compound does not undergo Cannizzaro reaction. Therefore, the correct answer is the option that correctly identifies the compound that does not undergo Cannizzaro reaction.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,10.638537555932999,220,20.679534084767916,"REASONING: The image shows the structures of three different compounds. The question asks for the structure of a compound that is a partial acid. A partial acid is a compound that can donate a proton (H⁺) but does not fully dissociate in water. The structure of the compound that is a partial acid is the one that has a hydroxyl group (OH) attached to a carbon atom, which can donate a proton. The structure of the compound that is a partial acid is the one that has a hydroxyl group (OH) attached to a carbon atom, which can donate a proton. The structure of the compound that is a partial acid is the one that has a hydroxyl group (OH) attached to a carbon atom, which can donate a proton. The structure of the compound that is a partial acid is the one that has a hydroxyl group (OH) attached to a carbon atom, which can donate a proton. The structure of the compound that is a partial acid is the one that has a hydroxyl",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,ABD,AB,False,5.193243656307459,106,20.411135508971853,"REASONING: The image shows a sequence of chemical reactions involving phenol and a compound Q. The first reaction involves phenol reacting with H₃O⁺ to form a compound, which is then treated with phosgene gas to yield compound Q. The final step shows compound Q reacting with NaOH and Cl₃CCOONa to form a product. The correct answer is B, as it correctly identifies the compound formed in the final step of the reaction sequence.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,D,A,False,6.204122472554445,127,20.470259986294217,"REASONING: The image shows a chemical reaction where product Q is formed from product P using chlorine gas (Cl₂) in the presence of UV light. The structure of product Q indicates that it is a chlorinated derivative of product P. The correct structure of product Q is the one that has the correct number and arrangement of chlorine atoms attached to the benzene ring.
+
+In the given options, option (D) is the correct structure of product Q, as it has four chlorine atoms attached to the benzene ring, which matches the structure of product Q.
+
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AB,False,4.03479203209281,82,20.323228396351162,"REASONING: The image shows a chemical reaction where compound P is converted to compound Q. The correct conversion involves the use of NaBH₄ (sodium borohydride) and H₃O⁺ (water) as reagents. The other options either involve different reagents or are not applicable to the conversion process shown in the image.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,False,5.764881080016494,118,20.468765680013366,"REASONING: The acidity of a hydrogen atom in a molecule is influenced by the stability of the conjugate base formed after the hydrogen is removed. The more stable the conjugate base, the more acidic the hydrogen. In the given structures, the conjugate base of the hydrogen on the left is more stable due to resonance stabilization, as the negative charge can be delocalized over the aromatic ring. This makes the hydrogen on the left more acidic than the hydrogen on the right, which lacks such stabilization.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,B,AB,False,3.219175672158599,65,20.191504478043797,"REASONING: The image shows a sequence of elements P, Q, and R with the order Q > R > P. This indicates that Q is the most electronegative, followed by R, and then P. The correct answer is the one that correctly represents this order.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,D,A,False,4.27916500531137,87,20.331069237109148,"REASONING: The image shows a table with the heading ""products formed in the reaction sequences"" and a blank space below it. The question asks about the number of carbon atoms in the products. Since the table is empty, there is no information available to determine the number of carbon atoms. Therefore, the correct answer is ""Cannot be determined from the given information.""
+FINAL_ANSWER: Cannot be determined from the given information",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,C,A,False,2.0643802154809237,41,19.860682490821358,"REASONING: The image shows a chemical reaction where a dicarboxylic acid is the major product. The correct option is the one that matches this description.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,AC,AB,False,6.157838501036167,126,20.461725324364746,"REASONING: The reaction involves an aromatic compound reacting with sodium hydroxide (NaOH) to form an aromatic compound and another product (Z). The reaction is likely a hydrolysis reaction, where an ester or an amide is converted into a carboxylic acid and an alcohol or amine, respectively. Since the product is an aromatic compound, it suggests the presence of a benzene ring. The correct answer is B, as it involves the hydrolysis of an ester to form a carboxylic acid and an alcohol.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,InternVL2.5-8B,mmjee,lefttoright,0.6,lefttoright_0p6,BC,AB,False,6.822440484538674,140,20.52051612868949,"REASONING: The reaction between sodium hydroxide (NaOH) and calcium oxide (CaO) is a combination reaction where both reactants combine to form a single product. The product of this reaction is calcium hydroxide (Ca(OH)₂). The balanced chemical equation for this reaction is:
+
+\[ 2 \text{NaOH} + \text{CaO} \rightarrow \text{Ca(OH)}_2 + 2 \text{NaOH} \]
+
+However, the question asks for the product(s) of the reaction, which is calcium hydroxide (Ca(OH)₂).
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

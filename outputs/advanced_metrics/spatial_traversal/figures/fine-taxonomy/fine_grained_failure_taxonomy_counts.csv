@@ -1,0 +1,22 @@
+failure_major,failure_subtype,failure_label,count
+OCR,option_label_parsing,OCR-Opt,2709
+OCR,chemical_symbol_parsing,OCR-Sym,63
+OCR,numeric_subscript_parsing,OCR-Num,45
+OCR,diagram_text_reading,OCR-Text,172
+Spatial / Structural,geometric_relation,SP-Geo,1707
+Spatial / Structural,orientation_rotation,SP-Rot,45
+Spatial / Structural,positional_grounding,SP-Pos,57
+Spatial / Structural,missing_cropped_context,SP-Crop,873
+Spatial / Structural,molecule_bond_interpretation,SP-Bond,1444
+Spatial / Structural,stereochemistry,SP-Stereo,59
+Symbolic Reasoning,arithmetic_numeric_reasoning,SYM-Num,919
+Symbolic Reasoning,equation_formula_reasoning,SYM-Eq,102
+Symbolic Reasoning,logical_inference,SYM-Logic,110
+Symbolic Reasoning,multistep_chain_failure,SYM-Chain,6900
+Symbolic Reasoning,reaction_mechanism,SYM-Rxn,1100
+Symbolic Reasoning,compound_property_reasoning,SYM-Prop,98
+Semantic / Contextual,concept_misinterpretation,SEM-Concept,0
+Semantic / Contextual,contextual_misreading,SEM-Ctx,0
+Semantic / Contextual,scientific_knowledge_confusion,SEM-Know,0
+Semantic / Contextual,answer_semantics_mismatch,SEM-Ans,0
+Other,other,Other,6246

@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb
+TinyChemVL,/scratch/sr7849/models/TinyChemVL,scienceqa,rotate,10,rotate_10,94,0,0.0,0.0,94,0,13.02745770290494,0.0621957927942276,2.9417032257039497e-05,7.021179676055908,7.197265625

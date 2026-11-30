@@ -1,0 +1,11 @@
+model,task,accuracy
+GPT-4.1,textbook question answering,87.85046728971963
+GPT-4.1,figure question answering,68.96551724137932
+GPT-4.1,visual question answering,67.3913043478261
+GPT-4.1,math word problem,63.63636363636363
+GPT-4.1,geometry problem solving,42.857142857142854
+InternVL2.5-8B,visual question answering,86.95652173913044
+InternVL2.5-8B,textbook question answering,79.43925233644859
+InternVL2.5-8B,geometry problem solving,76.35467980295566
+InternVL2.5-8B,figure question answering,61.206896551724135
+InternVL2.5-8B,math word problem,36.36363636363637

@@ -1,0 +1,61 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,C,A,A,False,6.915418883785605,earate ions) aggregate to form,earate ions) aggregate to form,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,4.241322699934244,REASONING: Comparing the hybridization of,REASONING: Comparing the hybridization of,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,3.229433050379157,Let's verify the formula of 1,Let's verify the formula of 1,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AC,A,A,False,3.4973310455679893,"O$)
+Reagents: electrolysis","O$)
+Reagents: electrolysis",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AB,A,A,False,3.211891734972596,"mesitylene (1,3,5","mesitylene (1,3,5",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,3.534265335649252,"_2 - CHO.
+Hydration","_2 - CHO.
+Hydration",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.041495444253087,REASONING: The given distribution of,REASONING: The given distribution of,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,C,A,A,False,3.164492018520832,REASONING: By,REASONING: By,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,D,A,A,False,2.95426051877439,REASONING: The structure in option,REASONING: The structure in option,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,C,A,A,False,2.819075556471944,-CH(OH)CH2,-CH(OH)CH2,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,ABC,A,A,False,2.964217973873019,REASONING: Analyzing the acidity and conjugate,REASONING: Analyzing the acidity and conjugate,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,BD,A,A,False,6.487963834777474,(CH}_3)_3,(CH}_3)_3,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AC,A,A,False,3.343006070703268,REASONING:,REASONING:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,ABC,A,A,False,3.2610049955546856,Diamagnetic substances are,Diamagnetic substances are,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,A,A,A,True,3.1090312339365482,REASONING: The reaction is,REASONING: The reaction is,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,3.219271257519722,REASONING: Analyzing the steric inhibition of,REASONING: Analyzing the steric inhibition of,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,BC,A,A,False,3.4809590578079224,1$ (one ring,1$ (one ring,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.053153418004513,REASONING: The reaction of a,REASONING: The reaction of a,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.010711120441556,"clock (top-left) - wait,","clock (top-left) - wait,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.689934577792883,REASONING: By,REASONING: By,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,4.3132767379283905,"OH (right)
+C6:","OH (right)
+C6:",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AD,A,A,False,3.5568800549954176,REASONING: The reaction of Q with,REASONING: The reaction of Q with,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,ABD,A,A,False,3.7731866501271725,"S_1$.
+2.","S_1$.
+2.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,A,C,C,False,3.286068433895707,REASONING: Comparing the C,REASONING: Comparing the C,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,D,A,A,False,3.590742342174053,REASONING: Calculating the overall enthalpy,REASONING: Calculating the overall enthalpy,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AB,A,A,False,3.6418117936700583,Kishner reduction of the,Kishner reduction of the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,4.120052827522159,$ is a reducing agent like $Li,$ is a reducing agent like $Li,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,BCD,A,A,False,6.002409188076854,REASONING: By analyzing the reaction,REASONING: By analyzing the reaction,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,ABC,A,A,False,3.4888911675661802,An analysis of the reaction sequence and options,An analysis of the reaction sequence and options,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,C,D,D,False,3.8593856059014797,REASONING: Treatment of D,REASONING: Treatment of D,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AC,A,A,False,3.464963860809803,CH}_2$).,CH}_2$).,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.005098020657897,"Jones reagent, oxidizes primary alcohol","Jones reagent, oxidizes primary alcohol",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,C,A,A,False,3.2687199115753174,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.0446510277688503,"_2-Cl$ + Mg,","_2-Cl$ + Mg,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,A,A,A,True,3.199487444013357,Let's check the,Let's check the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,3.861082972958684,Let's re-verify:,Let's re-verify:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.4479059129953384,REASONING: Aspartame is the,REASONING: Aspartame is the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,ABD,A,A,False,2.9124829154461622,}\text{CO}\text{CCl,}\text{CO}\text{CCl,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,D,A,A,False,3.033258995041251,"}_3, 7","}_3, 7",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,CD,A,A,False,5.01188382320106,"and a nitrile).
+
+**","and a nitrile).
+
+**",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,C,C,False,3.1286891885101795,banion at the CH carbon: $-C,banion at the CH carbon: $-C,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,B,A,A,False,3.8826849907636642,"- So, **R** is fluorocycl","- So, **R** is fluorocycl",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,D,H,H,False,2.7528011612594128,(ii) $\text{H}_2,(ii) $\text{H}_2,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,C,C,C,True,3.0597299449145794,REASONING: Option (C,REASONING: Option (C,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,AC,A,A,False,5.205189438536763,"}$.
+   Wait","}$.
+   Wait",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,clean,0,clean,BC,A,A,False,3.171394247561693,REASONING: Analyzing,REASONING: Analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

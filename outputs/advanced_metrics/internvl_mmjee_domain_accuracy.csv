@@ -1,0 +1,7 @@
+model,domain,num_questions,correct,accuracy,accuracy_percent
+InternVL2.5-8B,stereochemistry,7,1,0.14285714285714285,14.285714285714285
+InternVL2.5-8B,molecular_geometry,4,1,0.25,25.0
+InternVL2.5-8B,symbolic_reasoning,31,6,0.1935483870967742,19.35483870967742
+InternVL2.5-8B,graph_interpretation,4,0,0.0,0.0
+InternVL2.5-8B,coulombic_reasoning,1,0,0.0,0.0
+InternVL2.5-8B,reaction_mechanisms,24,4,0.16666666666666666,16.666666666666664

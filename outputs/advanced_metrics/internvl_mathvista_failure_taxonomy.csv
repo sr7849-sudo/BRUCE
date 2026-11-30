@@ -1,0 +1,501 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+InternVL2.5-8B,mathvista,1,A,C,geometric_reasoning_failure,1.0,The model failed to correctly apply the geometric properties and angle sum of the pentagon to solve for the correct angle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric properties and angle sum of the pentagon to solve for the correct angle.""
+}"
+InternVL2.5-8B,mathvista,3,B,E,visual_grounding_failure,1.0,"The model misread the clock image, incorrectly identifying the time as 'quarter past eight' instead of 'quarter after eight.'","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, incorrectly identifying the time as 'quarter past eight' instead of 'quarter after eight.'""
+}"
+InternVL2.5-8B,mathvista,12,B,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret and compare the values from the bar chart to answer the question about the sum of the smallest two bars versus the largest bar.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret and compare the values from the bar chart to answer the question about the sum of the smallest two bars versus the largest bar.""
+}"
+InternVL2.5-8B,mathvista,13,B,A,visual_grounding_failure,0.98,"The model failed to correctly interpret the slopes at x=2 and x=5 from the function plot, which are equal for this absolute value function.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly interpret the slopes at x=2 and x=5 from the function plot, which are equal for this absolute value function.""
+}"
+InternVL2.5-8B,mathvista,17,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply the geometric properties of a triangle inscribed in a circle with a diameter as one side, leading to an incorrect calculation of the radius.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric properties of a triangle inscribed in a circle with a diameter as one side, leading to an incorrect calculation of the radius.""
+}"
+InternVL2.5-8B,mathvista,22,B,A,algebraic_reasoning_failure,1.0,"The model failed to recognize that the function shown is a step function with jump discontinuities at integer points, indicating a lack of correct algebraic reasoning about continuity.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the function shown is a step function with jump discontinuities at integer points, indicating a lack of correct algebraic reasoning about continuity.""
+}"
+InternVL2.5-8B,mathvista,24,A,B,algebraic_reasoning_failure,1.0,"The model failed to recognize that y = a^x (a > 1) is neither even nor odd, but if forced to choose, it is not even. The model incorrectly selected 'even' instead of 'odd', indicating a misunderstanding of the algebraic properties of the function.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that y = a^x (a > 1) is neither even nor odd, but if forced to choose, it is not even. The model incorrectly selected 'even' instead of 'odd', indicating a misunderstanding of the algebraic properties of the function.""
+}"
+InternVL2.5-8B,mathvista,27,B,C,geometric_reasoning_failure,0.0,"The model incorrectly determined the value of angle 3, indicating a misunderstanding of the geometric relationships and angle properties in the diagram.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.0,
+  ""brief_reason"": ""The model incorrectly determined the value of angle 3, indicating a misunderstanding of the geometric relationships and angle properties in the diagram.""
+}"
+InternVL2.5-8B,mathvista,28,D,C,logical_reasoning_failure,1.0,"The model incorrectly inferred that predatory insects would increase, failing to recognize that fewer large roach would reduce predation on predatory insects, causing their population to decrease instead.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly inferred that predatory insects would increase, failing to recognize that fewer large roach would reduce predation on predatory insects, causing their population to decrease instead.""
+}"
+InternVL2.5-8B,mathvista,37,A,B,visual_grounding_failure,1.0,"The model failed to correctly interpret the function plot at x=3, where f(3) is clearly greater than 0.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the function plot at x=3, where f(3) is clearly greater than 0.""
+}"
+InternVL2.5-8B,mathvista,38,A,D,logical_reasoning_failure,1.0,"The model failed to identify the logical pattern in the arrangement and coloring of the segments, leading to an incorrect answer selection.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the logical pattern in the arrangement and coloring of the segments, leading to an incorrect answer selection.""
+}"
+InternVL2.5-8B,mathvista,40,D,E,logical_reasoning_failure,0.95,"The model failed to correctly infer the logical pattern governing the arrangement and transformation of shapes in the matrix, leading to the selection of an incorrect option.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern governing the arrangement and transformation of shapes in the matrix, leading to the selection of an incorrect option.""
+}"
+InternVL2.5-8B,mathvista,41,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the pie chart data, failing to recognize that the Sky Blue segment is larger than the Web Maroon segment.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the pie chart data, failing to recognize that the Sky Blue segment is larger than the Web Maroon segment.""
+}"
+InternVL2.5-8B,mathvista,45,C,B,geometric_reasoning_failure,1.0,"The model failed to correctly relate the side of the inscribed square to the diameter of the circle, which is a geometric reasoning step.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly relate the side of the inscribed square to the diameter of the circle, which is a geometric reasoning step.""
+}"
+InternVL2.5-8B,mathvista,47,G,A,visual_grounding_failure,1.0,"The model failed to correctly read the chart and identify that 'RFT U13B' (cyan line) has the highest Acc at Pretrain Loss 1.80, instead selecting 'ICL' (black line) which is much lower.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly read the chart and identify that 'RFT U13B' (cyan line) has the highest Acc at Pretrain Loss 1.80, instead selecting 'ICL' (black line) which is much lower.""
+}"
+InternVL2.5-8B,mathvista,52,D,C,geometric_reasoning_failure,1.0,The model made an error in reasoning about the angle relationships and the angle bisector in the geometric configuration.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the angle relationships and the angle bisector in the geometric configuration.""
+}"
+InternVL2.5-8B,mathvista,56,B,E,visual_grounding_failure,1.0,"The model misread the clock image, incorrectly identifying the time as 'quarter past six' instead of the correct 'quarter past six' (option B), indicating a failure to correctly interpret the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, incorrectly identifying the time as 'quarter past six' instead of the correct 'quarter past six' (option B), indicating a failure to correctly interpret the visual information.""
+}"
+InternVL2.5-8B,mathvista,60,A,C,visual_grounding_failure,1.0,"The model failed to correctly interpret the visual details of the leaves, specifically the number of veins, and selected the wrong option.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual details of the leaves, specifically the number of veins, and selected the wrong option.""
+}"
+InternVL2.5-8B,mathvista,62,D,B,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the relationships between the central angles and the angle at point P, which is a geometric property.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the relationships between the central angles and the angle at point P, which is a geometric property.""
+}"
+InternVL2.5-8B,mathvista,63,B,A,visual_grounding_failure,0.95,"The model failed to correctly identify and count the yellow regular buses and small yellow metallic school buses in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the yellow regular buses and small yellow metallic school buses in the image, leading to an incorrect comparison.""
+}"
+InternVL2.5-8B,mathvista,64,D,C,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the 3D rotation and spatial transformation of the shape, leading to the selection of an incorrect option.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the 3D rotation and spatial transformation of the shape, leading to the selection of an incorrect option.""
+}"
+InternVL2.5-8B,mathvista,72,B,A,statistical_reasoning_failure,1.0,The model incorrectly interpreted the line plot and failed to identify that Indigo does not have the lowest value; Hot Pink has the lowest value.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the line plot and failed to identify that Indigo does not have the lowest value; Hot Pink has the lowest value.""
+}"
+InternVL2.5-8B,mathvista,76,D,C,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of parallelograms and angle bisectors to relate DE and AB.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of parallelograms and angle bisectors to relate DE and AB.""
+}"
+InternVL2.5-8B,mathvista,80,A,B,geometric_reasoning_failure,1.0,"The model incorrectly related the tangent angle to the inscribed angle, showing a misunderstanding of the geometric properties of circles and tangents.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly related the tangent angle to the inscribed angle, showing a misunderstanding of the geometric properties of circles and tangents.""
+}"
+InternVL2.5-8B,mathvista,81,A,D,visual_grounding_failure,0.95,"The model failed to correctly interpret the 3D plot and identify that the local maximum occurs at (u1, u2) = (0, 0), instead selecting (1, 1) where the function value is actually at a minimum.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the 3D plot and identify that the local maximum occurs at (u1, u2) = (0, 0), instead selecting (1, 1) where the function value is actually at a minimum.""
+}"
+InternVL2.5-8B,mathvista,88,B,D,logical_reasoning_failure,1.0,The model failed to infer the correct logical pattern of arrow directions in the sequence and selected an option that does not fit the missing position.,"{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to infer the correct logical pattern of arrow directions in the sequence and selected an option that does not fit the missing position.""
+}"
+InternVL2.5-8B,mathvista,89,E,B,visual_grounding_failure,1.0,"The model failed to correctly interpret the positions of points A, B, and C in the Hue-Saturation subspace, which is necessary to determine which has the smallest saturation coefficient (distance from the center).","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the positions of points A, B, and C in the Hue-Saturation subspace, which is necessary to determine which has the smallest saturation coefficient (distance from the center).""
+}"
+InternVL2.5-8B,mathvista,99,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the scatter plot data, failing to recognize that the Web Green values are consistently lower than the Yellow values.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the scatter plot data, failing to recognize that the Web Green values are consistently lower than the Yellow values.""
+}"
+InternVL2.5-8B,mathvista,108,D,B,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric similarity and scale factor between Q and Q', which is determined by the ratio of distances from C (15/3 = 5), not 3.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric similarity and scale factor between Q and Q', which is determined by the ratio of distances from C (15/3 = 5), not 3.""
+}"
+InternVL2.5-8B,mathvista,112,A,B,algebraic_reasoning_failure,1.0,The model failed to recognize that a constant function f(x)=c is even because f(-x)=f(x) for all x.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that a constant function f(x)=c is even because f(-x)=f(x) for all x.""
+}"
+InternVL2.5-8B,mathvista,114,B,E,visual_grounding_failure,1.0,"The model misread the time shown on the clock (3:15) and selected 'quarter past' instead of the correct answer 'quarter', indicating it failed to correctly interpret the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the time shown on the clock (3:15) and selected 'quarter past' instead of the correct answer 'quarter', indicating it failed to correctly interpret the visual information.""
+}"
+InternVL2.5-8B,mathvista,116,A,D,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationships and angle properties in the circle and tangents, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships and angle properties in the circle and tangents, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,117,E,A,statistical_reasoning_failure,1.0,"The model incorrectly identified the highest lysine level from the data table, indicating a failure to correctly interpret and compare the numerical values presented.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified the highest lysine level from the data table, indicating a failure to correctly interpret and compare the numerical values presented.""
+}"
+InternVL2.5-8B,mathvista,120,C,E,geometric_reasoning_failure,1.0,"The model failed to recognize that the triangle is equilateral (two 60° angles shown), so all sides are equal and AB = AC = 6.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the triangle is equilateral (two 60° angles shown), so all sides are equal and AB = AC = 6.""
+}"
+InternVL2.5-8B,mathvista,127,B,A,statistical_reasoning_failure,1.0,"The model incorrectly assessed which line had the minimum area under the curve, a task requiring interpretation of the plotted data.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly assessed which line had the minimum area under the curve, a task requiring interpretation of the plotted data.""
+}"
+InternVL2.5-8B,mathvista,137,B,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric relationships involving angles of elevation and depression to solve for the building's height.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships involving angles of elevation and depression to solve for the building's height.""
+}"
+InternVL2.5-8B,mathvista,140,C,D,visual_grounding_failure,0.99,"The model misread the clock hands in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model misread the clock hands in the image, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,141,C,B,algebraic_reasoning_failure,1.0,The model failed to correctly set up or solve the equation relating the diagonals and area of the rhombus.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the equation relating the diagonals and area of the rhombus.""
+}"
+InternVL2.5-8B,mathvista,143,D,A,geometric_reasoning_failure,0.98,The model failed to correctly apply geometric relationships and properties of right triangles and perpendiculars to solve for CD.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships and properties of right triangles and perpendiculars to solve for CD.""
+}"
+InternVL2.5-8B,mathvista,145,D,C,geometric_reasoning_failure,1.0,The model failed to correctly reason about the spatial arrangement of the cube's faces when folded from the net.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the spatial arrangement of the cube's faces when folded from the net.""
+}"
+InternVL2.5-8B,mathvista,148,B,D,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the central angles in a regular hexagon, which are each 60 degrees, and instead selected an incorrect value.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the central angles in a regular hexagon, which are each 60 degrees, and instead selected an incorrect value.""
+}"
+InternVL2.5-8B,mathvista,154,A,C,visual_grounding_failure,1.0,"The model failed to correctly interpret the point at which the Diversity line overtakes the Attack Effectiveness line on the plot, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the point at which the Diversity line overtakes the Attack Effectiveness line on the plot, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,162,C,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the arc and angle relationships in the circle involving diameters and central angles.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the arc and angle relationships in the circle involving diameters and central angles.""
+}"
+InternVL2.5-8B,mathvista,166,A,B,visual_grounding_failure,1.0,The model failed to correctly interpret the visual size relationship between the bed and the kitten in the image.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual size relationship between the bed and the kitten in the image.""
+}"
+InternVL2.5-8B,mathvista,168,C,D,geometric_reasoning_failure,1.0,The model likely made an error in applying geometric relationships or the Pythagorean theorem to solve for z in the right triangle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model likely made an error in applying geometric relationships or the Pythagorean theorem to solve for z in the right triangle.""
+}"
+InternVL2.5-8B,mathvista,170,B,A,statistical_reasoning_failure,1.0,"The model incorrectly identified Crimson as the minimum value in the bar chart, failing to correctly interpret and compare the bar lengths.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified Crimson as the minimum value in the bar chart, failing to correctly interpret and compare the bar lengths.""
+}"
+InternVL2.5-8B,mathvista,171,D,C,geometric_reasoning_failure,1.0,"The model failed to correctly apply the geometric similarity and area scaling based on the given side ratio, leading to an incorrect area calculation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric similarity and area scaling based on the given side ratio, leading to an incorrect area calculation.""
+}"
+InternVL2.5-8B,mathvista,173,C,B,geometric_reasoning_failure,0.98,"The model failed to correctly apply the geometric formula for the area of a trapezoid, despite having all necessary dimensions from the diagram.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly apply the geometric formula for the area of a trapezoid, despite having all necessary dimensions from the diagram.""
+}"
+InternVL2.5-8B,mathvista,181,A,D,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric reasoning to find tan X in the right triangle, likely confusing the roles of the sides.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric reasoning to find tan X in the right triangle, likely confusing the roles of the sides.""
+}"
+InternVL2.5-8B,mathvista,183,B,E,visual_grounding_failure,1.0,The model misread the time shown on the clock (7:45) and selected 'quarter past' instead of the correct 'quarter' (quarter to eight).,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the time shown on the clock (7:45) and selected 'quarter past' instead of the correct 'quarter' (quarter to eight).""
+}"
+InternVL2.5-8B,mathvista,186,E,B,statistical_reasoning_failure,1.0,"The model failed to correctly interpret the table and identify that the Science domain has the highest total number of BPE tokens (70.3B), instead selecting Code (58.9B).","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the table and identify that the Science domain has the highest total number of BPE tokens (70.3B), instead selecting Code (58.9B).""
+}"
+InternVL2.5-8B,mathvista,188,D,C,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the relationships between the angles in the geometric diagram, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the relationships between the angles in the geometric diagram, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,189,A,B,visual_grounding_failure,0.95,The model failed to correctly identify and count the relevant objects (metal cars left of the tiny matte school bus and tiny cyan double buses) in the image.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects (metal cars left of the tiny matte school bus and tiny cyan double buses) in the image.""
+}"
+InternVL2.5-8B,mathvista,197,A,E,geometric_reasoning_failure,1.0,The model failed to correctly visualize and match the spatial arrangement of faces from the unfolded cube to the 3D options.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly visualize and match the spatial arrangement of faces from the unfolded cube to the 3D options.""
+}"
+InternVL2.5-8B,mathvista,202,A,B,algebraic_reasoning_failure,1.0,"The model failed to recognize that the cubic function f(x) = x^3 is surjective over R to R, which is an algebraic property.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the cubic function f(x) = x^3 is surjective over R to R, which is an algebraic property.""
+}"
+InternVL2.5-8B,mathvista,214,B,A,arithmetic_computation_error,1.0,"The model likely set up the correct tangent ratio (opposite/adjacent) but made a calculation error, choosing 0.38 instead of the correct 0.42.","{
+  ""failure_type"": ""arithmetic_computation_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model likely set up the correct tangent ratio (opposite/adjacent) but made a calculation error, choosing 0.38 instead of the correct 0.42.""
+}"
+InternVL2.5-8B,mathvista,220,C,B,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of circles and angles to find the length of chord AB.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of circles and angles to find the length of chord AB.""
+}"
+InternVL2.5-8B,mathvista,230,C,D,geometric_reasoning_failure,1.0,"The problem requires understanding of similar triangles and proportional segments, but the model selected an answer inconsistent with correct geometric reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The problem requires understanding of similar triangles and proportional segments, but the model selected an answer inconsistent with correct geometric reasoning.""
+}"
+InternVL2.5-8B,mathvista,232,B,E,visual_grounding_failure,1.0,"The model misread the clock image, incorrectly identifying the time as 'quarter past nine' instead of 'quarter after nine,' indicating a failure to correctly interpret the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, incorrectly identifying the time as 'quarter past nine' instead of 'quarter after nine,' indicating a failure to correctly interpret the visual information.""
+}"
+InternVL2.5-8B,mathvista,233,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the line plot data, failing to compare the values of Deep Pink and Dark Gray accurately.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the line plot data, failing to compare the values of Deep Pink and Dark Gray accurately.""
+}"
+InternVL2.5-8B,mathvista,236,C,B,geometric_reasoning_failure,1.0,"The model failed to apply the geometric property that the midline of a triangle is half the length of the corresponding side, leading to an incorrect calculation of the perimeter.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the geometric property that the midline of a triangle is half the length of the corresponding side, leading to an incorrect calculation of the perimeter.""
+}"
+InternVL2.5-8B,mathvista,239,A,C,geometric_reasoning_failure,1.0,"The model incorrectly reasoned about the angle relationships in the triangle, leading to the wrong algebraic expression for x.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly reasoned about the angle relationships in the triangle, leading to the wrong algebraic expression for x.""
+}"
+InternVL2.5-8B,mathvista,240,B,A,visual_grounding_failure,0.98,"The model failed to correctly interpret the 3D plot, which clearly shows non-convex regions, and incorrectly classified the function as convex.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly interpret the 3D plot, which clearly shows non-convex regions, and incorrectly classified the function as convex.""
+}"
+InternVL2.5-8B,mathvista,241,B,A,visual_grounding_failure,1.0,"The model incorrectly judged the amount of food on the white plate, failing to accurately interpret the visual content.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly judged the amount of food on the white plate, failing to accurately interpret the visual content.""
+}"
+InternVL2.5-8B,mathvista,245,B,A,visual_grounding_failure,1.0,"The model incorrectly determined that the Midnight Blue and Purple series intersect, likely due to misreading or failing to accurately compare their positions on the scatter plot.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly determined that the Midnight Blue and Purple series intersect, likely due to misreading or failing to accurately compare their positions on the scatter plot.""
+}"
+InternVL2.5-8B,mathvista,248,C,B,visual_grounding_failure,1.0,"The model failed to correctly interpret the equilibrium value from the plot, which clearly levels off at 80, not 60.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the equilibrium value from the plot, which clearly levels off at 80, not 60.""
+}"
+InternVL2.5-8B,mathvista,249,A,B,arithmetic_computation_error,1.0,"The model likely set up the arc length formula correctly but made a calculation error, doubling the numerator (32 instead of 16) in the final answer.","{
+  ""failure_type"": ""arithmetic_computation_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model likely set up the arc length formula correctly but made a calculation error, doubling the numerator (32 instead of 16) in the final answer.""
+}"
+InternVL2.5-8B,mathvista,259,A,E,visual_grounding_failure,1.0,"The model misread the clock image, incorrectly identifying the time as 'quarter past three' instead of 'half past three.'","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, incorrectly identifying the time as 'quarter past three' instead of 'half past three.'""
+}"
+InternVL2.5-8B,mathvista,260,A,D,geometric_reasoning_failure,1.0,The model failed to apply the geometric property that the diagonals of a rhombus bisect each other at right angles and to use the Pythagorean theorem to find the side length.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the geometric property that the diagonals of a rhombus bisect each other at right angles and to use the Pythagorean theorem to find the side length.""
+}"
+InternVL2.5-8B,mathvista,262,D,C,geometric_reasoning_failure,0.95,"The model incorrectly reasoned about the geometric relationships between the triangle, the circle, and the given lengths, leading to the wrong angle calculation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly reasoned about the geometric relationships between the triangle, the circle, and the given lengths, leading to the wrong angle calculation.""
+}"
+InternVL2.5-8B,mathvista,272,A,B,visual_grounding_failure,1.0,"The model failed to correctly interpret the water level in the trough from the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the water level in the trough from the image, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,276,D,A,geometric_reasoning_failure,0.98,"The model failed to correctly apply geometric properties relating the radius, chord length, and perpendicular distance from the center to the chord.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties relating the radius, chord length, and perpendicular distance from the center to the chord.""
+}"
+InternVL2.5-8B,mathvista,281,A,B,visual_grounding_failure,1.0,"The model failed to correctly associate the visual label '3 main veins' with the option that has the least main veins, instead choosing 'pinnate' which is a different vein pattern.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the visual label '3 main veins' with the option that has the least main veins, instead choosing 'pinnate' which is a different vein pattern.""
+}"
+InternVL2.5-8B,mathvista,282,B,A,visual_grounding_failure,1.0,"The model failed to correctly interpret the food web diagram, leading to an incorrect prediction about which organism would decrease if gulls disappeared.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the food web diagram, leading to an incorrect prediction about which organism would decrease if gulls disappeared.""
+}"
+InternVL2.5-8B,mathvista,287,A,B,geometric_reasoning_failure,1.0,"The model incorrectly identified the transformation as a flip rather than a slide, indicating a misunderstanding of geometric transformations.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified the transformation as a flip rather than a slide, indicating a misunderstanding of geometric transformations.""
+}"
+InternVL2.5-8B,mathvista,290,B,E,visual_grounding_failure,1.0,"The model misread the clock image, incorrectly interpreting the time as 'quarter past' instead of 'quarter to' five.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, incorrectly interpreting the time as 'quarter past' instead of 'quarter to' five.""
+}"
+InternVL2.5-8B,mathvista,296,A,C,visual_grounding_failure,1.0,"The model miscounted the number of blue sections in the image, leading to an incorrect fraction.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model miscounted the number of blue sections in the image, leading to an incorrect fraction.""
+}"
+InternVL2.5-8B,mathvista,297,D,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about how the net folds into a cube and misidentified which cube configuration is not possible.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about how the net folds into a cube and misidentified which cube configuration is not possible.""
+}"
+InternVL2.5-8B,mathvista,300,A,D,visual_grounding_failure,1.0,"The model failed to correctly interpret the food web diagram, missing that insects (cricket) feed directly on grass and would be most directly affected by its decrease.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the food web diagram, missing that insects (cricket) feed directly on grass and would be most directly affected by its decrease.""
+}"
+InternVL2.5-8B,mathvista,303,B,A,visual_grounding_failure,1.0,The model failed to correctly interpret the pie chart segments and misjudged the relative sizes of Dark Violet and Chocolate.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the pie chart segments and misjudged the relative sizes of Dark Violet and Chocolate.""
+}"
+InternVL2.5-8B,mathvista,308,A,B,statistical_reasoning_failure,1.0,The model failed to correctly interpret the line plot and identify that Light Salmon has the greatest variation (roughness) in its values.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the line plot and identify that Light Salmon has the greatest variation (roughness) in its values.""
+}"
+InternVL2.5-8B,mathvista,310,B,A,visual_grounding_failure,0.95,"The model failed to correctly identify and compare the numbers displayed on the monitor in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and compare the numbers displayed on the monitor in the image, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,314,C,D,logical_reasoning_failure,0.98,The model failed to correctly infer the logical pattern governing the sequence of shapes and selected an option that does not continue the established pattern.,"{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern governing the sequence of shapes and selected an option that does not continue the established pattern.""
+}"
+InternVL2.5-8B,mathvista,315,D,B,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of perpendicular bisectors and triangle centers to relate the given segment lengths and solve for z.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of perpendicular bisectors and triangle centers to relate the given segment lengths and solve for z.""
+}"
+InternVL2.5-8B,mathvista,320,A,B,statistical_reasoning_failure,1.0,The model failed to correctly interpret and compare the donation amounts for arts education between Aubrey and Connor in the table.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret and compare the donation amounts for arts education between Aubrey and Connor in the table.""
+}"
+InternVL2.5-8B,mathvista,325,B,A,statistical_reasoning_failure,1.0,"The model incorrectly identified Dodger Blue as the lowest median value, failing to correctly interpret and compare the bar heights in the chart.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified Dodger Blue as the lowest median value, failing to correctly interpret and compare the bar heights in the chart.""
+}"
+InternVL2.5-8B,mathvista,326,A,D,visual_grounding_failure,1.0,"The model failed to correctly identify the most curved beak in the image, which is clearly the 'iiwi', indicating a misreading or misinterpretation of the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the most curved beak in the image, which is clearly the 'iiwi', indicating a misreading or misinterpretation of the visual information.""
+}"
+InternVL2.5-8B,mathvista,327,C,B,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric configuration and the possible length of the perpendicular from C to AB, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric configuration and the possible length of the perpendicular from C to AB, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mathvista,328,A,D,logical_reasoning_failure,0.95,"The model failed to correctly infer the analogy pattern between the shapes, leading to an invalid logical inference and selection of the wrong answer.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly infer the analogy pattern between the shapes, leading to an invalid logical inference and selection of the wrong answer.""
+}"
+InternVL2.5-8B,mathvista,331,C,B,geometric_reasoning_failure,1.0,"The model failed to recognize that the centers coincide or are positioned such that the radius of the smaller circle must also be 4, matching the larger circle's radius, indicating a misunderstanding of the geometric configuration.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the centers coincide or are positioned such that the radius of the smaller circle must also be 4, matching the larger circle's radius, indicating a misunderstanding of the geometric configuration.""
+}"
+InternVL2.5-8B,mathvista,332,D,A,geometric_reasoning_failure,1.0,The model failed to apply the triangle inequality theorem to determine which perimeter is impossible.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the triangle inequality theorem to determine which perimeter is impossible.""
+}"
+InternVL2.5-8B,mathvista,338,C,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the geometric properties and relationships involving angle bisectors and segment lengths in the parallelogram.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric properties and relationships involving angle bisectors and segment lengths in the parallelogram.""
+}"
+InternVL2.5-8B,mathvista,339,B,D,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric angle relationships (such as corresponding or alternate interior angles) to relate angle 1 to angle 14.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric angle relationships (such as corresponding or alternate interior angles) to relate angle 1 to angle 14.""
+}"
+InternVL2.5-8B,mathvista,341,D,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the geometric properties and area relationships within the parallelogram and its diagonals.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric properties and area relationships within the parallelogram and its diagonals.""
+}"
+InternVL2.5-8B,mathvista,344,E,B,geometric_reasoning_failure,1.0,"The model failed to correctly apply the geometric relationship between the tangent, radius, and center-to-point distance to solve for the diameter.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric relationship between the tangent, radius, and center-to-point distance to solve for the diameter.""
+}"
+InternVL2.5-8B,mathvista,351,A,B,statistical_reasoning_failure,1.0,"The model failed to correctly interpret the bar chart data, which clearly shows Russia has the highest transport value.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the bar chart data, which clearly shows Russia has the highest transport value.""
+}"
+InternVL2.5-8B,mathvista,353,A,B,visual_grounding_failure,0.95,"The model failed to correctly interpret the map's color coding for Arkansas and Indiana, leading to an incorrect comparison of their values.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the map's color coding for Arkansas and Indiana, leading to an incorrect comparison of their values.""
+}"
+InternVL2.5-8B,mathvista,354,B,A,visual_grounding_failure,0.95,"The model failed to correctly identify and count the small fighters and yellow matte tandem bikes in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the small fighters and yellow matte tandem bikes in the image, leading to an incorrect comparison.""
+}"
+InternVL2.5-8B,mathvista,356,B,E,visual_grounding_failure,1.0,"The model misread the clock image, confusing 'quarter past six' with 'quarter past' when the correct answer is 'quarter' past six, indicating a failure to correctly interpret the visual time shown.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, confusing 'quarter past six' with 'quarter past' when the correct answer is 'quarter' past six, indicating a failure to correctly interpret the visual time shown.""
+}"
+InternVL2.5-8B,mathvista,357,D,C,geometric_reasoning_failure,1.0,The model failed to correctly apply trigonometric relationships in the right triangle to solve for h.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply trigonometric relationships in the right triangle to solve for h.""
+}"

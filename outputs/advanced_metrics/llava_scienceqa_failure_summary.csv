@@ -1,0 +1,5 @@
+model,failure_type,count,percentage
+llava_scienceqa,chemistry_concept_error,21,36.84210526315789
+llava_scienceqa,diagram_graph_interpretation,30,52.63157894736842
+llava_scienceqa,molecular_structure_reasoning,3,5.263157894736842
+llava_scienceqa,ocr_or_visual_parsing,3,5.263157894736842

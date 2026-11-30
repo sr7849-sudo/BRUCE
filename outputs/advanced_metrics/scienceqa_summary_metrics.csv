@@ -1,0 +1,4 @@
+dataset,model,num_questions,correct,accuracy,accuracy_percent,unique_predictions,entropy,normalized_entropy
+ScienceQA-Chemistry,GPT-4.1,94,77,0.8191489361702128,81.91489361702128,3,1.5527525588591375,0.9796777893184456
+ScienceQA-Chemistry,InternVL2.5-8B,94,82,0.8723404255319149,87.2340425531915,3,1.5335557935869275,0.967565978935881
+ScienceQA-Chemistry,LLaVA-NeXT-Mistral-7B,94,37,0.39361702127659576,39.361702127659576,1,0.0,0.0

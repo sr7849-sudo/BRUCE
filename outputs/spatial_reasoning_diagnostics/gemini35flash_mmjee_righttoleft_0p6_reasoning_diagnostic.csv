@@ -1,0 +1,59 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,C,UNKNOWN,UNKNOWN,False,3.738114107400179,REASONING: For an associated,REASONING: For an associated,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,UNKNOWN,UNKNOWN,False,2.6076563708484173,REASONING: The acid strength,REASONING: The acid strength,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,UNKNOWN,UNKNOWN,False,2.809438034892082,REASONING: Analyzing the,REASONING: Analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AC,CH,CH,False,2.6476882584393024,C-CH,C-CH,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AB,UNKNOWN,UNKNOWN,False,2.8194618970155716,An analysis of the standard JEE Advanced,An analysis of the standard JEE Advanced,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,UNKNOWN,UNKNOWN,False,2.781114522367716,REASONING: The starting,REASONING: The starting,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,I,I,False,2.571851834654808,8RT}{\pi,8RT}{\pi,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,C,UNKNOWN,UNKNOWN,False,2.4416123665869236,REASONING: Since the image,REASONING: Since the image,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,D,E,E,False,5.164939783513546,REASON,REASON,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,C,UNKNOWN,UNKNOWN,False,3.3509666956961155,REASONING: Based on the,REASONING: Based on the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,ABC,A,A,False,2.9092359840869904,is a phenyl ring at the top,is a phenyl ring at the top,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,BD,UNKNOWN,UNKNOWN,False,3.8432889096438885,An analysis of the reaction scheme,An analysis of the reaction scheme,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AC,UNKNOWN,UNKNOWN,False,5.870994403958321,Based on the standard JEE,Based on the standard JEE,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,ABC,UNKNOWN,UNKNOWN,False,3.102990560233593,X is placed on one pan,X is placed on one pan,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,A,ACEFI,ACEFI,False,2.843974456191063,"reaction of P"" ""","reaction of P"" """,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,AHI,AHI,False,2.98260435834527,""" or similar.
+Ah,",""" or similar.
+Ah,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,BC,EI,EI,False,2.664162006229162,"}$)
+(iii) $\text","}$)
+(iii) $\text",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,C,C,False,2.588171511888504,"C5$.
+Then a","C5$.
+Then a",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,UNKNOWN,UNKNOWN,False,2.752814255654812,REASONING: In meso-,REASONING: In meso-,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,E,E,False,3.027512524276972,"search:
+""For","search:
+""For",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,UNKNOWN,UNKNOWN,False,3.437791507691145,s check the standard,s check the standard,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AD,AE,AE,False,4.781152702867985,REASON,REASON,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,ABD,UNKNOWN,UNKNOWN,False,3.0904220826923847,"search for the question:
+""","search for the question:
+""",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,A,UNKNOWN,UNKNOWN,False,2.8010257184505463,REASONING: The bond dissociation,REASONING: The bond dissociation,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,D,C,C,False,2.7817194871604443,4 kcal/mol or,4 kcal/mol or,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AB,UNKNOWN,UNKNOWN,False,2.620894640684128,N}^+ \,N}^+ \,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,UNKNOWN,UNKNOWN,False,2.759253479540348,REASONING: Analyzing the reaction,REASONING: Analyzing the reaction,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,BCD,UNKNOWN,UNKNOWN,False,2.6355380304157734,Based on the reaction sequence,Based on the reaction sequence,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,ABC,UNKNOWN,UNKNOWN,False,2.947801310569048,""" ""P",""" ""P",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,C,C,C,True,3.2433437146246433,"4 has OH on right, C","4 has OH on right, C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AC,UNKNOWN,UNKNOWN,False,2.8139296248555183,Based on the reaction scheme of benzene,Based on the reaction scheme of benzene,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,CEH,CEH,False,3.244471698999405,-CH}_2-\text,-CH}_2-\text,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,C,E,E,False,3.8940772488713264,$: 4 electrons (,$: 4 electrons (,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,A,A,False,2.6832978948950768,"wait, let","wait, let",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,A,A,A,True,2.7342869378626347,The question asks for a dis,The question asks for a dis,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,UNKNOWN,UNKNOWN,False,3.4835616014897823,REASONING: By analyzing the,REASONING: By analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,UNKNOWN,UNKNOWN,False,2.8708746433258057,"thought
+The user","thought
+The user",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,ABD,UNKNOWN,UNKNOWN,False,3.1582195051014423,"propylbenzene with"" ""","propylbenzene with"" """,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,D,UNKNOWN,UNKNOWN,False,2.969522036612034,An analysis of the complete JEE,An analysis of the complete JEE,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,CD,AI,AI,False,3.319730032235384,at position 4 (or,at position 4 (or,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,A,A,False,3.1857001557946205,"Wait, let's","Wait, let's",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,B,UNKNOWN,UNKNOWN,False,2.8627353087067604,Based on the reaction sequence,Based on the reaction sequence,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,D,H,H,False,4.216103304177523,{PhCH}_2\text,{PhCH}_2\text,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,C,E,E,False,2.5131337232887745,Let,Let,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,AC,UNKNOWN,UNKNOWN,False,13.688083432614803,REASONING: Tetralin,REASONING: Tetralin,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,righttoleft,0.6,righttoleft_0p6,BC,UNKNOWN,UNKNOWN,False,2.8151683174073696,An error occurred. Please try again,An error occurred. Please try again,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

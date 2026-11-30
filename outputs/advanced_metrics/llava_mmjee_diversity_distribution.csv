@@ -1,0 +1,3 @@
+model,prediction,count,percentage
+LLaVA-NeXT-Mistral-7B,A,20,0.43478260869565216
+LLaVA-NeXT-Mistral-7B,ABCD,26,0.5652173913043478

@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,benchmark_time_sec,avg_latency_sec
+GPT-4.1,mathvista,crop,0.15,crop_0p15,540,314,0.5814814814814815,58.14814814814815,781.7919956445694,1.4403133240011003

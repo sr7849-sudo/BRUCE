@@ -1,0 +1,5 @@
+ScienceQA Chemistry local index: 5
+Question: Which solution has a higher concentration of green particles?
+Choices: ['Solution B', 'neither; their concentrations are the same', 'Solution A']
+Answer index: 1
+Topic: chemistry

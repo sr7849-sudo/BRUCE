@@ -1,0 +1,12 @@
+model,perturbation,failure_type,count,total_flips,percentage
+GPT-4.1,blur,ocr_or_visual_parsing,5,5,100.0
+GPT-4.1,crop,visual_grounding_failure,5,5,100.0
+GPT-4.1,low_contrast,visual_grounding_failure,1,1,100.0
+GPT-4.1,rotate,ocr_or_visual_parsing,1,4,25.0
+GPT-4.1,rotate,visual_grounding_failure,3,4,75.0
+InternVL2.5-8B,blur,ocr_or_visual_parsing,3,3,100.0
+InternVL2.5-8B,crop,ocr_or_visual_parsing,1,5,20.0
+InternVL2.5-8B,crop,visual_grounding_failure,4,5,80.0
+InternVL2.5-8B,low_contrast,visual_grounding_failure,2,2,100.0
+InternVL2.5-8B,rotate,ocr_or_visual_parsing,2,7,28.57142857142857
+InternVL2.5-8B,rotate,visual_grounding_failure,5,7,71.42857142857143

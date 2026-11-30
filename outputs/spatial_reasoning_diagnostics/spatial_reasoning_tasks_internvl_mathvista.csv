@@ -1,0 +1,17 @@
+dataset,model,direction,severity_tag,severity
+mathvista,internvl,topdown,0p2,0.2
+mathvista,internvl,topdown,0p4,0.4
+mathvista,internvl,topdown,0p6,0.6
+mathvista,internvl,topdown,0p8,0.8
+mathvista,internvl,bottomup,0p2,0.2
+mathvista,internvl,bottomup,0p4,0.4
+mathvista,internvl,bottomup,0p6,0.6
+mathvista,internvl,bottomup,0p8,0.8
+mathvista,internvl,lefttoright,0p2,0.2
+mathvista,internvl,lefttoright,0p4,0.4
+mathvista,internvl,lefttoright,0p6,0.6
+mathvista,internvl,lefttoright,0p8,0.8
+mathvista,internvl,righttoleft,0p2,0.2
+mathvista,internvl,righttoleft,0p4,0.4
+mathvista,internvl,righttoleft,0p6,0.6
+mathvista,internvl,righttoleft,0p8,0.8

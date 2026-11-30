@@ -1,0 +1,364 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,C,A,A,False,9.072416931390762,"REASONING: The image shows graphs related to CMC (Critical Micelle Concentration) behavior. The first graph shows a sharp change at the CMC point with lines meeting at an angle, while the second graph shows a smooth curve approaching the CMC point. For surfactants like sodium stearate, properties typically show sharp discontinuities at the CMC.
+
+FINAL_ANSWER: A","The image shows graphs related to CMC (Critical Micelle Concentration) behavior. The first graph shows a sharp change at the CMC point with lines meeting at an angle, while the second graph shows a smooth curve approaching the CMC point. For surfactants like sodium stearate, properties typically show sharp discontinuities at the CMC.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,B,B,True,10.623891931027174,"REASONING: The image shows two carboxylic acids - structure III is benzoic acid (aromatic carboxylic acid) and structure IV is propanoic acid (aliphatic carboxylic acid). Aromatic carboxylic acids are more acidic than aliphatic carboxylic acids due to the electron-withdrawing effect of the benzene ring, which stabilizes the carboxylate anion formed after deprotonation.
+
+FINAL_ANSWER: B","The image shows two carboxylic acids - structure III is benzoic acid (aromatic carboxylic acid) and structure IV is propanoic acid (aliphatic carboxylic acid). Aromatic carboxylic acids are more acidic than aliphatic carboxylic acids due to the electron-withdrawing effect of the benzene ring, which stabilizes the carboxylate anion formed after deprotonation.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AHI,AHI,False,14.4128308147192,"I need to analyze the reaction scheme shown in the image to determine which products S and U are formed.
+
+The image shows:
+- A starting compound (appears to be methylcyclohexene based on the structure)
+- Two different reaction conditions:
+  1. HCl at 360K → product S (major)
+  2. Benzoyl peroxide, Δ → product U (major)
+
+For the HCl reaction at 360K:
+- This is an electrophilic addition following Markovnikov's rule
+- The H+ adds to the less substituted carbon, Cl- to the more substituted carbon
+- Product S should have Cl on the tertiary carbon
+
+For the benzoyl","I need to analyze the reaction scheme shown in the image to determine which products S and U are formed.
+
+The image shows:
+- A starting compound (appears to be methylcyclohexene based on the structure)
+- Two different reaction conditions:
+  1. HCl at 360K → product S (major)
+  2. Benzoyl peroxide, Δ → product U (major)
+
+For the HCl reaction at 360K:
+- This is an electrophilic addition following Markovnikov's rule
+- The H+ adds to the less substituted carbon, Cl- to the more substituted carbon
+- Product S should have Cl on the tertiary carbon
+
+For the benzoyl",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AC,ABCDI,ABCDI,False,12.530436147004366,"I can see this appears to be a chemistry question about reactions that produce propane as a major product, but the image is not clear enough for me to read the specific reaction conditions or answer options (A, B, C, D) that are listed. 
+
+Without being able to clearly see the chemical structures, reagents, or reaction conditions shown in the options, I cannot determine which reactions would produce propane as a major product.
+
+REASONING: The image quality is too poor to read the specific chemical structures and reaction conditions in the answer options needed to determine which produce propane.
+FINAL_ANSWER: Unable to determine",The image quality is too poor to read the specific chemical structures and reaction conditions in the answer options needed to determine which produce propane.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AB,ABCDI,ABCDI,False,10.965491857379675,"I can see a partial chemistry question about a reaction at 873 K that produces an aromatic compound as the major product. However, the image is incomplete - I cannot see the starting material, reaction conditions (besides temperature), or the answer options (A, B, C, D) that would be needed to answer this multiple-choice question.
+
+REASONING: The image is too incomplete to determine which options are correct as the reactants, full reaction conditions, and answer choices are not visible.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is too incomplete to determine which options are correct as the reactants, full reaction conditions, and answer choices are not visible.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AI,AI,False,14.358979262411594,"I need to analyze this reaction sequence step by step.
+
+The reaction shows:
+1. Starting material Q treated with SOCl₂/pyridine followed by AlCl₃ to give product R
+2. Product R treated with Zn-Hg/conc. HCl to give product S
+
+The first step (SOCl₂/pyridine followed by AlCl₃) appears to be converting a carboxylic acid to an acid chloride, followed by Friedel-Crafts acylation. This would form a ketone.
+
+The second step (Zn-Hg/conc. HCl) is the Clemmensen reduction, which reduces ketones","I need to analyze this reaction sequence step by step.
+
+The reaction shows:
+1. Starting material Q treated with SOCl₂/pyridine followed by AlCl₃ to give product R
+2. Product R treated with Zn-Hg/conc. HCl to give product S
+
+The first step (SOCl₂/pyridine followed by AlCl₃) appears to be converting a carboxylic acid to an acid chloride, followed by Friedel-Crafts acylation. This would form a ketone.
+
+The second step (Zn-Hg/conc. HCl) is the Clemmensen reduction, which reduces ketones",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,I,I,False,13.745877534151077,"I can see a graph with a curve, but the image appears to be incomplete or cut off. The visible portion shows a coordinate system with a curve in the lower left quadrant, and some text mentioning ""the ratio of the"" and ""seeds, respectively, is"" along with ratio options ""1.224"" and "".128 : 1"". However, I cannot see the complete question, the full graph, or all the answer options clearly enough to determine what is being asked or what the correct answer should be.
+
+REASONING: The image is incomplete and does not show the full question or all answer options clearly enough to determine the correct answer.
+FINAL_ANSWER: Unable to determine from incomplete image",The image is incomplete and does not show the full question or all answer options clearly enough to determine the correct answer.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,C,B,B,False,9.30484964326024,"REASONING: Looking at the structures, Q and S are the same molecule - both show a cyclohexane ring with an OH group and two substituents (CH3 and C2H5) on adjacent carbons. They are just drawn from different perspectives but represent the same compound.
+
+FINAL_ANSWER: B","Looking at the structures, Q and S are the same molecule - both show a cyclohexane ring with an OH group and two substituents (CH3 and C2H5) on adjacent carbons. They are just drawn from different perspectives but represent the same compound.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,D,D,D,True,12.756678562611341,"REASONING: Looking at the structures, I need to identify which one represents 2-hydroxy-3-methylpent-3-enoic acid. This compound should have a 5-carbon chain with a double bond at position 3, a hydroxyl group at position 2, a methyl branch at position 3, and a carboxylic acid group. Structure (B) shows a carboxylic acid with OH at carbon 2, and two terminal alkynes with a methyl branch, which doesn't match. Structure (D) shows a carboxylic acid with OH at carbon 2, two terminal alkynes, and appears to have the correct carbon skeleton for the required compound.
+
+FINAL_ANSWER: D","Looking at the structures, I need to identify which one represents 2-hydroxy-3-methylpent-3-enoic acid. This compound should have a 5-carbon chain with a double bond at position 3, a hydroxyl group at position 2, a methyl branch at position 3, and a carboxylic acid group. Structure (B) shows a carboxylic acid with OH at carbon 2, and two terminal alkynes with a methyl branch, which doesn't match. Structure (D) shows a carboxylic acid with OH at carbon 2, two terminal alkynes, and appears to have the correct carbon skeleton for the required compound.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,C,I,I,False,10.585815336555243,"I need to analyze the relationship between compounds P, Q, R, and S shown in the image. These appear to be different stereoisomers of a sugar molecule (likely ribose based on the partial text visible).
+
+Looking at the structures:
+- P and Q appear to be mirror images of each other (enantiomers)
+- R and S appear to be mirror images of each other (enantiomers)
+- P and R are not mirror images but are stereoisomers (diastereomers)
+- P and S are not mirror images but are stereoisomers (diastereomers)
+- Q and R are not mirror images but are stereoisomers (diastereomers)
+- Q","I need to analyze the relationship between compounds P, Q, R, and S shown in the image. These appear to be different stereoisomers of a sugar molecule (likely ribose based on the partial text visible).
+
+Looking at the structures:
+- P and Q appear to be mirror images of each other (enantiomers)
+- R and S appear to be mirror images of each other (enantiomers)
+- P and R are not mirror images but are stereoisomers (diastereomers)
+- P and S are not mirror images but are stereoisomers (diastereomers)
+- Q and R are not mirror images but are stereoisomers (diastereomers)
+- Q",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,ABC,D,D,False,12.412658162415028,"REASONING: The question asks about the order of delocalization in conjugate bases. When these compounds lose a proton, the resulting negative charge can be delocalized. Compound V (acetylene) has sp hybridized carbons making it most acidic with least delocalization. Compound IV (cyclopentadiene) can form an aromatic cyclopentadienyl anion with extensive delocalization. Compound III (toluene) has limited delocalization through the benzene ring. Compound II has a nitro group that can strongly delocalize the negative charge through resonance.
+
+FINAL_ANSWER: D","The question asks about the order of delocalization in conjugate bases. When these compounds lose a proton, the resulting negative charge can be delocalized. Compound V (acetylene) has sp hybridized carbons making it most acidic with least delocalization. Compound IV (cyclopentadiene) can form an aromatic cyclopentadienyl anion with extensive delocalization. Compound III (toluene) has limited delocalization through the benzene ring. Compound II has a nitro group that can strongly delocalize the negative charge through resonance.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,BD,D,D,False,13.160054042935371,"REASONING: The reaction sequence shows: (i) Zn-Hg/HCl (Clemmensen reduction) followed by (ii) H3PO4, which converts a carbonyl to an alkene. Then (i) CH3MgBr (Grignard reagent) adds to a carbonyl, (ii) H3O+ protonates the alkoxide, and (iii) H2SO4/Δ causes dehydration. Structure S shows the product after these transformations, with a new ring formed via intramolecular cyclization.
+
+FINAL_ANSWER: D","The reaction sequence shows: (i) Zn-Hg/HCl (Clemmensen reduction) followed by (ii) H3PO4, which converts a carbonyl to an alkene. Then (i) CH3MgBr (Grignard reagent) adds to a carbonyl, (ii) H3O+ protonates the alkoxide, and (iii) H2SO4/Δ causes dehydration. Structure S shows the product after these transformations, with a new ring formed via intramolecular cyclization.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AC,AI,AI,False,14.19245771318674,"I can see a unit cell diagram showing a crystal structure with a cation M and anion X. The diagram shows a cubic unit cell with an atom at the center (likely the cation M based on the filled circle representation).
+
+Looking at the structure:
+- There's a filled circle (black dot) at the center of the cube
+- This represents a body-centered cubic (BCC) structure for the cation M
+- The anions X would be at the corners of the cube (not explicitly shown but implied)
+
+For a body-centered cubic structure where the cation is at the body center and anions are at corners:
+- The cation has coordination number 8 (touches 8 corner atoms)
+- The anion has coordination","I can see a unit cell diagram showing a crystal structure with a cation M and anion X. The diagram shows a cubic unit cell with an atom at the center (likely the cation M based on the filled circle representation).
+
+Looking at the structure:
+- There's a filled circle (black dot) at the center of the cube
+- This represents a body-centered cubic (BCC) structure for the cation M
+- The anions X would be at the corners of the cube (not explicitly shown but implied)
+
+For a body-centered cubic structure where the cation is at the body center and anions are at corners:
+- The cation has coordination number 8 (touches 8 corner atoms)
+- The anion has coordination",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,ABC,BD,BD,False,7.523008391261101,"REASONING: The image shows a magnetic balance setup where a sample in a pan experiences downward deflection in a magnetic field. This downward deflection indicates the sample is being attracted into the magnetic field, which is characteristic of paramagnetic substances that have unpaired electrons.
+
+FINAL_ANSWER: BD","The image shows a magnetic balance setup where a sample in a pan experiences downward deflection in a magnetic field. This downward deflection indicates the sample is being attracted into the magnetic field, which is characteristic of paramagnetic substances that have unpaired electrons.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,A,AI,AI,False,17.34422581642866,"I need to analyze the given reaction and determine which graphs correctly represent it.
+
+The reaction shows:
+- A tertiary alkyl bromide (with three methyl groups attached to the carbon bearing Br)
+- Converting to a tertiary alcohol (product Q) + NaBr
+
+This is an SN1 reaction because:
+1. Tertiary alkyl halide favors SN1 mechanism
+2. The reaction proceeds through a carbocation intermediate
+3. It follows first-order kinetics (rate depends only on substrate concentration)
+
+For SN1 reactions:
+- Rate = k[substrate]
+- It's a first-order reaction
+- The concentration decreases exponentially with time
+- A plot of ln([P]/","I need to analyze the given reaction and determine which graphs correctly represent it.
+
+The reaction shows:
+- A tertiary alkyl bromide (with three methyl groups attached to the carbon bearing Br)
+- Converting to a tertiary alcohol (product Q) + NaBr
+
+This is an SN1 reaction because:
+1. Tertiary alkyl halide favors SN1 mechanism
+2. The reaction proceeds through a carbocation intermediate
+3. It follows first-order kinetics (rate depends only on substrate concentration)
+
+For SN1 reactions:
+- Rate = k[substrate]
+- It's a first-order reaction
+- The concentration decreases exponentially with time
+- A plot of ln([P]/",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AI,AI,False,13.840552650392056,"REASONING: The image shows four compounds (I-IV) with different substituents. Compound I has NH2 and NO2 groups, II has two NO2 groups, III has NH2 and three NO2 groups, and IV has N(CH3)2 and three NO2 groups. The question asks about dipole moments. NH2 and N(CH3)2 are electron-donating groups while NO2 is electron-withdrawing. In compound I, NH2 and NO2 are para to each other, creating a large dipole. In II, the two NO2 groups are meta, giving some dipole. In III and IV, the multiple NO2 groups and the electron-donating","REASONING: The image shows four compounds (I-IV) with different substituents. Compound I has NH2 and NO2 groups, II has two NO2 groups, III has NH2 and three NO2 groups, and IV has N(CH3)2 and three NO2 groups. The question asks about dipole moments. NH2 and N(CH3)2 are electron-donating groups while NO2 is electron-withdrawing. In compound I, NH2 and NO2 are para to each other, creating a large dipole. In II, the two NO2 groups are meta, giving some dipole. In III and IV, the multiple NO2 groups and the electron-donating",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,BC,B,B,False,14.179002743214369,"REASONING: The reaction shows X (reagent) converting to Q (C8H12O5, optically active acid) using KMnO4/H2SO4/heat. This is oxidative cleavage of an alkene. Working backwards from the molecular formula and the fact that Q is optically active, X must be a cyclic alkene that upon oxidative cleavage gives a dicarboxylic acid with a chiral center. Option B shows a bicyclic structure that would give the correct molecular formula upon oxidation.
+
+FINAL_ANSWER: B","The reaction shows X (reagent) converting to Q (C8H12O5, optically active acid) using KMnO4/H2SO4/heat. This is oxidative cleavage of an alkene. Working backwards from the molecular formula and the fact that Q is optically active, X must be a cyclic alkene that upon oxidative cleavage gives a dicarboxylic acid with a chiral center. Option B shows a bicyclic structure that would give the correct molecular formula upon oxidation.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,C,C,False,8.199873737990856,"REASONING: The reaction shows NaNH₂ (sodium amide) reacting with Na (sodium metal) in liquid NH₃ (liquid ammonia). This is a classic example of a disproportionation reaction where sodium amide undergoes both oxidation and reduction simultaneously.
+
+FINAL_ANSWER: C",The reaction shows NaNH₂ (sodium amide) reacting with Na (sodium metal) in liquid NH₃ (liquid ammonia). This is a classic example of a disproportionation reaction where sodium amide undergoes both oxidation and reduction simultaneously.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,A,False,8.407873190939426,"REASONING: The question asks for the most stable conformer of a cyclohexane with two OH groups and two Me groups. The first structure shows both OH groups in equatorial positions (less steric hindrance) while the second structure shows both OH groups in axial positions (more steric hindrance and 1,3-diaxial interactions).
+
+FINAL_ANSWER: A","The question asks for the most stable conformer of a cyclohexane with two OH groups and two Me groups. The first structure shows both OH groups in equatorial positions (less steric hindrance) while the second structure shows both OH groups in axial positions (more steric hindrance and 1,3-diaxial interactions).",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,I,I,False,14.593806698918343,"I can see a partial image showing what appears to be a crystal structure with ions labeled as Y (appearing as gray spheres). The question asks about the packing fraction of a structure made of cation X and anion Y.
+
+Without seeing the complete crystal structure, the full arrangement of ions, or the specific type of packing (such as rock salt, CsCl, fluorite, etc.), I cannot determine the packing fraction. The visible portion shows only Y anions but not enough information about the unit cell dimensions, coordination, or the position of X cations.
+
+REASONING: The image shows only partial information about Y anions without revealing the complete crystal structure, unit cell, or arrangement of both X and Y ions needed to calculate packing fraction.","I can see a partial image showing what appears to be a crystal structure with ions labeled as Y (appearing as gray spheres). The question asks about the packing fraction of a structure made of cation X and anion Y.
+
+Without seeing the complete crystal structure, the full arrangement of ions, or the specific type of packing (such as rock salt, CsCl, fluorite, etc.), I cannot determine the packing fraction. The visible portion shows only Y anions but not enough information about the unit cell dimensions, coordination, or the position of X cations.
+
+REASONING: The image shows only partial information about Y anions without revealing the complete crystal structure, unit cell, or arrangement of both X and Y ions needed to calculate packing fraction.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AI,AI,False,12.590581089258194,"REASONING: The image shows two Fischer projections of carbohydrates. The first structure has the CHO group at the top and CH2OH at the bottom with four chiral centers showing OH groups on the left at C2 and C3, right at C4, and left at C5. The second structure also has CHO at top and CH2OH at bottom but with OH groups on the right at C2 and C3, left at C4, and right at C5. These are different stereoisomers of hexoses.
+
+FINAL_ANSWER: The image appears to be incomplete as it doesn't show the full question or answer options. I can only see two Fischer projections and a partial statement about ""will give the product having","The image shows two Fischer projections of carbohydrates. The first structure has the CHO group at the top and CH2OH at the bottom with four chiral centers showing OH groups on the left at C2 and C3, right at C4, and left at C5. The second structure also has CHO at top and CH2OH at bottom but with OH groups on the right at C2 and C3, left at C4, and right at C5. These are different stereoisomers of hexoses.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AD,AI,AI,False,11.345906365662813,"REASONING: The image shows two organic compounds. The first compound has two nitro groups (NO2) and an iodine (I) substituent on a benzene ring. The second compound has one nitro group (NO2), a methylthio group (MeS), and a chloromethyl group (CH2Cl) on a benzene ring. Without the complete question context about what reaction with H2O2 followed by BaCl2 would produce these compounds, I cannot determine which options are correct.
+
+FINAL_ANSWER: Unable to determine without complete question context","The image shows two organic compounds. The first compound has two nitro groups (NO2) and an iodine (I) substituent on a benzene ring. The second compound has one nitro group (NO2), a methylthio group (MeS), and a chloromethyl group (CH2Cl) on a benzene ring. Without the complete question context about what reaction with H2O2 followed by BaCl2 would produce these compounds, I cannot determine which options are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,ABD,AHI,AHI,False,13.107056878507137,"I need to analyze the thermodynamic processes shown in the two diagrams.
+
+From the image, I can see:
+- A P-T diagram showing states I, II, and III with a curved path from I to II
+- An H-S diagram showing the same three states
+
+The question mentions an isothermal expansion from state I to state II, followed by an adiabatic expansion from state II to state III.
+
+For an isothermal expansion (I to II):
+- Temperature remains constant (horizontal line on P-T diagram would be expected, but the curve shown suggests this might not be perfectly isothermal)
+- Entropy increases (moves right on H-S diagram)
+- Enthalpy changes
+
+For an adi","I need to analyze the thermodynamic processes shown in the two diagrams.
+
+From the image, I can see:
+- A P-T diagram showing states I, II, and III with a curved path from I to II
+- An H-S diagram showing the same three states
+
+The question mentions an isothermal expansion from state I to state II, followed by an adiabatic expansion from state II to state III.
+
+For an isothermal expansion (I to II):
+- Temperature remains constant (horizontal line on P-T diagram would be expected, but the curve shown suggests this might not be perfectly isothermal)
+- Entropy increases (moves right on H-S diagram)
+- Enthalpy changes
+
+For an adi",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,A,I,I,False,11.46904507279396,"I can see this is a question about matching bonds with their Bond Dissociation Energies (BDE). The image shows:
+
+Column J (bonds):
+- P: C-H bond
+- Q: C-C bond  
+- R: C=C bond
+- S: C≡C bond
+
+Column K (BDE values):
+- i: 99 kcal mol⁻¹
+- ii: 83 kcal mol⁻¹
+- iii: 146 kcal mol⁻¹
+- iv: 200 kcal mol⁻¹
+
+REASONING: Bond strength increases with bond order: single < double < triple. C-","I can see this is a question about matching bonds with their Bond Dissociation Energies (BDE). The image shows:
+
+Column J (bonds):
+- P: C-H bond
+- Q: C-C bond  
+- R: C=C bond
+- S: C≡C bond
+
+Column K (BDE values):
+- i: 99 kcal mol⁻¹
+- ii: 83 kcal mol⁻¹
+- iii: 146 kcal mol⁻¹
+- iv: 200 kcal mol⁻¹
+
+REASONING: Bond strength increases with bond order: single < double < triple. C-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,D,I,I,False,13.839763440191746,"I can see this is a chemistry question about bond dissociation energies (BDE) and enthalpy of formation. The image shows some BDE values and discusses a reaction involving HCl formation.
+
+From the visible text, I can see:
+- The question discusses bond dissociation energies
+- There are BDE values given (including what appears to be values in kcal mol⁻¹)
+- The bottom portion shows ΔH° = -58 kcal mol⁻¹ for some formation reaction
+- It mentions that a formation is exothermic
+- Another formation is endothermic with ΔH° = -25 kcal mol⁻¹","I can see this is a chemistry question about bond dissociation energies (BDE) and enthalpy of formation. The image shows some BDE values and discusses a reaction involving HCl formation.
+
+From the visible text, I can see:
+- The question discusses bond dissociation energies
+- There are BDE values given (including what appears to be values in kcal mol⁻¹)
+- The bottom portion shows ΔH° = -58 kcal mol⁻¹ for some formation reaction
+- It mentions that a formation is exothermic
+- Another formation is endothermic with ΔH° = -25 kcal mol⁻¹",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AB,AH,AH,False,10.082079030573368,"REASONING: The first reaction shows a Grignard reaction followed by acid workup and reduction, which would replace Br with H, giving toluene. The second reaction shows ozonolysis of naphthalene followed by Wolff-Kishner reduction, which would cleave the aromatic ring and reduce the resulting dicarbonyl compound to give a linear alkane, not xylene.
+
+FINAL_ANSWER: None","The first reaction shows a Grignard reaction followed by acid workup and reduction, which would replace Br with H, giving toluene. The second reaction shows ozonolysis of naphthalene followed by Wolff-Kishner reduction, which would cleave the aromatic ring and reduce the resulting dicarbonyl compound to give a linear alkane, not xylene.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,BD,BD,False,10.581808850169182,"REASONING: The reaction shows CHCl3/KOH producing a foul-smelling product S, which is characteristic of the carbylamine test for primary amines. This test converts primary amines to isocyanides (carbylamines) which have a foul smell. For R to be a primary amine, it must be formed from appropriate precursors V and W.
+
+FINAL_ANSWER: BD","The reaction shows CHCl3/KOH producing a foul-smelling product S, which is characteristic of the carbylamine test for primary amines. This test converts primary amines to isocyanides (carbylamines) which have a foul smell. For R to be a primary amine, it must be formed from appropriate precursors V and W.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,BCD,BD,BD,False,9.611082538962364,"REASONING: The reaction shows phthalimide potassium salt reacting with NaOH and H3O+. This is a hydrolysis reaction where the imide bonds are cleaved to form phthalic acid (benzene-1,2-dicarboxylic acid) and ammonia. Q must be NH3 (ammonia) which is liberated from the nitrogen in the phthalimide structure.
+
+FINAL_ANSWER: BD","The reaction shows phthalimide potassium salt reacting with NaOH and H3O+. This is a hydrolysis reaction where the imide bonds are cleaved to form phthalic acid (benzene-1,2-dicarboxylic acid) and ammonia. Q must be NH3 (ammonia) which is liberated from the nitrogen in the phthalimide structure.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,ABC,BD,BD,False,10.33947354927659,"REASONING: The image shows chemical structures and reactions. Structure S is p-methylbenzenediazonium chloride, which upon treatment with H₂O produces p-cresol (T). Structure U shows two different starting materials - a carboxylic acid and an alcohol - both undergoing oxidation with KMnO₄/KOH under heat, which would produce p-toluic acid from both pathways.
+
+FINAL_ANSWER: BD","The image shows chemical structures and reactions. Structure S is p-methylbenzenediazonium chloride, which upon treatment with H₂O produces p-cresol (T). Structure U shows two different starting materials - a carboxylic acid and an alcohol - both undergoing oxidation with KMnO₄/KOH under heat, which would produce p-toluic acid from both pathways.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,C,B,B,False,10.01064845174551,"REASONING: The image shows four Fischer projections of monosaccharides. The first two structures are identical - both have all four OH groups on the same side (all on the left in the Fischer projection). The third and fourth structures are also identical to each other - both have the first two OH groups on the left and the last two OH groups on the right. Therefore, there are only 2 different monosaccharides in this mixture.
+
+FINAL_ANSWER: B","The image shows four Fischer projections of monosaccharides. The first two structures are identical - both have all four OH groups on the same side (all on the left in the Fischer projection). The third and fourth structures are also identical to each other - both have the first two OH groups on the left and the last two OH groups on the right. Therefore, there are only 2 different monosaccharides in this mixture.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AC,AC,AC,True,11.515268169343472,"REASONING: The reaction scheme shows P (likely an alcohol) reacting with HCl to form Q (likely an alkyl chloride), which then reacts with SOCl₂ to form R (likely an acyl chloride). R then undergoes Friedel-Crafts acylation with AlCl₃ to form S (likely an aromatic ketone), which is finally reduced with Zn/Hg, HCl to give a hydrocarbon. This sequence suggests S is a ketone that can form oximes with hydroxylamine and tertiary alcohols with Grignard reagents.
+
+FINAL_ANSWER: AC","The reaction scheme shows P (likely an alcohol) reacting with HCl to form Q (likely an alkyl chloride), which then reacts with SOCl₂ to form R (likely an acyl chloride). R then undergoes Friedel-Crafts acylation with AlCl₃ to form S (likely an aromatic ketone), which is finally reduced with Zn/Hg, HCl to give a hydrocarbon. This sequence suggests S is a ketone that can form oximes with hydroxylamine and tertiary alcohols with Grignard reagents.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,ABCDI,ABCDI,False,11.597320530563593,"I can see a partial chemistry question asking about ""correct option(s) for the major products Q"" with what appears to be a reaction involving phosphorus. However, the image is severely cropped and I cannot see:
+- The complete reaction scheme
+- The reactants
+- The reaction conditions
+- The answer options (A, B, C, D)
+
+REASONING: The image is too cropped to show the reaction details or answer options needed to determine the major products.
+FINAL_ANSWER: Unable to determine due to incomplete image",The image is too cropped to show the reaction details or answer options needed to determine the major products.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,C,B,B,False,8.674010623246431,"REASONING: The molecular orbital diagrams show the electronic configurations of diatomic molecules. Diagram (B) shows all bonding orbitals (1σ, 2σ, 1π) fully occupied with paired electrons and all antibonding orbitals (1σ*, 2σ*, 1π*) empty, indicating a stable ground state configuration with maximum bonding.
+
+FINAL_ANSWER: B","The molecular orbital diagrams show the electronic configurations of diatomic molecules. Diagram (B) shows all bonding orbitals (1σ, 2σ, 1π) fully occupied with paired electrons and all antibonding orbitals (1σ*, 2σ*, 1π*) empty, indicating a stable ground state configuration with maximum bonding.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,I,I,False,10.208907589316368,"I can see a partial chemistry question about major products, with some text mentioning ""eight-carbon product"" and ""Cannizzaro reaction."" However, the image is incomplete - I cannot see the actual chemical reaction, the full question, or the answer options (A, B, C, D, etc.).
+
+REASONING: The image is too partial to determine what reaction is being asked about or what the answer options are.
+FINAL_ANSWER: Unable to determine due to incomplete image",The image is too partial to determine what reaction is being asked about or what the answer options are.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,A,I,I,False,13.628188457340002,"I can see a partial chemistry question about acid hydrolysis of compound X, but the image is incomplete. I can only see fragments of text including ""ater. The acid hydrolysis of X leads to a"" and what appears to be ""OH"" at the bottom. The question options and the complete structure or identity of compound X are not visible in this image.
+
+REASONING: The image is too incomplete to determine what compound X is or what products would result from its acid hydrolysis, as the full question and answer options are not visible.
+
+FINAL_ANSWER: Unable to determine from incomplete image","The image is too incomplete to determine what compound X is or what products would result from its acid hydrolysis, as the full question and answer options are not visible.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,AI,AI,False,10.628833342343569,"I need to analyze the reaction scheme shown in the image to identify compounds P, Q, R, and S.
+
+From the image, I can see:
+- A benzene ring with CHO group undergoes Cannizzaro reaction with NaOH to form P and Q
+- R reacts with HNO₃/H₃O⁺ to form S
+- The question asks to identify P, Q, R, and S
+
+The Cannizzaro reaction of benzaldehyde (C₆H₅CHO) with NaOH produces:
+- P: Sodium benzoate (C₆H₅COONa)
+- Q: Benzyl alcohol (C₆H","I need to analyze the reaction scheme shown in the image to identify compounds P, Q, R, and S.
+
+From the image, I can see:
+- A benzene ring with CHO group undergoes Cannizzaro reaction with NaOH to form P and Q
+- R reacts with HNO₃/H₃O⁺ to form S
+- The question asks to identify P, Q, R, and S
+
+The Cannizzaro reaction of benzaldehyde (C₆H₅CHO) with NaOH produces:
+- P: Sodium benzoate (C₆H₅COONa)
+- Q: Benzyl alcohol (C₆H",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,C,C,False,6.853529132902622,"REASONING: The image shows structures of aspartame and its hydrolysis products. Aspartame is a dipeptide methyl ester composed of aspartic acid and phenylalanine. Upon hydrolysis, it breaks down into aspartic acid, phenylalanine, and methanol (from the methyl ester group).
+
+FINAL_ANSWER: C","The image shows structures of aspartame and its hydrolysis products. Aspartame is a dipeptide methyl ester composed of aspartic acid and phenylalanine. Upon hydrolysis, it breaks down into aspartic acid, phenylalanine, and methanol (from the methyl ester group).",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,ABD,AI,AI,False,14.309428375214338,"I need to analyze this organic chemistry reaction sequence to identify compound Q.
+
+Given information:
+- A compound treated with H3O+ forms phenol and compound Q
+- Q treated with NaOH followed by acidification gives a product
+- The options involve phosgene gas and reactions with OH and Cl3CCOONa
+
+Since the starting compound gives phenol upon hydrolysis with H3O+, it's likely an ester. When an ester is hydrolyzed, it gives an alcohol (phenol in this case) and a carboxylic acid (compound Q).
+
+Looking at the reaction sequence and the options provided, compound Q appears to be related to trichloroacetic acid (Cl3C","I need to analyze this organic chemistry reaction sequence to identify compound Q.
+
+Given information:
+- A compound treated with H3O+ forms phenol and compound Q
+- Q treated with NaOH followed by acidification gives a product
+- The options involve phosgene gas and reactions with OH and Cl3CCOONa
+
+Since the starting compound gives phenol upon hydrolysis with H3O+, it's likely an ester. When an ester is hydrolyzed, it gives an alcohol (phenol in this case) and a carboxylic acid (compound Q).
+
+Looking at the reaction sequence and the options provided, compound Q appears to be related to trichloroacetic acid (Cl3C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,D,D,D,True,8.34797016531229,"REASONING: The reaction shows P being converted to Q using excess Cl₂ under UV light conditions. This is a free radical halogenation reaction where UV light initiates chlorine radical formation, leading to substitution of hydrogen atoms with chlorine. With excess Cl₂, all available hydrogen atoms would be replaced, resulting in the fully chlorinated product shown in option (D).
+
+FINAL_ANSWER: D","The reaction shows P being converted to Q using excess Cl₂ under UV light conditions. This is a free radical halogenation reaction where UV light initiates chlorine radical formation, leading to substitution of hydrogen atoms with chlorine. With excess Cl₂, all available hydrogen atoms would be replaced, resulting in the fully chlorinated product shown in option (D).",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,CD,A,A,False,9.245709229260683,"REASONING: To convert compound P to Q, we need to reduce the carboxylic acid (-COOH) to an aldehyde (-CHO) while keeping the other functional groups intact. This selective reduction requires LiAlH4 followed by controlled oxidation, or using specialized reagents like DIBAL-H which can selectively reduce carboxylic acids to aldehydes at low temperatures.
+
+FINAL_ANSWER: A","To convert compound P to Q, we need to reduce the carboxylic acid (-COOH) to an aldehyde (-CHO) while keeping the other functional groups intact. This selective reduction requires LiAlH4 followed by controlled oxidation, or using specialized reagents like DIBAL-H which can selectively reduce carboxylic acids to aldehydes at low temperatures.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,A,A,False,8.552585735917091,"REASONING: The image shows two molecular structures with hydrogen atoms marked. The most acidic hydrogen would be the one that, when removed, forms the most stable conjugate base. In both structures, the marked hydrogens are on carbon atoms adjacent to double bonds, allowing for resonance stabilization of the resulting anion.
+
+FINAL_ANSWER: A","The image shows two molecular structures with hydrogen atoms marked. The most acidic hydrogen would be the one that, when removed, forms the most stable conjugate base. In both structures, the marked hydrogens are on carbon atoms adjacent to double bonds, allowing for resonance stabilization of the resulting anion.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,B,AI,AI,False,13.13469860702753,"I can see this appears to be a chemistry question about comparing properties of compounds P, Q, and R, but the image is partially cut off and I cannot see:
+1. The complete question statement
+2. The chemical structures or formulas of compounds P, Q, and R
+3. The full context of what property is being compared
+
+Without being able to see the molecular structures or the complete question, I cannot determine which statements about the order P > R > Q or R > P > Q are correct.
+
+REASONING: The image is too incomplete to identify the compounds or property being compared, making it impossible to determine the correct answer.
+FINAL_ANSWER: Unable to determine","The image is too incomplete to identify the compounds or property being compared, making it impossible to determine the correct answer.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,D,I,I,False,10.541879590600729,"I can see a partial chemistry question asking about ""products formed in the reaction sequences"" and mentioning ""carbon atom(s)"". However, the image is cut off and I cannot see the complete question, reaction sequences, or answer options (A, B, C, D, etc.).
+
+REASONING: The image is incomplete and does not show the full question, reaction sequences, or answer choices needed to solve this chemistry problem.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and does not show the full question, reaction sequences, or answer choices needed to solve this chemistry problem.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,C,C,C,True,11.74614543095231,"I can see a partial question about a dicarboxylic acid as the major product, but I cannot see the complete question, the chemical reaction or structure being asked about, or the answer options (A, B, C, D, etc.) in the image provided. The image appears to show only empty boxes or a blank form.
+
+REASONING: Without being able to see the complete question, reaction scheme, or answer options in the image, I cannot determine which option corresponds to the correct dicarboxylic acid product.
+
+FINAL_ANSWER: Unable to determine from the provided image","Without being able to see the complete question, reaction scheme, or answer options in the image, I cannot determine which option corresponds to the correct dicarboxylic acid product.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,AC,ABCDI,ABCDI,False,11.138559523969889,"I can see a chemical reaction where compound Y reacts with NaOH to produce an aromatic compound and compound Z. However, the image appears to be cut off or incomplete - I cannot see the actual chemical structures of compounds X, Y, Z or the answer options (A, B, C, D) that would be needed to answer this question.
+
+REASONING: The image is incomplete and does not show the chemical structures or answer options needed to determine the correct answer.
+FINAL_ANSWER: Unable to determine without complete information",The image is incomplete and does not show the chemical structures or answer options needed to determine the correct answer.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,lefttoright,0.6,lefttoright_0p6,BC,ABCDI,ABCDI,False,12.674120631068945,"I can see a chemical reaction where compound(s) are treated with NaOH and CaO with heat (Δ) to produce product R. This appears to be asking about decarboxylation reactions.
+
+When carboxylic acid salts are heated with NaOH and CaO (soda-lime), they undergo decarboxylation to form alkanes. This is a classic method for removing CO2 from carboxylic acids.
+
+However, I cannot see the complete question or the answer options (A, B, C, D) in the image provided. The image only shows the reaction conditions ""NaOH and CaO, Δ → R"" without showing what the starting compound(s","I can see a chemical reaction where compound(s) are treated with NaOH and CaO with heat (Δ) to produce product R. This appears to be asking about decarboxylation reactions.
+
+When carboxylic acid salts are heated with NaOH and CaO (soda-lime), they undergo decarboxylation to form alkanes. This is a classic method for removing CO2 from carboxylic acids.
+
+However, I cannot see the complete question or the answer options (A, B, C, D) in the image provided. The image only shows the reaction conditions ""NaOH and CaO, Δ → R"" without showing what the starting compound(s",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

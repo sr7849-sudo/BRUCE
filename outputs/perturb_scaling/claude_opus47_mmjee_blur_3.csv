@@ -1,0 +1,147 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,C,I,I,False,8.0521418787539,"Looking at this question, I need to identify which structure represents a meso compound.
+
+A meso compound is a molecule that contains chiral centers but is",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,I,I,False,6.05916890501976,"Looking at the four carboxylic acids shown:
+
+I. CH₃CH₂CH₂COOH (butanoic acid)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,I,I,False,6.3222549222409725,"I need to analyze the reaction scheme and identify the correct options.
+
+The reaction shows:
+- Starting material: C₆H₅Br (",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AC,AI,AI,False,5.868711598217487,"I need to analyze which reactions produce a major product.
+
+Looking at each reaction:
+
+(A) Shows an alkene with COOMe group reacting",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AB,AI,AI,False,5.732125665992498,"I need to analyze which compounds will give a positive iodoform test.
+
+The iodoform test is positive for:
+1. Methyl ket",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,I,I,False,6.3174045868217945,"I need to analyze the given reaction sequence to determine which products Q, R, and S are major products.
+
+The starting material is 4-methox",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,A,A,False,5.55773913487792,"Looking at this question about the Maxwell-Boltzmann distribution of molecular speeds:
+
+The graph shows a typical Maxwell-Boltzmann distribution curve with",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,C,I,I,False,6.064959105104208,"I need to analyze the given molecules P, Q, R, and S to determine which represent identical molecules.
+
+Looking at the structures:
+- P:",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,D,I,I,False,6.249605476856232,"I need to analyze which structures have the IUPAC name 3-ethoxy-2,4-dimethylhex-3-en",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,C,I,I,False,7.19523087516427,"Looking at this question, I need to identify which Fischer projection represents D-erythrose.
+
+D-erythrose is a 4-carbon al",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,ABC,AI,AI,False,6.389948066323996,"I need to analyze the compounds shown and their acidic properties.
+
+The image shows several compounds:
+1. A triphenylmethanol (trit",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,BD,AI,AI,False,6.4925995618104935,"I need to analyze the reaction shown and identify the correct product(s).
+
+The reaction shows a compound with a benzene ring fused to a cyclop",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AC,AI,AI,False,6.568700462579727,"Looking at the image, I can see a cubic unit cell with:
+- Black dots (•) at two corners (body diagonal positions)
+- White",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,ABC,I,I,False,5.551874827593565,"I need to analyze the three experimental setups shown in the image and determine which statements are correct.
+
+The image shows three setups:
+1.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,A,I,I,False,6.301686719059944,"I need to analyze the given reaction and determine which graphs correctly represent the partial pressure of P2 over time.
+
+The reaction is:
+P4(",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,I,I,False,5.14361435174942,"I need to analyze the given compounds I, II, III, and IV to determine their basicity order.
+
+Looking at the structures:
+- I:",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,BC,AI,AI,False,5.991739619523287,"I need to analyze the transformations of compound P shown in the image.
+
+The starting compound P appears to be cyanide addition to a carbonyl compoun",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,I,I,False,5.923305619508028,"I need to analyze the given reaction to determine the major product.
+
+The reaction shows an alkene reacting with NaNH₂ followed by treatment",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,I,I,False,5.24306158348918,"I need to analyze the conformations of cyclohexane shown in the image.
+
+The question asks about the conformations that correspond to the most stable con",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,A,A,False,7.003758452832699,"Looking at the given information:
+- A salt is made of cation X and anion Y
+- Only one face is shown for clarity
+- The",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,ADI,ADI,False,7.321563586592674,I need to analyze which compound reacts with HNO₃ to produce a compound with a degree of rotation [α]D = +52.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AD,AI,AI,False,6.404903296381235,I need to analyze which structures can be formed from Q (a phenoxide ion) reacting with PhN2+ (benzenediazonium cation,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,ABD,UNKNOWN,UNKNOWN,False,6.062666326761246,"Looking at this question about ideal gas behavior and reversible adiabatic expansion:
+
+For an ideal gas undergoing reversible adiabatic expansion from",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,A,I,I,False,6.35860051587224,"Looking at this problem, I need to find the amount of energy required to break a C-H bond.
+
+From the given information:
+- Energy require",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,D,A,A,False,7.479600191116333,"Looking at this question about energy required to break bonds in various molecules:
+
+The question asks about the energy required to break a bond in gaseous state. The",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AB,I,I,False,6.34655774384737,"I need to analyze which reaction sequence would lead to o-xylene as the major product.
+
+Looking at the starting material in each option - they all start",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,I,I,False,6.191110413521528,"I need to analyze the given reaction sequence and identify the correct options.
+
+Given reaction sequence:
+- PhCOCl + KNO₂",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,BCD,I,I,False,6.428053110837936,"Looking at this reaction, I need to analyze what happens when p-cresol (4-methylphenol) is treated with Br₂",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,ABC,I,I,False,6.269089389592409,"I need to analyze the given reaction scheme and identify the correct options.
+
+The reaction shows:
+- Starting material: 4-nitrotoluene (",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,C,I,I,False,6.694624591618776,"I need to analyze the reaction of D-glucose with aqueous NaOH to form a mixture of monosaccharides.
+
+When D-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AC,I,I,False,6.385852240025997,"I need to analyze the given reaction sequence to determine the correct statements.
+
+The reaction shows:
+1. Benzene + (CH₃CO)",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,AI,AI,False,7.049391955137253,"I need to analyze the reaction scheme and identify which compounds are formed.
+
+The reaction scheme shows:
+1. Starting material: A compound with B2O",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,C,I,I,False,6.024420008063316,"I need to analyze the molecular orbital diagrams shown for F₂ molecule in the ground state.
+
+Looking at the four diagrams (A, B",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,UNKNOWN,UNKNOWN,False,5.945337895303965,"Looking at the given reactions:
+
+1. P → Q: Mg, dry ether (Grignard reagent formation)
+2. Q",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,A,I,I,False,6.555087003856897,"I need to analyze the given disaccharide X and determine its hydrolysis products.
+
+Looking at the structure of disaccharide X, I",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,I,I,False,6.0259825848042965,"I need to analyze the given reactions to determine which statements about P, Q, R, and S are correct.
+
+Looking at the reactions:
+
+1.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,I,I,False,9.16263572871685,"I need to analyze the structures of phenylacetone and acetic acid shown in the box, then identify which option represents the correct combination of these two",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,ABD,I,I,False,5.8478149473667145,I need to analyze the reaction of iso-propylbenzene (cumene) with O₂ followed by treatment with H₃O,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,D,I,I,False,6.430944435298443,I need to analyze this reaction where a benzene ring is being chlorinated using Cl2 in the presence of FeCl3 catalyst at,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,CD,AI,AI,False,6.179121993482113,"I need to analyze the given reaction and determine which statements are correct.
+
+The reaction shows a cyclic compound P with a hydroxyl group (-OH) an",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,I,I,False,5.071171127259731,"I need to analyze the depicted hydrogen (H) positions in the hydrocarbon structures shown.
+
+Looking at the structures:
+- (A) shows a",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,B,I,I,False,5.859098348766565,"I need to analyze the reaction between benzene and the reagent shown.
+
+The reagent shown is HBr with P (phosphorus), which is",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,D,I,I,False,5.808653496205807,"I need to analyze the reaction shown in the image. The reaction shows:
+
+Benzyl chloride (C6H5CH2Cl) re",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,C,I,I,False,6.536038640886545,"I need to analyze the given chemical reactions to determine which product is formed.
+
+Looking at the reactions:
+- (A) Shows an alkene reacting",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,AC,AI,AI,False,5.775178983807564,"I need to analyze this organic chemistry reaction sequence.
+
+The reaction shows:
+1. Starting with a benzene ring with an aldehyde group (-CH",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,3,blur_3,BC,AI,AI,False,6.1680205799639225,"I need to analyze the reaction sequence shown in the image.
+
+Starting material: A phenol derivative with a methyl group
+Step 1: Li",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

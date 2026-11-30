@@ -1,0 +1,395 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata
+0,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,C,C,True,1.1344105689786375,3,2.644545177942973,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,C,False,0.5389294768683612,3,5.5665910453303695,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,A,False,0.7699899799190462,3,3.8961545971226905,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AC,B,False,0.6078026280738413,3,4.935812813951066,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] B ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AB,A,False,0.6437151613645256,3,4.660446390047271,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,A,False,0.767668894957751,3,3.9079348136999954,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.574900914914906,3,5.218290530019499,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,C,A,False,0.6719363019801676,3,4.464708918329205,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,D,A,False,0.5384971080347896,3,5.571060559541919,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,C,C,True,0.816776332911104,3,3.6729761614266963,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,ABC,A,False,0.5779728349298239,3,5.19055536643734,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,BD,A,False,0.6736894370988011,3,4.453090452062453,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AC,A,False,0.5506707681342959,3,5.447901311638843,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,ABC,A,False,0.6093949470669031,3,4.922915778083473,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,A,A,True,0.8140740473754704,3,3.685168455709691,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,A,False,0.5789295178838074,3,5.181977956429072,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,BC,A,False,0.686007275711745,3,4.373131461160446,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.7589047690853477,3,3.95306515679916,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.5760053852573037,3,5.208284638970674,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,C,False,0.5511292149312794,3,5.443369574182475,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,A,False,0.7619608943350613,3,3.9372099307248614,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AD,A,False,0.5515172746963799,3,5.4395394988335655,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,ABD,A,False,0.6861666748300195,3,4.372115566153332,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,A,A,True,0.7592465747147799,3,3.9512855242409044,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,D,C,False,0.7360451119020581,3,4.075837134829305,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AB,A,False,0.5517619610764086,3,5.437127260725675,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,B,False,0.5428370810113847,3,5.526520027722797,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] B ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,BCD,A,False,0.5947709702886641,3,5.043958346763277,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,ABC,A,False,0.795963428914547,3,3.7690173832371814,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,C,C,True,0.7912300378084183,3,3.7915648504820725,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AC,A,False,0.5946768559515476,3,5.04475661020921,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.6687263338826597,3,4.486140066567806,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,C,A,False,0.6860973229631782,3,4.372557506919475,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.7916980651207268,3,3.7893233950780556,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,A,C,False,0.6854929709807038,3,4.376412489989555,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,A,False,0.7740559671074152,3,3.875688745363928,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.6469688420183957,3,4.637008469589791,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,ABD,A,False,0.5982549330219626,3,5.014584643449762,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,D,A,False,0.5948691880330443,3,5.043125548189182,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,CD,A,False,0.5954475868493319,3,5.038226816693944,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,C,False,0.6265583359636366,3,4.788061745896411,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,B,A,False,0.5336818210780621,3,5.62132694334587,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,D,A,False,0.7356845331378281,3,4.077834812163925,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,C,C,True,0.5437987260520458,3,5.516747017375095,"[INST]  
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,AC,A,False,0.6289088889025152,3,4.770166319695664,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,LLaVA-NeXT-Mistral-7B,mmjee,blur,2,blur_2,BC,A,False,0.5803020680323243,3,5.169721366274525,"[INST]  
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+
+Answer: [/INST] A ",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

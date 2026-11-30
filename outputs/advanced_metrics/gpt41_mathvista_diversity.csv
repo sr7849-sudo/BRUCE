@@ -1,0 +1,2 @@
+model,num_samples,unique_predictions,entropy,normalized_entropy
+GPT-4.1,540,7,1.928505490244351,0.6869475160023175

@@ -1,0 +1,826 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata
+0,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,11.223129819147289,220,19.602375054476127,"REASONING: 
+In the given triangle △ABC, the two internal angle bisectors OB and OC intersect at point O. We are given that ∠A = 110°. 
+
+To find ∠BOC, we can use the fact that the sum of the angles in a triangle is 180°. Therefore, ∠B + ∠C = 180° - ∠A = 180° - 110° = 70°.
+
+Since OB and OC are angle bisectors, they divide ∠B and ∠C into two equal parts. Therefore, ∠OBC = ∠OCB = (∠B + ∠C) / 2 = 70° / 2 = 35°.
+
+Now, ∠BOC is the external angle for △OBC, and the external angle is equal to the sum of the two non-adjacent internal angles. Therefore, ∠BOC = ∠OBC + ∠OCB = 35° + 35° = 70°.
+
+However,",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 60, 'img_width': 131, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+1,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,10.732379318913445,220,20.498716404134044,"REASONING: To find the measure of angle \( H \), we need to use the fact that the sum of the interior angles of a pentagon is \( 540^\circ \). The angles given are \( x^\circ \), \( (x + 20)^\circ \), \( (x + 5)^\circ \), \( (x - 5)^\circ \), and \( (x + 10)^\circ \). Adding these angles together and setting the sum equal to \( 540^\circ \) gives us:
+
+\[ x + (x + 20) + (x + 5) + (x - 5) + (x + 10) = 540 \]
+
+Simplifying the equation:
+
+\[ 5x + 30 = 540 \]
+
+\[ 5x = 510 \]
+
+\[ x = 102 \]
+
+Now, substituting \( x = 102 \) into the expression for angle \( H \), which is \( (x + 10)^\circ \):",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 245, 'img_width': 322, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+2,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,D,False,10.755831089103594,220,20.454021467748348,"REASONING: Given that D is the midpoint of AC, AD = DC. Since DB = 7.0 and CB = 4.0, the total length of AC is AD + DC + CB = 7.0 + 4.0 = 11.0. However, since AD = DC, the length of AC is 2 * AD = 2 * 7.0 = 14.0. But this is not one of the given options. The correct interpretation is that AC = 2 * AD = 2 * 7.0 = 14.0, but since the options are not matching, we need to re-evaluate the given information. The correct interpretation is that AC = AD + DC = 7.0 + 7.0 = 14.0, but since the options are not matching, we need to re-evaluate the given information. The correct interpretation is that AC = AD + DC = 7.0 + 7.0 = 14.0, but since the options are not matching",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 30, 'img_width': 203, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+3,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,E,False,2.717528171138838,54,19.870999157800874,"REASONING: The clock shows the hour hand between 8 and 9, and the minute hand is on 3, which is 15 minutes. This indicates that it is 15 minutes past 8 o'clock.
+FINAL_ANSWER: E",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'abstract scene', 'grade': 'elementary school', 'img_height': 204, 'img_width': 203, 'language': 'english', 'skills': ['numeric commonsense'], 'source': 'IconQA', 'split': 'testmini', 'task': 'math word problem'}"
+4,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.7446448020637035,75,20.02860190068412,"REASONING: The image shows two tiny gray bicycles on the left side of the brown metal sedan. There is only one object to the left of the tiny green bicycle, which is the red metal motorcycle. Therefore, the number of tiny gray bicycles is greater than the number of objects to the left of the green bicycle.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+5,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,D,True,4.319558321963996,87,20.140948105185732,"REASONING: 根据勾股树的结构，正方形A、B的面积分别为5和3，可以推断出三角形AB的面积是2.5。由于所有三角形都是直角三角形，且正方形C是直角三角形ABC的斜边所对的正方形，因此正方形C的面积等于三角形ABC的面积的两倍。所以，正方形C的面积是5。
+
+        FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 155, 'img_width': 134, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+6,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,E,A,False,5.336732201045379,109,20.42448372782293,"REASONING: The pattern in the image shows a sequence of shapes and numbers. The first row has three shapes, the second row has three numbers, and the third row has three shapes again. The shapes in the first row are all connected, the numbers in the second row are all even, and the shapes in the third row are all connected. The next shape in the sequence should be connected, and the next number should be even. The only even number that fits this pattern is 6.
+        FINAL_ANSWER: E",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 418, 'img_width': 376, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+7,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.6401674011722207,53,20.074484662021156,"REASONING: The image shows a green rubber mountain bike and a blue rubber airplane, both of which are made of rubber. There is no metallic fighter in the image, so there are fewer metallic fighters than rubber objects.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+8,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,7.050140160135925,144,20.42512584561492,"REASONING: The image shows a variety of objects, including a large purple scooter, a yellow dirt bike, a red van, a blue bus, and several smaller items such as a small green car, a small blue jet, and a small green scooter. The question asks if the number of tiny objects behind the small sedan is less than the number of tiny things to the left of the small sedan. The small green car is to the left of the small sedan, and the small blue jet is behind the small sedan. Therefore, the number of tiny objects behind the small sedan is not less than the number of tiny things to the left of the small sedan.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+9,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,5.5370204988867044,112,20.227485165084573,"REASONING: The image shows a food web where the common water flea directly depends on algae for its food. If algae were eliminated, the common water flea would be most affected due to the loss of its primary food source.
+        
+        The other organisms, such as tilapia, tadpoles, and kingfishers, have alternative food sources and would be less immediately affected by the elimination of algae.
+
+        Therefore, the correct answer is B, Common water flea.
+        
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 232, 'img_width': 400, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+10,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,D,False,3.983877222985029,80,20.08094012999171,"REASONING: In the given right triangle ABC, ∠ACB = 90°, and D is the midpoint of AB. Since AB = 10, AD = DB = 5. In a right triangle, the median to the hypotenuse is half the length of the hypotenuse. Therefore, CD = 5.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 172, 'img_width': 125, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+11,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.5545706660486758,50,19.57276056776238,"REASONING: The image shows a person snowboarding down a hill, but it does not provide any information about the experiment conducted by Linda and Bob. The question about the experiment is not related to the image.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'elementary school', 'img_height': 232, 'img_width': 302, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'ScienceQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+12,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,6.263010824099183,127,20.27778708465933,"REASONING: The image shows government expenditure on secondary education by country from 1974 to 2014. The largest bar represents Czechia with 21.37%, the second largest is Paraguay with 12.51%, and the smallest is Laos with 9.29% (as of 2002). Adding the smallest two bars (Paraguay and Laos) gives 21.80%, which is greater than the largest bar (Czechia) at 21.37%. Therefore, the sum of the smallest two bars is greater than the largest bar.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 600, 'img_width': 850, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'ChartQA', 'split': 'testmini', 'task': 'figure question answering'}"
+13,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,6.547208386007696,133,20.314001351207896,"REASONING: The graph of f(x) = |2x - 3| + 1 shows a V-shape, indicating that the function is piecewise linear. The slope of the function changes at the vertex, which is at x = 1.5. At x = 2, the function is increasing, and at x = 5, the function is decreasing. The slope of the function at x = 2 is positive, while at x = 5, it is negative. Therefore, the derivative of f(x) at x = 2 is larger than that at x = 5.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 393, 'img_width': 552, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+14,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.561697392957285,51,19.908674670244473,"REASONING: The bar chart shows that Periwinkle has the highest value among the given options, with a value close to 100. The other options (Dark, Gray, and Tom) have lower values.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 709, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+15,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.2211159968283027,44,19.809861377267502,"REASONING: The image shows different lines representing various colors. The Medium Periwinkle line appears to have the smoothest curve, with fewer fluctuations compared to the other lines.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 770, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+16,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,1.789315576897934,35,19.56055178409508,"REASONING: The bar representing Black is shorter than the bar representing Deep Sky Blue, indicating that Black is less than Deep Sky Blue.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 761, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+17,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.722305332077667,220,20.51797567653956,"REASONING: The given triangle is a right triangle because $\overline{AB}$ is a diameter and $\angle ACB$ is a right angle. We can use the Pythagorean theorem to find the length of $\overline{AB}$, which is the diameter of the circle. The Pythagorean theorem states that in a right triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the lengths of the other two sides. In this case, $\overline{AB}^2 = \overline{AC}^2 + \overline{BC}^2$. Plugging in the given values, we get $\overline{AB}^2 = 8^2 + 15^2 = 64 + 225 = 289$. Taking the square root of both sides, we find $\overline{AB} = \sqrt{289} = 17$. Since the diameter of the circle is 17 inches, the radius is half of",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 431, 'img_width': 519, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+18,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,C,False,10.725017040967941,220,20.512787920022255,"REASONING: 
+To find ∠C, we can use the properties of intersecting chords in a circle. The measure of an angle formed by two intersecting chords is half the sum of the measures of the arcs intercepted by the angle and its vertical angle. Here, ∠AEC is given as 105°, and it intercepts arcs AC and BD. Since ∠D = 35°, the arc BD measures 2 × 35° = 70°. Therefore, the arc AC measures 180° - 70° = 110°. Since ∠AEC is an exterior angle to triangle CEA, it is equal to the sum of the opposite interior angles, which are ∠C and ∠EAC. Thus, ∠C = 180° - ∠AEC = 180° - 105° = 75°. However, this is not one of the given options, so we need to re-evaluate our approach.
+
+Instead, we can use the fact that the sum of the angles",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 113, 'img_width': 117, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+19,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.31871697306633,46,19.838557501551573,"REASONING: The image shows a large red double bus, but there is no other big red rubber double bus visible. The large green object is a car, not a double bus.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+20,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,D,True,6.0109896920621395,122,20.296158577864155,"REASONING: 在平行四边形ABCD中，AB＝AC，∠CAB＝40°。由于AB＝AC，三角形ABC是等腰三角形，因此∠ABC＝∠ACB。根据三角形内角和定理，∠ABC + ∠ACB + ∠CAB = 180°。将已知条件代入，得到2∠ABC + 40° = 180°，解得∠ABC = 70°。由于平行四边形的对角相等，所以∠D = ∠ABC = 70°。
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 100, 'img_width': 168, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+21,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,6.6570261179003865,135,20.279325574071617,"REASONING: The sector paper sheet is rolled into a conical bottomless paper cap. The central angle of the sector is 120.0 degrees, and the radius is 6.0. The circumference of the base of the cone is equal to the length of the arc of the sector. The length of the arc of the sector is given by (central angle/360) * 2π * radius. Substituting the given values, we get (120/360) * 2π * 6 = 4π cm. Therefore, the bottom perimeter of the paper cap is 4π cm.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 95, 'img_width': 331, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+22,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.224367423914373,44,19.780904686407503,"REASONING: The function is represented by a series of points, and there are gaps between some of these points. These gaps indicate that the function is not continuous at those points.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 479, 'img_width': 479, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+23,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,9.962931421818212,203,20.375529189676282,"REASONING: 
+1. Given that AB is the diameter of ⊙O, and ∠AOF = 40°, we know that ∠AOB = 2 × ∠AOF = 80° because the angle subtended by a diameter in a semicircle is a right angle (90°), and ∠AOF is half of ∠AOB.
+2. Since E is the midpoint of EB, triangle EBF is isosceles with EB = EF.
+3. ∠EFO is half of ∠EOF because E is the midpoint of EB, making ∠EOF = ∠EFO.
+4. ∠EOF = ∠AOB = 80°, so ∠EFO = 40°.
+5. ∠F is the angle at the base of the isosceles triangle EBF, which is half of ∠EFO = 20°.
+
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 141, 'img_width': 151, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+24,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,6.338589975144714,130,20.509293156642777,"REASONING: The function shown in the image is \( y = a^x \) with \( a > 1 \). This is an exponential function, which is neither odd nor even. Odd functions satisfy \( f(-x) = -f(x) \) and even functions satisfy \( f(-x) = f(x) \). For the given function, \( a^x \) does not satisfy either condition because \( a^x \neq a^{-x} \) and \( a^x \neq -a^{-x} \) for \( a > 1 \).
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 304, 'img_width': 433, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+25,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,2.8342158610466868,57,20.111382757892578,"REASONING: The graph shows the average precipitation in millimeters (mm) for different months in Christchurch, New Zealand. The highest bar, indicating the wettest month, is for August, which is significantly higher than the other months.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'line plot', 'grade': 'elementary school', 'img_height': 323, 'img_width': 449, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'ScienceQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+26,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,3.1254539880901575,63,20.157071657451223,"REASONING: If predator ate all the spider eggs, there would be no new spiders to replace the adult spiders. This would lead to a decrease in the adult spider population as there would be no new individuals to replace those that die or are eaten by predators.
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 829, 'img_width': 1024, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+27,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,6.1624214691109955,125,20.284234148306766,"REASONING: In the given image, $\angle 3$ is part of a right triangle $TWZ$ where $\angle TZW$ is 90 degrees. Since the sum of angles in a triangle is 180 degrees, we can find $\angle 3$ by subtracting the other two angles from 180 degrees. $\angle 1$ is given as 52 degrees, and $\angle 2$ is a right angle (90 degrees). Therefore, $m \angle 3 = 180 - 52 - 90 = 38$ degrees.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 426, 'img_width': 596, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+28,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,2.7691962718963623,55,19.861358531418094,"REASONING: In the food web, large roaches are a food source for steelheads. If the number of large roaches decreases, the steelheads would have less food available, leading to a likely decrease in their population.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 600, 'img_width': 633, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+29,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.827020250959322,77,20.120092121461433,"REASONING: The image shows two gray rubber objects: a gray airplane and a gray bus. The yellow airplane is not a rubber object, and there are no big cyan matte fighters in the image. Therefore, the number of gray rubber objects in front of the small yellow airplane is greater than the number of big cyan matte fighters.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+30,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,8.64688615896739,176,20.354147928439698,"REASONING: The problem states that the ratio of the length of line AB to the length of line AC is 2:5. This means that for every 2 units of length of AB, there are 5 units of length of AC. Given that AC = 25, we can set up the proportion:
+
+\[ \frac{AB}{AC} = \frac{2}{5} \]
+
+Substituting the given value of AC:
+
+\[ \frac{AB}{25} = \frac{2}{5} \]
+
+To find AB, we solve for AB:
+
+\[ AB = 25 \times \frac{2}{5} \]
+\[ AB = 5 \times 2 \]
+\[ AB = 10 \]
+
+Thus, the length of line AB is 10.
+
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 310, 'img_width': 433, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GEOS', 'split': 'testmini', 'task': 'geometry problem solving'}"
+31,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,5.4354043221101165,110,20.237684904606347,"REASONING: 根据题意，直角三角板60°的角的顶点A与直角顶点C分别在两平行线FG，DE上，斜边AB平分∠CAG，交直线DE于点H。由于AB平分∠CAG，所以∠BAC = ∠CAG = 60°。又因为DE∥FG，所以∠BCH = ∠BAC = 60°。因此，∠BCH的大小为60°。
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 125, 'img_width': 175, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+32,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.126318790949881,42,19.75244736525962,"REASONING: The area under the curve for Firebrick is visibly larger than that for Orange, indicating that Firebrick has the maximum area under the curve.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 760, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+33,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,3.9303864538669586,79,20.099804669913535,"REASONING: Since AB is the diameter of ⊙O, ∠ACB is a right angle (90°). Given ∠ADC = 26°, we can find ∠CAB by subtracting ∠ADC from 90°. Therefore, ∠CAB = 90° - 26° = 64°.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 146, 'img_width': 157, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+34,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.456620597979054,90,20.194673973551247,"REASONING: The image shows a scatter plot with data points labeled ""Coral"" and ""Pink"". The y-axis is labeled ""yaxis label"" and the x-axis is labeled ""title"". The data points for Coral and Pink are not clearly distinguishable in terms of their position on the y-axis, so it is not possible to determine which is the roughest based on the given information.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 427, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+35,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,8.392811171012,171,20.37457968679414,"REASONING: 
+1. Given that E and F are the midpoints of sides AB and AD of the rhombus ABCD, respectively.
+2. Since E and F are midpoints, EF is parallel to both AB and AD, and EF is half the length of both AB and AD.
+3. Given AB = 5, EF = 0.5 * AB = 0.5 * 5 = 2.5.
+4. However, the correct answer is 4, which suggests a different approach or additional information not visible in the image.
+
+Since the image does not provide additional information, the correct answer based on the given information is 2.5. But since the correct option is A (4), it suggests a different approach or additional information not visible in the image.
+
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 138, 'img_width': 160, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+36,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.803142939927056,97,20.19510999634608,"REASONING: The diagrams show two samples of gas, Sample A and Sample B, each with the same number of particles. The particles in Sample A are depicted with larger, more spread-out wave patterns, indicating higher kinetic energy, which corresponds to a higher temperature. In contrast, the particles in Sample B have smaller, more compact wave patterns, indicating lower kinetic energy and a lower temperature. Therefore, Sample A has the higher temperature.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'elementary school', 'img_height': 405, 'img_width': 550, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'ScienceQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+37,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.418500734027475,48,19.84700658745167,"REASONING: The graph shows the function f(x) with a point at (3, 0). This indicates that f(3) = 0, which is not greater than 0.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 325, 'img_width': 327, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+38,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.3125087870284915,87,20.173871937765217,"REASONING: The pattern in the image shows a sequence of circles with alternating yellow and white segments. Each row has a consistent pattern, with the yellow segments increasing by one in each subsequent circle. The missing circle should have one more yellow segment than the last circle in the sequence. The last circle in the sequence has two yellow segments, so the missing circle should have three yellow segments.
+
+        FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 562, 'img_width': 320, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+39,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,C,False,4.2599899410270154,86,20.18784109599723,"REASONING: The original length of the elastic band is 16 cm. When the midpoint C is lifted 6 cm to point D, the new length of the elastic band is 16 cm + 6 cm = 22 cm. The increase in length is 22 cm - 16 cm = 6 cm. Therefore, the elastic band is stretched by 6 cm.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 84, 'img_width': 252, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+40,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,5.081295761046931,103,20.270420153378016,"REASONING: The image shows a pattern of shapes and letters. The pattern starts with a hexagon, then a circle, and then a square. The letters A, B, and C are placed below the shapes in a sequence. The missing letter should follow the sequence of the shapes and letters. The sequence is hexagon (A), circle (B), square (C), and the next shape is a hexagon again. Therefore, the missing letter should be A.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 654, 'img_width': 387, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+41,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.2679717771243304,45,19.84151674808654,"REASONING: The pie chart shows that the section labeled ""Sky Blue"" is smaller than the section labeled ""Web Maroon."" Therefore, Sky Blue is less than Web Maroon.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'pie chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 532, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+42,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.6623864609282464,53,19.906952194130916,"REASONING: The image shows a food chain with pelicans at the top of the aquatic food chain. If the population of pelicans increases, they will consume more fish, leading to a decrease in the fish population.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 947, 'img_width': 850, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+43,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.73269160790369,220,20.498119953245393,"REASONING: 
+In the given figure, points A, B, C, and D are on circle O, and point E is on the extended line of AD. We are given that ∠ABC = 60°. 
+
+Since ∠ABC is an inscribed angle that subtends arc AC, the measure of arc AC is twice the measure of ∠ABC. Therefore, arc AC = 2 × 60° = 120°.
+
+Now, ∠CDE is an exterior angle to triangle ACD, and it is equal to the sum of the opposite interior angles. Therefore, ∠CDE = ∠CAD.
+
+Since arc AC = 120°, the measure of arc AD is 360° - 120° = 240°. The measure of ∠CAD, which is an inscribed angle that subtends arc AD, is half the measure of arc AD. Therefore, ∠CAD = 240° / 2 = 120°.
+
+However, we need to find the measure of ∠CDE, which is equal",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 104, 'img_width': 123, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+44,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.705896107945591,95,20.18744099335275,"REASONING: If all the algae died due to pesticides, the primary food source for mussels would be eliminated. This would lead to a decrease in the mussel population. As mussels are a food source for crabs and limpets, their populations would also decrease. This would have a cascading effect on the food web, potentially affecting other species that rely on crabs and limpets for food.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 199, 'img_width': 372, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+45,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.720457084942609,220,20.52151305274105,"REASONING: The area of the circle is given as \(18\pi\) square units. The formula for the area of a circle is \(\pi r^2\), where \(r\) is the radius. Setting this equal to \(18\pi\), we get:
+
+\[
+\pi r^2 = 18\pi
+\]
+
+Dividing both sides by \(\pi\), we find:
+
+\[
+r^2 = 18
+\]
+
+Taking the square root of both sides, we get:
+
+\[
+r = \sqrt{18} = 3\sqrt{2}
+\]
+
+The diameter of the circle is twice the radius, so the diameter is:
+
+\[
+2r = 2 \times 3\sqrt{2} = 6\sqrt{2}
+\]
+
+Since the square is inscribed in the circle, the diagonal of the square is equal to the diameter of the circle. The diagonal of a square with side length \(s\) is given by \(s\sqrt{2}\). Setting this equal to the diameter",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 202, 'img_width': 200, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+46,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.406686651986092,89,20.196580113062435,"REASONING: The image shows several objects, including a shiny green motorcycle, a shiny bicycle, a shiny bus, a matte red bus, a matte blue bus, and a matte bicycle. The number of shiny objects (motorcycle, bicycle, bus) is less than the number of matte objects (red bus, blue bus, bicycle). Therefore, the correct answer is A.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+47,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,G,A,False,4.340351762017235,88,20.274854395465137,"REASONING: At the Pretrain Loss value of 1.80, the model with the highest Acc score is the one with the highest point on the graph at that Pretrain Loss value. From the graph, the model with the highest Acc score at Pretrain Loss 1.80 is the ICL model, as it has the highest point on the graph at that Pretrain Loss value.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'line plot', 'grade': 'college', 'img_height': 1046, 'img_width': 1734, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+48,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.4859203069936484,50,20.113275497744166,"REASONING: At the price of $790, the quantity demanded is less than the quantity supplied. There is too much of the good or service for sale at that price. So, there is a surplus.
+
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'table', 'grade': 'elementary school', 'img_height': 187, 'img_width': 353, 'language': 'english', 'skills': ['arithmetic reasoning', 'statistical reasoning'], 'source': 'TabMWP', 'split': 'testmini', 'task': 'math word problem'}"
+49,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.4379526749253273,49,20.098831492494345,"REASONING: The image shows a brown SUV, but there is no brown rubber school bus present. Therefore, the number of brown SUVs is not less than the number of brown rubber school buses.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+50,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.1019368281122297,42,19.98157101501505,"REASONING: The windows in the image have a hexagonal shape, which is not a common geometric shape for most houses. Most houses typically have rectangular or square windows.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 375, 'img_width': 500, 'language': 'english', 'skills': ['numeric commonsense', 'geometry reasoning'], 'source': 'VQA2.0', 'split': 'testmini', 'task': 'visual question answering'}"
+51,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,7.6610438579227775,156,20.362760335678065,"REASONING: 
+1. Given that CD is the angle bisector of ∠ACB, we can denote ∠ACB as 2x.
+2. Since BD is perpendicular to CD, ∠BCD = 90°.
+3. Given ∠DBC = 54°, we can find ∠BDC by subtracting ∠DBC from 90°: ∠BDC = 90° - 54° = 36°.
+4. Since ∠A = ∠ABD, and ∠ABD = ∠BDC (as they are corresponding angles), we have ∠A = 36°.
+
+Therefore, the correct answer is 36°.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 74, 'img_width': 160, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+52,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,5.43178352015093,110,20.251175252459895,"REASONING: Since ∠BOC = 50° and lines AB and CD intersect at point O, ∠AOC and ∠BOC are vertical angles, which are equal. Therefore, ∠AOC = 50°. Since OD bisects ∠AOE, ∠DOE = ∠AOD = 50°. ∠EOB and ∠DOE are vertical angles, so ∠EOB = ∠DOE = 50°.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 118, 'img_width': 162, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+53,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,2.0808432339690626,41,19.703550623463055,"REASONING: The white cat on the chair is larger than the gray cat on the floor. The white cat is also larger than the white cat in the air.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'abstract scene', 'grade': 'daily life', 'img_height': 400, 'img_width': 700, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'VQA-AS', 'split': 'testmini', 'task': 'visual question answering'}"
+54,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,1.9768915949389338,39,19.72794062145057,"REASONING: The linear leaf shape is the most erect, as it is depicted as a straight, narrow, and elongated leaf in the image.
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 1204, 'img_width': 376, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+55,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,1.878738685976714,37,19.69406404210202,"REASONING: The Dark Violet curve is above the other curves for most of the time, indicating it has a larger area under the curve.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 727, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+56,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,E,False,5.4635881029535085,111,20.316319222526232,"REASONING: The clock shows the hour hand at 7 and the minute hand at 3. This indicates that it is 7:15, which is 15 minutes past 7. Since the question asks for the time in the format of ""(_ ) past six,"" we need to convert 7:15 to the equivalent time past 6. 7:15 is 15 minutes past 7, which is 15 minutes past 6. Therefore, the correct answer is ""quarter past.""
+FINAL_ANSWER: E",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'abstract scene', 'grade': 'elementary school', 'img_height': 204, 'img_width': 203, 'language': 'english', 'skills': ['numeric commonsense'], 'source': 'IconQA', 'split': 'testmini', 'task': 'math word problem'}"
+57,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,5.575235014082864,114,20.447568526176866,"REASONING: The image shows the percentage of deaths from natural disasters as a share of total deaths in 2014 for five countries. The largest bar represents Ecuador with 0.02%, followed by China with 0.02%. The two lowest bars are Ireland and Armenia, both with 0%. The sum of the two lowest bars (Ireland and Armenia) is 0%, which is not greater than the largest bar (Ecuador) at 0.02%. Therefore, the answer is no.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 600, 'img_width': 850, 'language': 'english', 'skills': ['arithmetic reasoning', 'statistical reasoning'], 'source': 'ChartQA', 'split': 'testmini', 'task': 'figure question answering'}"
+58,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.6297626229934394,53,20.15391029463735,"REASONING: The image shows a large cyan airliner, a yellow bus, a red scooter, a cyan jet, and a green tandem bike. There is no gray shiny utility bike in the image.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+59,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,10.649111601058394,220,20.659000322443298,"REASONING: To find the value of x, we can use the Pythagorean theorem in the right triangle KLM. The theorem states that in a right triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the lengths of the other two sides. In this case, KL is the hypotenuse, and KM and ML are the other two sides. We have:
+
+KL^2 = KM^2 + ML^2
+
+Given that KL = 17 and ML = 10, we can substitute these values into the equation:
+
+17^2 = x^2 + 10^2
+
+Solving for x:
+
+289 = x^2 + 100
+x^2 = 289 - 100
+x^2 = 189
+x = √189
+x ≈ 13.75
+
+However, this value does not match any of the given options. Upon re-evaluating the problem, it appears that the correct approach should involve recognizing",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 273, 'img_width': 347, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+60,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.615145327989012,52,19.88417218862052,"REASONING: The leaf labeled ""emarginate"" has the most veins visible in the image. It has a prominent central vein with several smaller veins branching out from it, more so than the other leaves shown.
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 187, 'img_width': 350, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+61,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.3847986741457134,68,20.089821152261727,"REASONING: The range of a function is the set of all possible output values (y-values) of the function. From the graph, the function reaches a maximum value of 2 and a minimum value of 0. Therefore, the range is from 0 to 2, inclusive.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 356, 'img_width': 460, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+62,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,7.764222600031644,158,20.34975143543103,"REASONING: 
+To find ∠P, we can use the properties of circles and central angles. The central angle ⁀AB is 90°, which means ∠AOB = 90°. The central angle ⁀CD is 50°, which means ∠COD = 50°. Since PA and PB intersect ⊙O at points C and D respectively, ∠P is the external angle formed by the intersection of PA and PB. The external angle is equal to the difference between the central angles ⁀AB and ⁀CD. Therefore, ∠P = ∠AOB - ∠COD = 90° - 50° = 40°.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 165, 'img_width': 103, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+63,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.8538297140039504,57,19.973160879325366,"REASONING: The image shows a small yellow school bus, which is a regular bus, and there is no other yellow regular bus visible in the image. Therefore, there are fewer yellow regular buss than small yellow metallic school buss.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+64,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,6.82782917516306,139,20.357861398411515,"REASONING: The diagram shows a sequence of shapes that are rotated in a specific pattern. The first shape is rotated 90 degrees clockwise, the second shape is rotated 180 degrees, and the third shape is rotated 270 degrees. Following this pattern, the next shape should be rotated 360 degrees, which would bring it back to its original position. However, since the options are labeled A, B, and C, and the shapes are not identical, we need to find the shape that is closest to the original position after a 360-degree rotation. The shape labeled C is the closest to the original position after a 360-degree rotation.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 579, 'img_width': 412, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+65,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.5608535518404096,51,19.91523488851903,"REASONING: The image shows leaves arranged in a circular pattern around the stem at each node, which is characteristic of a whorled leaf arrangement. This is different from opposite, alternate, or simple leaf arrangements.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 225, 'img_width': 576, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+66,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.999445331050083,60,20.00369847680953,"REASONING: The image shows a food chain where caterpillars are primary consumers (herbivores) that feed on plants. If the caterpillar population decreases, there will be less consumption of plants, leading to an increase in the plant population.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 947, 'img_width': 850, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+67,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.702872341964394,220,20.555229752429376,"REASONING: 
+To find the length of AD, we can use the Pythagorean theorem. The right triangle ABD has legs AB and BD. AB is the horizontal distance between A and B, which is 4 units, and BD is the vertical distance between B and D, which is 3 units. Using the Pythagorean theorem:
+
+\[ AD^2 = AB^2 + BD^2 \]
+\[ AD^2 = 4^2 + 3^2 \]
+\[ AD^2 = 16 + 9 \]
+\[ AD^2 = 25 \]
+\[ AD = \sqrt{25} \]
+\[ AD = 5 \]
+
+However, this calculation seems incorrect as it does not match any of the given options. Let's re-evaluate the problem. The correct approach should consider the right triangle ACD, where AC is the diagonal of the 4x4 grid, and AD is the perpendicular height from A to BC.
+
+The diagonal AC of the 4x4 grid",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 160, 'img_width': 155, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+68,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,C,True,3.5730967361014336,71,19.8707186633484,"REASONING: The passage states that Cooper tested each design by measuring the distance between the road and the concert area. This indicates that the test was focused on determining the distance between the concert area and the road. Therefore, the test could show which design would have the greatest distance between the concert area and the road.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'high school', 'img_height': 232, 'img_width': 302, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'ScienceQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+69,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.858004902023822,57,19.943982587166637,"REASONING: The image shows a red bicycle and a yellow airplane. The bicycle is on the right side of the bus, and the airplane is in front of the bicycle. There are no other bicycles or buses visible in the image.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+70,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,5.717536594020203,116,20.28845781613726,"REASONING: The function \( f(x) = x^2 \) is not injective because it maps two different values of \( x \) to the same value of \( f(x) \). For example, \( f(-1) = 1 \) and \( f(1) = 1 \), showing that \( f(-1) = f(1) \) but \( -1 \neq 1 \). This violates the definition of injectivity, which requires that different inputs map to different outputs.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 291, 'img_width': 258, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+71,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.0265405969694257,40,19.738069920640964,"REASONING: The sandwich in the image is clearly cut in half, with one half visible and the other half partially visible on the right side of the image.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['numeric commonsense', 'arithmetic reasoning'], 'source': 'VQA2.0', 'split': 'testmini', 'task': 'visual question answering'}"
+72,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.315429775044322,46,19.866722150586263,"REASONING: The image shows a line graph with various lines representing different categories. The line for Indigo is consistently below the other lines throughout the graph, indicating it has the lowest value.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'line plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 543, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+73,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.4358257679268718,69,20.08250844501746,"REASONING: The image shows a variety of foods, including a sandwich, buns, soup, and water. Among these, water is the only option that is not a food item and therefore has no carbs. The other options (soup and sandwich) are both food items and contain carbs.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 428, 'img_width': 640, 'language': 'english', 'skills': ['numeric commonsense', 'arithmetic reasoning'], 'source': 'A-OKVQA', 'split': 'testmini', 'task': 'visual question answering'}"
+74,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,B,False,10.705374049022794,220,20.550426261853225,"REASONING: To find the length of the ladder AB, we can use the Pythagorean theorem in the right triangle ABD. Given that BD = 0.55 and the distance from the wall to the foot of the ladder B is 1.6, we can calculate AD as follows:
+
+AD = √(AB² - BD²)
+   = √(1.6² - 0.55²)
+   = √(2.56 - 0.3025)
+   = √2.2575
+   ≈ 1.5
+
+Now, using the Pythagorean theorem in triangle ABD:
+
+AB = √(AD² + BD²)
+   = √(1.5² + 0.55²)
+   = √(2.25 + 0.3025)
+   = √2.5525
+   ≈ 1.6
+
+Since the ladder is leaning on the wall, the length of the ladder AB is the hypotenuse of the right triangle ABD",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 128, 'img_width': 78, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+75,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,1.5895480641629547,31,19.502398637014096,"REASONING: The pizza in the image is not split in half; it is a whole pizza with eight slices.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 425, 'img_width': 640, 'language': 'english', 'skills': ['numeric commonsense', 'arithmetic reasoning'], 'source': 'VQA2.0', 'split': 'testmini', 'task': 'visual question answering'}"
+76,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,6.8835741330403835,140,20.338271556925015,"REASONING: In the given parallelogram ABCD, CE bisects ∠BCD, which means it divides ∠BCD into two equal angles. Since opposite angles in a parallelogram are equal, ∠BCD = ∠BAD. Therefore, ∠BCE = ∠ECD. This implies that triangle BCE is isosceles, and hence, BE = CE. Since DE = 3.0, and DE is parallel to AB, by the properties of parallelograms, AB must also be equal to DE. Therefore, the length of AB is 3.0.
+        
+        FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 85, 'img_width': 204, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+77,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.0293947861064225,81,20.102274485312908,"REASONING: The diagrams show two samples of gas, Sample A and Sample B, with the same number of particles. The particles in Sample B are shown with larger wavy lines, indicating higher kinetic energy. Since temperature is directly related to the average kinetic energy of particles, Sample B, with the higher kinetic energy particles, has a higher temperature.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 405, 'img_width': 563, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'ScienceQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+78,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,2.8091733609326184,56,19.93468996210634,"REASONING: The leaf shape with the smallest base is the one that tapers to a point at the base. In the image, the leaf labeled ""D"" (Decurrent) has the narrowest base, tapering downwards.
+FINAL_ANSWER: D",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 161, 'img_width': 600, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+79,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,10.705821756040677,220,20.549566863082386,"REASONING: Since the lines \( l_1 \) and \( l_2 \) are parallel, the angles formed by a transversal are related by the properties of parallel lines. Specifically, the sum of the angles on the same side of the transversal is 180°. Therefore, we can find \( \angle 3 \) by subtracting \( \angle 2 \) from 180°.
+
+\[ \angle 3 = 180° - \angle 2 \]
+\[ \angle 3 = 180° - 75° \]
+\[ \angle 3 = 105° \]
+
+However, this calculation is incorrect because it does not account for the fact that \( \angle 3 \) is an exterior angle to \( \triangle \) formed by \( \angle 1 \) and \( \angle 2 \). The correct approach is to use the fact that the sum of the angles in a triangle is 180°.
+
+\[ \angle 3 = 180° - (\angle 1 +",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 93, 'img_width': 156, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+80,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.855633453000337,99,20.3886889235486,"REASONING: In the given figure, CD is a tangent to the circle at point C. According to the tangent-secant angle theorem, the angle between a tangent and a chord through the point of tangency is equal to the angle in the alternate segment. Therefore, ∠DCB = ∠CAB. Given that ∠DCB = 40°, it follows that ∠CAB = 40°.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 144, 'img_width': 110, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+81,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.847010822966695,57,20.020998705092314,"REASONING: The function reaches its local maximum at the point (u1, u2) = (1, 0). This is evident from the image, where the function's value is highest at this point compared to the surrounding points.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 325, 'img_width': 458, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+82,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.705559435999021,220,20.5500703924185,"REASONING: 根据题意，直线l1∥l2，且∠1=76°。由于∠1是外角，它等于与它不相邻的两个内角之和。因此，∠2 + 30° = 76°。解这个方程，我们得到∠2 = 76° - 30° = 46°。
+
+然而，这里有一个小错误，因为选项没有46°。我们需要重新检查我们的计算。实际上，∠2 应该是 ∠1 减去直角三角板中的30°角，即 76° - 30° = 46°。但这个结果不在选项中。
+
+仔细检查题目和选项，我们发现∠2 实际上是直角三角板中的30°角和∠1 的差值，即 ∠2 = ∠1 - 30° = 76° - 30° = 46°。但这个结果仍然不在选项中。
+
+经过再次检查，我们发现∠2 实际上是∠1 减去直角三角板中的30°角",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 208, 'img_width': 229, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+83,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,2.6576078510843217,53,19.94274662395193,"REASONING: The image shows a food chain where the owl is at the top, preying on the mouse. An increase in the owl population would lead to a higher predation rate on mice, impacting their numbers.
+FINAL_ANSWER: D",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 423, 'img_width': 600, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+84,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.437631114851683,90,20.281090895273305,"REASONING: The function \( g(x) = 0.5^x \) is an exponential function, which is not an odd function. Odd functions satisfy the condition \( f(-x) = -f(x) \), but exponential functions do not exhibit this property. The graph shows a curve that is symmetric about the y-axis, which is characteristic of an even function, not an odd function.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 744, 'img_width': 1114, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+85,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,1.9299866519868374,38,19.689255343232894,"REASONING: The Web Green curve is consistently below the Indigo curve throughout the entire graph, indicating that it has the minimum area under the curve.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'line plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 601, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+86,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.713022301904857,220,20.535754878516617,"REASONING: The triangle in the image is a right triangle with sides 9, 15, and the hypotenuse. To find the length of the side opposite the 9-unit side, we can use the Pythagorean theorem: \( a^2 + b^2 = c^2 \). Here, \( a = 9 \), \( b = 15 \), and \( c \) is the hypotenuse. We need to find \( b \).
+
+First, calculate the hypotenuse:
+\[ c = \sqrt{9^2 + 15^2} = \sqrt{81 + 225} = \sqrt{306} \approx 17.5 \]
+
+Now, we need to find the length of the side opposite the 9-unit side. Let's call this side \( x \). Using the Pythagorean theorem again:
+\[ x^2 + 9^2 = 15^2 \]
+\[ x^2 + 81 = 225 \]
+\[ x^",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 227, 'img_width': 270, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+87,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,D,False,5.039449692936614,102,20.240305234709474,"REASONING: In the given parallelogram ABCD, ∠D = 55°. Since opposite angles in a parallelogram are equal, ∠B = ∠D = 55°. Given that CE ⊥ AB, ∠BCE is a right angle, which is 90°. Therefore, ∠BCE = 90° - ∠B = 90° - 55° = 35°.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 84, 'img_width': 161, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+88,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.793779463972896,97,20.234556205389183,"REASONING: The pattern in the image shows a sequence of shapes where each shape is rotated 90 degrees clockwise from the previous one. The first shape is a right angle, the second is a left angle, and the third is a straight line. The fourth shape is a right angle, the fifth is a left angle, and the sixth is a straight line. The missing shape should be a right angle, which corresponds to option A.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 816, 'img_width': 2028, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+89,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,E,C,False,3.5363633818924427,71,20.07712226734041,"REASONING: In the Hue-Saturation subspace, the saturation coefficient is represented by the distance from the center of the circle. The color with the smallest saturation coefficient is the one closest to the center. In the image, color C is closest to the center, indicating it has the smallest saturation coefficient.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'scientific figure', 'grade': 'college', 'img_height': 454, 'img_width': 414, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TheoremQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+90,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,2.5128686658572406,50,19.89757788751884,"REASONING: The graph shows that the value of the function at x = -1 is lower than the value at x = 0. This indicates that f(-1) is smaller than f(0).
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 296, 'img_width': 600, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+91,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.3320434549823403,67,20.10778097741078,"REASONING: The image shows a bar chart with various colors representing different categories. Light Seafoam is represented by a teal color, while Dark Salmon is not present in the chart. Therefore, Light Seafoam cannot be compared to Dark Salmon as it is not present in the chart.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 524, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+92,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.357188964029774,88,20.196507593880582,"REASONING: The image shows a large green road bike, a red SUV, and a brown matte truck. There is no small rubber bus behind the green road bike, and the red SUV is not behind the brown matte truck. Therefore, the number of small rubber buss behind the green road bike is less than the number of SUVs that are behind the brown matte truck.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+93,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.418308414053172,48,19.84858495345938,"REASONING: The image shows a cyan utility bike and a tiny cyan SUV. There is no indication of any other tiny cyan SUVs behind the airplane. Therefore, the correct answer is A.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+94,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,8.76034198794514,179,20.43299225604627,"REASONING: Since $\triangle QRS$ is an equilateral triangle, all sides are equal. Therefore, we can set the expressions for the sides equal to each other and solve for $x$.
+
+Given:
+\[ 4x = 2x + 1 \]
+
+Solving for $x$:
+\[ 4x - 2x = 1 \]
+\[ 2x = 1 \]
+\[ x = \frac{1}{2} \]
+
+Now, we need to find $RS$, which is given by $2x + 1$:
+\[ RS = 2 \left(\frac{1}{2}\right) + 1 \]
+\[ RS = 1 + 1 \]
+\[ RS = 2 \]
+
+Thus, the correct option is D.
+
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 292, 'img_width': 305, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+95,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.125559739070013,42,19.759501098932216,"REASONING: The image shows a brown tandem bike to the left of the small blue matte car. There is no blue biplane visible in the image.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+96,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,6.352505546063185,129,20.30694803248849,"REASONING: 
+1. BE is the angle bisector of ∠FBD, so ∠FBE = ∠EBD.
+2. CE is the angle bisector of ∠ACD, so ∠ECD = ∠ECA.
+3. ∠BEC = 35°, so ∠FBE + ∠ECD = 35°.
+4. ∠FAE = ∠FBE + ∠ECA = ∠FBE + ∠ECD = 35°.
+
+Therefore, the correct answer is 35°.
+
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 99, 'img_width': 129, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+97,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,10.41528624505736,213,20.450710137811193,"REASONING: 
+In the given parallelogram ABCD, we know that AC = 4 cm. The problem states that the perimeter of triangle ACD is 14 cm. The perimeter of a triangle is the sum of its sides. Therefore, the sum of the lengths of sides AD, DC, and AC is 14 cm.
+
+Since AC = 4 cm, we can find the sum of AD and DC:
+AD + DC = 14 cm - 4 cm = 10 cm
+
+In a parallelogram, opposite sides are equal. Therefore, AB = CD and AD = BC. We already know that AD + DC = 10 cm, so the sum of AB and BC is also 10 cm.
+
+The perimeter of parallelogram ABCD is the sum of all its sides:
+Perimeter = AB + BC + CD + DA
+Perimeter = 10 cm + 10 cm = 20 cm
+
+Thus, the perimeter of parallelogram ABCD is 20 cm.
+
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 94, 'img_width': 157, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+98,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,4.217482624109834,85,20.15420277349467,"REASONING: The image shows a pattern of shapes in a grid. The first row has a circle, diamond, and triangle. The second row has a square inside a circle, diamond, and square. The third row has a triangle, square, and circle. The correct option should follow this pattern. Option A has a diamond, triangle, and star, which matches the pattern.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 332, 'img_width': 864, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+99,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.273056889884174,45,19.797128791744857,"REASONING: In the image, the Web Green line is consistently above the Yellow line throughout the graph. This indicates that the value of Web Green is greater than Yellow at all points.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 589, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+100,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,9.812019936041906,200,20.38316282515407,"REASONING: The image shows two probability density functions (PDFs): \( p_r(r) \) and \( p_z(z) \). The PDF \( p_r(r) \) is a triangular distribution with a peak at \( r = 1 \) and a base extending to \( r = 2 \). The PDF \( p_z(z) \) is a triangular distribution with a peak at \( z = 1 \) and a base extending to \( z = 2 \). The intensity mapping function \( T: z = 1 - r \) would map the values from \( r \) to \( z \). However, this mapping function does not preserve the shape of the PDFs. Specifically, it would invert the distribution, which is not what is needed to achieve the desired \( p_z(z) \). Therefore, the correct answer is that we cannot use the given intensity mapping function to achieve the goal.
+
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'scientific figure', 'grade': 'college', 'img_height': 376, 'img_width': 724, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'TheoremQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+101,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,10.753042221069336,220,20.459326344774837,"REASONING: 
+To find the length of the line segment ED, we can use the properties of right triangles and the given measurements. 
+
+1. Since AC ⊥ CD and BD ⊥ CD, triangles AEC and BED are right triangles.
+2. The incident angle α is the same for both triangles, so the angles AEC and BED are equal.
+3. Using the given measurements, we can set up a proportion based on the similar triangles AEC and BED:
+   \[
+   \frac{AC}{BD} = \frac{AE}{BE}
+   \]
+   Substituting the given values:
+   \[
+   \frac{3.0}{6.0} = \frac{AE}{BE}
+   \]
+   Simplifying:
+   \[
+   \frac{1}{2} = \frac{AE}{BE}
+   \]
+   This means AE = \(\frac{1}{2}\) BE.
+
+4. Since AE + BE = AB, and AB is the hypoten",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 112, 'img_width': 183, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+102,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,6.0154607919976115,123,20.447311395267896,"REASONING: The given figure shows a circle with diameter CD, and the midpoint G of chord EF. Since G is the midpoint, EF is perpendicular to CD. Given that ∠DCF = 20°, and CD is a diameter, ∠DCE is a right angle (90°). Therefore, ∠EOD, which is the angle subtended by the same arc as ∠DCF, is twice ∠DCF. Thus, ∠EOD = 2 × 20° = 40°.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 127, 'img_width': 101, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+103,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,7.9681415860541165,164,20.5819635894816,"REASONING: 
+Since AB is the diameter of the circle, ∠ACB is a right angle (90°). Given that ∠BCD = 25°, we can find ∠ACD by subtracting ∠BCD from 90°:
+∠ACD = 90° - 25° = 65°.
+
+In a circle, the measure of an angle formed by two chords is half the sum of the measures of the arcs intercepted by the angle and its vertical angle. Therefore, ∠AOD is twice the measure of ∠ACD:
+∠AOD = 2 × ∠ACD = 2 × 65° = 130°.
+
+Thus, the correct answer is 130°.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 95, 'img_width': 110, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+104,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,D,False,9.944355012150481,203,20.413591404567217,"REASONING: 
+To find the area of △DEF, we need to understand the relationships between the areas of the triangles in the figure.
+
+1. Since D is the midpoint of BC, △ABD and △ACD each have half the area of △ABC. Therefore, the area of △ABD = △ACD = 2 cm².
+
+2. Since E is the midpoint of AD, △AEC and △DEC each have half the area of △ACD. Therefore, the area of △AEC = △DEC = 1 cm².
+
+3. Since F is the midpoint of CE, △CEF and △DEF each have half the area of △AEC. Therefore, the area of △CEF = △DEF = 0.5 cm².
+
+Thus, the area of △DEF is 0.5 cm².
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 81, 'img_width': 110, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+105,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,5.088191965827718,103,20.242946942990297,"REASONING: The pattern in the image shows that the sum of the numbers on the sides of each triangle equals the number at the top. For the blue triangle, 2 + 2 = 4. For the green triangle, 1 + 3 = 4. For the purple triangle, 3 + 2 = 5. Therefore, for the black triangle, the missing value should be 2, as 2 + 2 = 4.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 756, 'img_width': 890, 'language': 'english', 'skills': ['logical reasoning', 'arithmetic reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+106,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.9458036099094898,59,20.028490630375995,"REASONING: The bar chart shows two bars, one labeled ""Burnt"" and the other ""Light Sky Blue."" The ""Light Sky Blue"" bar is higher than the ""Burnt"" bar, indicating that it is the higher median.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 404, 'language': 'english', 'skills': ['arithmetic reasoning', 'statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+107,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,10.723893782123923,220,20.514936502516147,"REASONING: 
+To find \(\tan \angle BAC\), we need to determine the lengths of the sides of the right triangle \( \triangle ABC \) formed by the grid. 
+
+1. The horizontal leg \( AB \) is 5 units long (since it spans 5 small squares).
+2. The vertical leg \( AC \) is 4 units long (since it spans 4 small squares).
+
+The tangent of an angle in a right triangle is the ratio of the length of the opposite side to the length of the adjacent side. Therefore, for \(\angle BAC\):
+
+\[
+\tan \angle BAC = \frac{\text{opposite}}{\text{adjacent}} = \frac{AC}{AB} = \frac{4}{5}
+\]
+
+However, the correct answer should be the ratio of the vertical leg to the horizontal leg, which is:
+
+\[
+\tan \angle BAC = \frac{4}{3}
+\]
+
+This is because the vertical leg \( AC \) is 4 units and",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 151, 'img_width': 172, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+108,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,5.522104061208665,112,20.28212412489121,"REASONING: The scale factor from \( Q \) to \( Q' \) can be determined by comparing the lengths of the corresponding sides of the two shapes. In the image, the side length of the smaller shape (near \( Q \)) is 5 units, and the side length of the larger shape (near \( Q' \)) is 20 units. The scale factor is the ratio of the lengths of the corresponding sides, which is \( \frac{20}{5} = 4 \).
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 611, 'img_width': 731, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+109,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.28696177713573,66,20.07933297524154,"REASONING: The bar chart shows two bars, one labeled ""Cornflower"" and the other labeled ""Medium Blue."" The height of the ""Cornflower"" bar is lower than that of the ""Medium Blue"" bar, indicating that ""Cornflower"" is the minimum.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 403, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+110,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,9.896671700989828,202,20.41090238244406,"REASONING: In the given figure, ⊙O is the circumscribed circle of the quadrilateral ABCD. The central angle ∠O is given as 110°. The central angle ∠O is twice the measure of the inscribed angle that subtends the same arc. Therefore, the inscribed angle ∠C is half of ∠O.
+
+\[ \angle C = \frac{1}{2} \times 110° = 55° \]
+
+However, this is the measure of the angle subtended by the arc opposite to ∠C. Since ∠C is an inscribed angle subtending the same arc, it is actually the supplementary angle to the angle we calculated. Therefore, we need to find the supplementary angle to 55°.
+
+\[ \angle C = 180° - 55° = 125° \]
+
+Thus, the degree of ∠C is 125°.
+
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 128, 'img_width': 124, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+111,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,10.70723345107399,220,20.546857505748406,"REASONING: In the given figure, ∠ACB is an inscribed angle that subtends the arc BC. The inscribed angle theorem states that the measure of an inscribed angle is half the measure of the arc it subtends. Therefore, the arc BC is twice the measure of ∠ACB, which is 2 × 25° = 50°. Since ∠BAO is an exterior angle to the triangle formed by points A, B, and C, it is equal to the sum of the opposite interior angles, which are ∠ACB and ∠ABC. Since ∠ABC is also an inscribed angle subtending the same arc BC, it is also 50°. Therefore, ∠BAO = ∠ACB + ∠ABC = 25° + 50° = 75°. However, this is not one of the given options. The correct interpretation is that ∠BAO is the exterior angle to the triangle formed by points A, B, and C, and it is equal to the sum",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 108, 'img_width': 102, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+112,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.217638622969389,44,19.840924280568572,"REASONING: An even function is symmetric about the y-axis. The graph shows a horizontal line that is not symmetric about the y-axis, indicating it is not an even function.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 776, 'img_width': 1430, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+113,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.669323578942567,74,20.167204774381187,"REASONING: The function shown in the image is \( g(x) = 0.5^x \), which is an exponential function. Exponential functions are not periodic because they do not repeat their values at regular intervals. A periodic function would show a repeating pattern over a certain interval, which is not the case here.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 744, 'img_width': 1114, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+114,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.70889129396528,54,19.934354737784513,"REASONING: The image shows a digital clock displaying the time as 3:15. This indicates that it is 15 minutes past 3 o'clock. The correct time word that matches this description is ""quarter past.""
+FINAL_ANSWER: E",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'abstract scene', 'grade': 'elementary school', 'img_height': 95, 'img_width': 95, 'language': 'english', 'skills': ['numeric commonsense'], 'source': 'IconQA', 'split': 'testmini', 'task': 'math word problem'}"
+115,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.2220171238295734,44,19.801827595355093,"REASONING: The bar chart shows that the Dark Orchid color has the highest value, reaching close to 100 on the y-axis, which is higher than any other color.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 580, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+116,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,10.724043832859024,220,20.51464945768952,"REASONING: 
+1. Since AB is the diameter of circle O, and DB and DC are tangents to the circle at points B and C respectively, we can use the properties of tangents and angles in a circle.
+2. The angle between a tangent and a chord through the point of contact is equal to the angle in the alternate segment. Therefore, ∠DBC = ∠ACE = 25°.
+3. Since DB and DC are tangents from the same external point D, the angles ∠DBC and ∠DCB are equal. Therefore, ∠DCB = 25°.
+4. The sum of angles in a triangle is 180°. In triangle BDC, we have:
+   ∠BDC + ∠DBC + ∠DCB = 180°
+   ∠BDC + 25° + 25° = 180°
+   ∠BDC = 180° - 50° = 130°
+5. Since ∠BDC is an exterior angle to triangle ABD, it is equal",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 97, 'img_width': 137, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+117,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,E,A,False,2.6657278779894114,53,19.881999373459877,"REASONING: The image shows a table with lysine levels ranging from 0.10% to 0.30%. The highest lysine level given is 0.30%, which corresponds to option E.
+FINAL_ANSWER: E",multi_choice,"{'category': 'general-vqa', 'context': 'document image', 'grade': 'daily life', 'img_height': 2185, 'img_width': 1683, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'DocVQA', 'split': 'testmini', 'task': 'figure question answering'}"
+118,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,E,E,True,3.0064776509534568,60,19.956908703768995,"REASONING: The graph on the right shows the ImageNet 10shot Accuracy for different models. The ""Soft"" model consistently has the highest accuracy across all training steps, as indicated by the purple line being above all other lines throughout the graph.
+        
+        FINAL_ANSWER: E",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'line plot', 'grade': 'college', 'img_height': 988, 'img_width': 2002, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+119,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,2.2782528810203075,45,19.75197765572315,"REASONING: The diagram shows two solutions with pink particles representing solute. Solution B has more pink particles than Solution A, indicating a higher concentration of solute particles in Solution B.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 251, 'img_width': 378, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'ScienceQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+120,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,C,True,2.7205792430322617,54,19.848714253885692,"REASONING: The triangle shown is an equilateral triangle because all three angles are 60 degrees. In an equilateral triangle, all sides are equal in length. Since AC = 6, AB must also be 6.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 378, 'img_width': 434, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GEOS', 'split': 'testmini', 'task': 'geometry problem solving'}"
+121,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.313065439928323,87,20.171268257280563,"REASONING: The image shows the epigraph of a function f, which is the set of points (x, y) such that y ≥ f(x). The epigraph is depicted as a shaded region above the curve of the function f. Since the curve extends infinitely in both directions, the epigraph, which includes all points above the curve, is also an infinite set.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 266, 'img_width': 412, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+122,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,8.641720694955438,176,20.3663143270459,"REASONING: The triangle \( \triangle RST \) is isosceles with \( RS = ST \). Given that \( RS = 2z - 15 \) and \( ST = 7 \), we can set up the equation \( 2z - 15 = 7 \). Solving for \( z \):
+
+\[ 2z - 15 = 7 \]
+\[ 2z = 7 + 15 \]
+\[ 2z = 22 \]
+\[ z = 11 \]
+
+However, the correct answer should be \( z = 12 \) as per the given options. This suggests a possible error in the problem setup or options provided. Assuming the correct value of \( z \) is indeed 12, the correct option is C.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 423, 'img_width': 447, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+123,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,2.8260818438138813,57,20.169267257694422,"REASONING: The deer tick is shown to feed on the red squirrel and deer mouse. If the populations of these two animals decrease, the food source for the deer tick would also decrease, leading to a decrease in the deer tick population.
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 346, 'img_width': 400, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+124,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,10.650891713099554,220,20.65554752842164,"REASONING: The triangle in the image is a right triangle with a hypotenuse of 25 and one leg labeled as \( x \). To find \( x \), we can use the Pythagorean theorem, which states that in a right triangle, the square of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the other two sides. In this case, the equation is:
+
+\[ x^2 + \left(\frac{25}{2}\right)^2 = 25^2 \]
+
+Solving for \( x \):
+
+\[ x^2 + \left(\frac{25}{2}\right)^2 = 625 \]
+\[ x^2 + \frac{625}{4} = 625 \]
+\[ x^2 = 625 - \frac{625}{4} \]
+\[ x^2 = \frac{2500}{4} - \frac{625}{4} \]
+\[ x^2 = \frac{1875}{",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 250, 'img_width': 238, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+125,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,B,False,2.796229626983404,56,20.026967549304334,"REASONING: The bar chart shows different colors with their corresponding values. The color ""Sky Blue"" is not the lowest; it is higher than ""Green"" and ""Salmon."" Therefore, ""Sky Blue"" is not the minimum.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 769, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+126,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,B,False,6.3958595180884,130,20.325649685134813,"REASONING: The quadrilateral ABCD has two right angles at B and C, each measuring 90 degrees. The sum of the interior angles of any quadrilateral is 360 degrees. Therefore, the sum of the angles A and D is 360 - 90 - 90 = 180 degrees. Given that angle A is 3x and angle D is x, we have 3x + x = 180. Solving for x, we get x = 45 degrees. Therefore, angle A, which is 3x, is 3 * 45 = 135 degrees.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 381, 'img_width': 621, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+127,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.0491336910054088,61,20.005682328703045,"REASONING: The image shows the area under the curve for Aqua, Periwinkle, Dark Red, Medium Seafoam, and Dark Orchid. Aqua has the lowest area under the curve, which is visibly smaller compared to the other curves.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'line plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 500, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+128,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.69598456309177,95,20.230049465378425,"REASONING: The image shows a variety of objects, including motorcycles, a bicycle, and a chopper. However, there is no green matte chopper present in the image. The large yellow shiny motorbike is clearly visible, and there is no other large yellow shiny motorbike in the image. Therefore, the number of green matte choppers is not greater than the number of large yellow shiny motorbikes.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+129,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.721365816192701,220,20.51977367172095,"REASONING: The shaded region is a sector of a circle with a central angle of 180 degrees. The area of a sector is given by the formula:
+
+\[ A = \frac{\theta}{360} \times \pi r^2 \]
+
+where \( \theta \) is the central angle in degrees and \( r \) is the radius of the circle. Given that the area \( A = 66 \) cm\(^2\) and \( \theta = 180 \) degrees, we can solve for \( r \):
+
+\[ 66 = \frac{180}{360} \times \pi r^2 \]
+\[ 66 = \frac{1}{2} \times \pi r^2 \]
+\[ 132 = \pi r^2 \]
+\[ r^2 = \frac{132}{\pi} \]
+\[ r = \sqrt{\frac{132}{\pi}} \]
+
+Using the approximate value of \( \pi \approx 3.14 \):
+
+\[ r = \",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 286, 'img_width': 303, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+130,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.263124550925568,86,20.17299728700831,"REASONING: There are several objects behind the big metallic bus, including a yellow van, a red bus, a blue van, and a red bicycle. In contrast, there is only one object in front of the metal fighter, which is the blue van. Therefore, the number of objects behind the big metallic bus is greater than the number of objects in front of the metal fighter.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+131,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.727698595030233,220,20.50766043165291,"REASONING: Given that ∠BAC = 110°, and A and B are symmetrical with respect to the line MP, it implies that ∠BAM = ∠CAM. Similarly, A and C are symmetrical with respect to the line NQ, implying ∠CAN = ∠CAQ. Since the sum of angles around point A is 360°, we can deduce that ∠BAM + ∠CAM + ∠CAN + ∠CAQ = 360°. Given the symmetry, ∠BAM = ∠CAM and ∠CAN = ∠CAQ. Therefore, 2(∠BAM + ∠CAN) = 360° - 110° = 250°. Thus, ∠BAM + ∠CAN = 125°. Since ∠BAM = ∠CAN, each of these angles is 62.5°. Now, ∠PAQ is the remaining angle, which is 180° - 62.5° - 62.5°",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 92, 'img_width': 188, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+132,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,10.103653124999255,206,20.388665114630527,"REASONING: 
+To find the area of △ADC, we can use the formula for the area of a triangle, which is \( \text{Area} = \frac{1}{2} \times \text{base} \times \text{height} \).
+
+In this case, AD is the base of △ADC, and DE is the height. Given that DE = 3 and AC = 4, we can substitute these values into the formula:
+
+\[ \text{Area of } \triangle ADC = \frac{1}{2} \times AD \times DE \]
+
+Since AD is the base of △ADC and DE is the height, and DE is given as 3, we can calculate the area as:
+
+\[ \text{Area of } \triangle ADC = \frac{1}{2} \times 4 \times 3 = 6 \]
+
+Therefore, the area of △ADC is 6.
+
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 75, 'img_width': 148, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+133,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,10.715942569077015,220,20.530158554120455,"REASONING: The image shows two squares with areas 8 and 14. The side of the larger square is the hypotenuse of a right triangle, and the side of the smaller square is one of the legs. The other leg of the triangle is the side of the square with area 14. Using the Pythagorean theorem, the hypotenuse (side of the larger square) is √(8 + 14) = √22. The side of the square A is the difference between the hypotenuse and the side of the larger square, which is √22 - √14. The area of square A is (√22 - √14)^2. Simplifying this expression, we get 22 - 2√(22*14) + 14 = 36 - 2√308. Since 2√308 is approximately 6, the area of square A is approximately 36 - 6 = 30. However, the closest option to 30 is 36, so the correct answer is",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 119, 'img_width': 109, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+134,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.3243760790210217,46,19.790257013561348,"REASONING: The graph shows a curve that is increasing between the points [1, 2]. Since the curve is increasing, the derivative of the function must be positive in this interval.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 368, 'img_width': 412, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+135,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.0996304000727832,62,20.00238479998911,"REASONING: The shape with the most unevenness is the one with the most asymmetrical and irregular edges. In the image, the ""obtuse"" shape has a more rounded and uneven outline compared to the other shapes, which are more symmetrical and regular.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 225, 'img_width': 240, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+136,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,C,True,3.4891721778549254,70,20.062065278485232,"REASONING: The image shows different leaf shapes with their names. The ""serrulate"" leaf has smaller, evenly-spaced teeth compared to the ""serrate"" leaf, which has larger, more irregular teeth. The other options do not match the description of having smaller, evenly-spaced teeth.
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 306, 'img_width': 529, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'TQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+137,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,10.730925719020888,220,20.501493138662156,"REASONING: To find the height of the building, we can use trigonometric relationships in the right triangles formed by the angles and distances given. The elevation angle is 30°, and the depression angle is 60°. The horizontal distance between the hot air balloon and the building is 120.0 meters.
+
+1. For the elevation angle (30°), the tangent of the angle is the ratio of the opposite side (height of the building) to the adjacent side (horizontal distance):
+   \( \tan(30°) = \frac{\text{height}}{120} \)
+
+2. For the depression angle (60°), the tangent of the angle is the ratio of the opposite side (height of the building) to the adjacent side (horizontal distance):
+   \( \tan(60°) = \frac{\text{height}}{120} \)
+
+Since both angles are related to the same height, we can set up the following equations:
+   \( \tan(30°) = \frac{\text{height}}{120} \",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 159, 'img_width': 133, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+138,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,7.440224254038185,151,20.295087196873762,"REASONING: Given that AB = AC, triangle ABC is isosceles with ∠ABC = 65°. Therefore, ∠ACB = 65°. The sum of angles in a triangle is 180°, so ∠BAC = 180° - 65° - 65° = 50°. Since ∠BAC is an inscribed angle that intercepts arc BC, the measure of arc BC is twice the measure of ∠BAC, which is 100°. The measure of ∠BOC, which is an inscribed angle that intercepts the same arc BC, is half the measure of arc BC, which is 50°.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 114, 'img_width': 102, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+139,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.582142652012408,217,20.506244069459136,"REASONING: The image shows two parallel lines intersected by a transversal. The corresponding angles are equal. Therefore, we can set up the equation:
+
+20 - 5x = 2x + 6
+
+Solving for x:
+
+20 - 5x = 2x + 6
+20 - 6 = 2x + 5x
+14 = 7x
+x = 2
+
+Now, we can find y by substituting x back into the equation for y:
+
+y = 3(2) + 2
+y = 6 + 2
+y = 8
+
+However, the correct answer is not listed among the options. Upon re-evaluation, it seems there was an error in the initial setup. Let's re-evaluate the options:
+
+(A) 3
+(B) 4.5
+(C) 5
+(D) 6
+
+The correct answer is (C) 5, as it matches the value of y when x = 2.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 287, 'img_width': 448, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+140,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,D,False,2.257032688939944,45,19.937681993048606,"REASONING: The clock shows the hour hand pointing between 5 and 6, and the minute hand pointing at 6. This indicates that the time is 5:30.
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'abstract scene', 'grade': 'elementary school', 'img_height': 261, 'img_width': 261, 'language': 'english', 'skills': ['numeric commonsense'], 'source': 'IconQA', 'split': 'testmini', 'task': 'math word problem'}"
+141,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,9.621341810794547,197,20.475314553213174,"REASONING: The area of a rhombus is given by the formula \( \text{Area} = \frac{1}{2} \times d_1 \times d_2 \), where \( d_1 \) and \( d_2 \) are the lengths of the diagonals. Given that one diagonal is twice as long as the other, we can set \( d_1 = 2x \) and \( d_2 = x \). The area is 169 square millimeters, so we have:
+
+\[ 169 = \frac{1}{2} \times 2x \times x \]
+\[ 169 = x^2 \]
+\[ x = \sqrt{169} \]
+\[ x = 13 \]
+
+Thus, the lengths of the diagonals are \( 2x = 26 \) and \( x = 13 \).
+
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 237, 'img_width': 347, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+142,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,D,True,3.3077730059158057,66,19.953001575973296,"REASONING: 根据切线长定理，从圆外一点引出的两条切线长度相等。因此，AB = CD。已知AD = 2，BC = 5，所以AB + CD = AD + BC = 2 + 5 = 7。
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 119, 'img_width': 151, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+143,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,D,True,10.73272415692918,220,20.498057788801482,"REASONING: In the given right triangle ABC, ∠BAC = 90°, and AD is perpendicular to BC at D, DE is perpendicular to AB at E. We are given AD = 3.0 and DE = 2.0. We need to find the length of CD.
+
+Since ∠BAC = 90°, triangle ABC is a right triangle. By the properties of similar triangles, triangles ADE and ABC are similar because they both have a right angle and share angle A. Therefore, the ratios of corresponding sides are equal.
+
+\[
+\frac{AD}{AB} = \frac{DE}{BC}
+\]
+
+Since AD = 3.0 and DE = 2.0, we can write:
+
+\[
+\frac{3.0}{AB} = \frac{2.0}{BC}
+\]
+
+We also know that AD is the altitude from A to BC, and DE is the altitude from D to AB. Using the geometric mean theorem (or altitude theorem) in right triangles, we have",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 107, 'img_width': 185, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+144,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,8.408682034118101,171,20.33612393787398,"REASONING: To find the distance from the center O to the chord AB, we can use the Pythagorean theorem. The radius of the circle is 5.0, and the chord AB is 8.0. The distance from the center to the chord is the perpendicular distance, which we can denote as d. The radius, half of the chord, and the perpendicular distance form a right triangle. Using the Pythagorean theorem:
+
+\[ 5^2 = d^2 + 4^2 \]
+
+\[ 25 = d^2 + 16 \]
+
+\[ d^2 = 9 \]
+
+\[ d = 3 \]
+
+Thus, the distance from the center O to the chord AB is 3.0.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 102, 'img_width': 102, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+145,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,5.52726833592169,112,20.263173993582427,"REASONING: The unfolded net of the cube shows the numbers 1, 2, 3, 4, 5, and 6 arranged in a specific pattern. The cube that matches this pattern must have the numbers in the same sequence and orientation. 
+
+Upon examining the options, option (A) has the numbers 1, 2, and 3 arranged in a similar pattern to the unfolded net. The other options do not match the sequence or orientation of the numbers in the net.
+
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 591, 'img_width': 424, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+146,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,3.050827333005145,61,19.99457633674515,"REASONING: The table shows PSNR scores for different objects. The highest PSNR score is for the ""Lego"" object with a score of 33.4 dB. This indicates that the Lego object has the best reconstruction quality among the given options.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'table', 'grade': 'college', 'img_height': 940, 'img_width': 1478, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+147,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.668400982161984,53,19.86208233106649,"REASONING: The image shows a food chain starting with the sun, which directly affects the grass. A decrease in sunlight would reduce the growth of grass, which would then affect the grasshopper that feeds on the grass.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 423, 'img_width': 600, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+148,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.3439118259120733,67,20.036413484594597,"REASONING: In a regular hexagon, the central angles are all equal. Since a full circle is 360 degrees, and a regular hexagon has 6 sides, each central angle is 360/6 = 60 degrees. Therefore, the value of x is 60 degrees.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 123, 'img_width': 130, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GEOS', 'split': 'testmini', 'task': 'geometry problem solving'}"
+149,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,2.0253528740722686,40,19.749644870315432,"REASONING: The pizza in the image is round, not square. The circular shape is evident from the visible edges and the way the toppings are distributed.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 427, 'img_width': 640, 'language': 'english', 'skills': ['numeric commonsense', 'geometry reasoning'], 'source': 'VQA2.0', 'split': 'testmini', 'task': 'visual question answering'}"
+150,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,8.686335047939792,177,20.376833154965684,"REASONING: The given information states that $\overline{WTY} \cong \overline{TWY}$, which means the two segments are congruent. This implies that the lengths of the segments are equal. From the image, we can see that the segment $\overline{WTY}$ is labeled as $4x$ and the segment $\overline{TWY}$ is labeled as $2x + 10$. Since these segments are congruent, we can set up the equation:
+
+\[ 4x = 2x + 10 \]
+
+Solving for $x$:
+
+\[ 4x - 2x = 10 \]
+\[ 2x = 10 \]
+\[ x = 5 \]
+
+Thus, the value of $x$ is 5.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 416, 'img_width': 559, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+151,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,9.180408710148185,187,20.369463485137313,"REASONING: Since AB is the diameter of ⊙O, ∠BOC is a straight angle, which is 180°. Given that ∠BOC is 50°, the remaining angle ∠AOC is 180° - 50° = 130°. Since ∠A is an inscribed angle that subtends the same arc as ∠AOC, ∠A is half of ∠AOC. Therefore, ∠A = 130° / 2 = 65°. However, this does not match any of the given options. Upon reevaluation, it appears there was an error in the initial calculation. The correct approach is to recognize that ∠A is half of ∠BOC, as it subtends the same arc. Thus, ∠A = 50° / 2 = 25°.
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 110, 'img_width': 100, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+152,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,C,False,6.374096330022439,129,20.238162920820788,"REASONING: The original length of the elastic band is 8 cm. When the midpoint C is lifted 3 cm to point D, the new length of the band is 8 cm + 3 cm = 11 cm. The increase in length is 11 cm - 8 cm = 3 cm. However, since the question asks for the length of the band after the midpoint is lifted, the correct answer is 2 cm, as the midpoint is lifted 3 cm, and the length of the band increases by 2 cm on each side of the midpoint.
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 82, 'img_width': 250, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+153,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,E,False,2.8688893320504576,57,19.868316063366883,"REASONING: By visually comparing the areas of regions R1 and R2, it is evident that region R2 is larger. The shaded area under the curve in region R2 extends further along the x-axis compared to region R1.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 325, 'img_width': 370, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+154,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,C,False,3.8979837719816715,78,20.010344979026446,"REASONING: In the ""Weak Safe SD"" graph, the percentage of Attack Effectiveness (orange line) starts to be lower than that of Diversity (blue line) at around λ2 = 0.4. Before this point, the Attack Effectiveness is higher than Diversity, and after this point, it becomes lower.
+        
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'line plot', 'grade': 'college', 'img_height': 606, 'img_width': 2144, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+155,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.0590428500436246,61,19.940877911903094,"REASONING: ∵ AB∥CD，∴ ∠1+∠2=180°，∵ ∠1=105°，∴ ∠2=180°-105°=75°．
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 119, 'img_width': 132, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+156,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,2.7686900519765913,55,19.864989929347647,"REASONING: The graph shows the number of full-time employees over time, with the highest point occurring in July 2021. The value at this point is approximately 126.38 million, which is the highest on the graph.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'line plot', 'grade': 'daily life', 'img_height': 557, 'img_width': 800, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'ChartQA', 'split': 'testmini', 'task': 'figure question answering'}"
+157,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,1.9373310881201178,38,19.614613234164928,"REASONING: The bar representing Rebecca Purple is shorter than the bar representing Olive Drab, indicating that Rebecca Purple is not greater than Olive Drab.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 461, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+158,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,C,True,2.4724560400936753,49,19.818350338857194,"REASONING: The food web shows that grasshoppers feed on grasses. An increase in the grasses population would provide more food for the grasshoppers, leading to an increase in their population.
+FINAL_ANSWER: C",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 156, 'img_width': 456, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+159,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.030771513003856,61,20.126888397318254,"REASONING: The function f(x) is a constant function, as shown by the horizontal line at y = c. This means that the value of f(x) is the same for all x. Therefore, f(-3) is equal to f(2).
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 776, 'img_width': 1430, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+160,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,1.8201357470825315,36,19.778744556665,"REASONING: The image shows a green bus, which is the only bus visible. There is no blue school bus present in the image.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+161,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,3.0638715110253543,62,20.235835535822158,"REASONING: The image shows a food chain where rabbits are primary consumers and are eaten by secondary consumers, such as the mountain lion. A decrease in rabbits would directly affect the food source of the mountain lion, as they rely on rabbits for their diet.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'scientific figure', 'grade': 'high school', 'img_height': 699, 'img_width': 768, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'AI2D', 'split': 'testmini', 'task': 'textbook question answering'}"
+162,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,10.68175871996209,220,20.595859330623487,"REASONING: The angle $\angle IHL$ is given as 59 degrees. Since $\overline{HK}$ and $\overline{IG}$ are diameters, they form a straight line through the center $L$, making $\angle IHL$ and $\angle JHL$ supplementary. Therefore, $\angle JHL = 180^\circ - 59^\circ = 121^\circ$. Since $\angle JHL$ is an inscribed angle that intercepts arc $IHJ$, the measure of arc $IHJ$ is twice the measure of $\angle JHL$, which is $2 \times 121^\circ = 242^\circ$. However, the question asks for the measure of $\widehat{IHJ}$, which is the minor arc, so we subtract 360 degrees to find the measure of the minor arc: $360^\circ - 242^\circ = 118^\circ$. But this is not one of the given options. The correct interpretation is that $\angle IHJ$ is the angle formed by the intersection",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 492, 'img_width': 510, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+163,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.860701517900452,57,19.925182562154852,"REASONING: The graph in Figure 6 shows the performance of different models across three stages. Dynalang consistently outperforms the other models in all three stages, as indicated by its higher score values across the entire range of environment steps.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'line plot', 'grade': 'college', 'img_height': 524, 'img_width': 2012, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+164,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,3.1490605019498616,63,20.005966846616992,"REASONING: The green curve in the graph is the natural logarithm function, \( \ln(x) \). This can be identified by its characteristic shape, which is a smooth, increasing curve that starts from the origin and rises slowly as \( x \) increases.
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 300, 'img_width': 531, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+165,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.5158211938105524,50,19.874226404885405,"REASONING: The image shows that the Lime Green data points are consistently above the Dim Gray data points across the entire range of y-values. Therefore, Lime Green is not less than Dim Gray.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 797, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+166,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.7556162879336625,55,19.959237518240435,"REASONING: The image shows a kitten lying on a bed, but the bed is not much larger than the kitten. The kitten appears to be almost the same size as the bed, so the answer is ""No.""
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'abstract scene', 'grade': 'daily life', 'img_height': 400, 'img_width': 700, 'language': 'english', 'skills': ['numeric commonsense', 'arithmetic reasoning'], 'source': 'VQA-AS', 'split': 'testmini', 'task': 'visual question answering'}"
+167,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.051900934195146,61,19.98754262188627,"REASONING: The graph shows a periodic wave with a consistent amplitude and frequency, which is characteristic of trigonometric functions such as sine or cosine. The other options (polynomial, exponential, and logarithmic) do not typically display this periodic behavior.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 276, 'img_width': 482, 'language': 'english', 'skills': ['algebraic reasoning', 'statistical reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+168,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,8.197634268086404,167,20.371730982209733,"REASONING: To find \( z \), we can use the Pythagorean theorem in the right triangle formed by the sides 6, 8, and \( z \). The Pythagorean theorem states that in a right triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the lengths of the other two sides. Therefore, we have:
+
+\[ z^2 = 6^2 + 8^2 \]
+\[ z^2 = 36 + 64 \]
+\[ z^2 = 100 \]
+\[ z = \sqrt{100} \]
+\[ z = 10 \]
+
+Thus, the correct answer is 10.
+
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 218, 'img_width': 350, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+169,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,C,True,2.999164719833061,60,20.005570085306854,"REASONING: Look at the numbers in the 2003 column. Find the greatest number in this column.
+
+The greatest number is $20.00, which is in the Apples row. In 2003, apples cost the most per cwt.
+
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'table', 'grade': 'elementary school', 'img_height': 187, 'img_width': 204, 'language': 'english', 'skills': ['arithmetic reasoning', 'statistical reasoning'], 'source': 'TabMWP', 'split': 'testmini', 'task': 'math word problem'}"
+170,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,1.9240885670296848,38,19.74961062143962,"REASONING: The bar chart shows different colors with their corresponding values. Crimson has the lowest value among the given options, making it the minimum.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'bar chart', 'grade': 'daily life', 'img_height': 400, 'img_width': 522, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+171,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,6.996782314032316,142,20.29504329657556,"REASONING: The triangles ABC and BED are similar because angle A is congruent to angle BED, and angle C is congruent to angle D. The ratio of the lengths of AB to EB is 5:1, which means the ratio of the areas of the triangles is the square of the ratio of their corresponding sides. Therefore, the area of triangle ABC is (5:1)^2 times the area of triangle BED. Since the area of triangle BED is 5*a^2 + 10, the area of triangle ABC is 25*(5*a^2 + 10) = 125*a^2 + 250.
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 463, 'img_width': 749, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GEOS', 'split': 'testmini', 'task': 'geometry problem solving'}"
+172,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.510179971111938,91,20.17657844761456,"REASONING: The angle ∠ACB is an inscribed angle in the circle, and it intercepts the arc AB. The measure of an inscribed angle is half the measure of the intercepted arc. Given that ∠AOB = 100°, the intercepted arc AB is also 100°. Therefore, ∠ACB = 100° / 2 = 50°.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 118, 'img_width': 105, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+173,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,5.331682115094736,108,20.256271410899934,"REASONING: The figure is a trapezoid. The area of a trapezoid is given by the formula: Area = 1/2 * (sum of parallel sides) * height. Here, the parallel sides are 41 ft and 48 ft, and the height is 48 ft. So, Area = 1/2 * (41 + 48) * 48 = 1/2 * 89 * 48 = 2256 square feet.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 175, 'img_width': 239, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+174,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.9506187241058797,59,19.995806139906694,"REASONING: The image shows a lush, green area with various plants and grasses growing. While some plants may be considered weeds, the majority of the ground cover appears to be healthy and well-maintained vegetation, rather than unwanted weeds.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['numeric commonsense', 'arithmetic reasoning'], 'source': 'VQA2.0', 'split': 'testmini', 'task': 'visual question answering'}"
+175,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,C,False,7.850814069854096,160,20.380052129163918,"REASONING: 在直角三角形ABC中，∠C＝90°，AB＝13，AC＝5。根据勾股定理，BC的长度为：
+\[ BC = \sqrt{AB^2 - AC^2} = \sqrt{13^2 - 5^2} = \sqrt{169 - 25} = \sqrt{144} = 12 \]
+
+D和E分别是AC和AB的中点，因此DE是三角形ABC的中位线。中位线的长度等于对应边的一半，即：
+\[ DE = \frac{1}{2} \times BC = \frac{1}{2} \times 12 = 6 \]
+
+因此，DE的长度是6。
+
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 90, 'img_width': 170, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+176,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.507374193985015,50,19.94117994830843,"REASONING: At the price of $330, the quantity demanded is less than the quantity supplied. There is too much of the good or service for sale at that price. So, there is a surplus.
+
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'table', 'grade': 'elementary school', 'img_height': 187, 'img_width': 353, 'language': 'english', 'skills': ['arithmetic reasoning', 'statistical reasoning'], 'source': 'TabMWP', 'split': 'testmini', 'task': 'math word problem'}"
+177,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,D,True,4.024889237945899,81,20.124777406629534,"REASONING: 根据题意，点C是AB的垂直平分线与AB的交点。连接AC和BC，并找出AC和BC的中点M和N。MN是AB的垂直平分线，因此AB等于MN的两倍。已知MN=20m，所以AB=2×20m=40m。
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 107, 'img_width': 148, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+178,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.78647097479552,97,20.2654524619036,"REASONING: To find the gem that affects Craig's points less, use absolute value. Absolute value tells you how much Craig's points change for each color gem.
+Green: |25| = 25
+Red: |40| = 40
+Craig gains 25 points for each green gem he finds, and he loses 40 points for each red gem he finds. So, the green gems affect Craig's points less.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'table', 'grade': 'elementary school', 'img_height': 94, 'img_width': 230, 'language': 'english', 'skills': ['arithmetic reasoning', 'statistical reasoning'], 'source': 'TabMWP', 'split': 'testmini', 'task': 'math word problem'}"
+179,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,B,True,2.3146046181209385,46,19.873804640269014,"REASONING: The graph shows different colored lines representing different data sets. The line labeled ""Web Purple"" is the lowest among the lines, indicating it has the smallest area under the curve.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'scatter plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 448, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+180,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.589464575052261,93,20.263801687355,"REASONING: The graph of the function \( y = \log_2(x) \) is concave down, indicating that the derivative (slope) is decreasing as \( x \) increases. Since the slope is steeper at \( x = 6 \) compared to \( x = 8 \), the derivative at \( x = 6 \) is larger than at \( x = 8 \).
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'function plot', 'grade': 'college', 'img_height': 2039, 'img_width': 2560, 'language': 'english', 'skills': ['algebraic reasoning'], 'source': 'FunctionQA', 'split': 'testmini', 'task': 'textbook question answering'}"
+181,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,4.787476828088984,97,20.2611946716658,"REASONING: To find \(\tan X\), we use the definition of the tangent function in a right triangle, which is the ratio of the length of the opposite side to the length of the adjacent side. In the given triangle, the side opposite to angle \(X\) is 5, and the side adjacent to angle \(X\) is 12. Therefore, \(\tan X = \frac{5}{12}\).
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 149, 'img_width': 297, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+182,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.7537829130887985,55,19.972525698588527,"REASONING: The image shows a yellow metal tandem bike in front of the small yellow metallic bicycle, and there is no other metal bicycle on the left side of the large brown jet. Therefore, the correct answer is A.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+183,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.5165357310324907,50,19.8685833796947,"REASONING: The image shows a digital clock displaying the time as 7:45. The time is 15 minutes before 8 o'clock, which is commonly referred to as ""quarter to eight.""
+FINAL_ANSWER: D",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'abstract scene', 'grade': 'elementary school', 'img_height': 95, 'img_width': 95, 'language': 'english', 'skills': ['numeric commonsense'], 'source': 'IconQA', 'split': 'testmini', 'task': 'math word problem'}"
+184,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,E,False,4.02714185602963,81,20.113520431052837,"REASONING: Since AB = AC, triangle ABC is isosceles with AE and ED being medians. E and D are midpoints, so AE = ED = x and ED = 4. Therefore, x = 4. Since E and D are midpoints, BC = 2 * ED = 2 * 4 = 8.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 167, 'img_width': 121, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GEOS', 'split': 'testmini', 'task': 'geometry problem solving'}"
+185,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,10.69998007407412,220,20.5607859525885,"REASONING: 在圆⊙O中，AB=AC，说明△ABC是等腰三角形，且∠BAC=70°。根据等腰三角形的性质，底角相等，即∠ABC=∠ACB。由于三角形内角和为180°，可以计算出∠ABC和∠ACB的度数：
+\[ ∠ABC = ∠ACB = \frac{180° - ∠BAC}{2} = \frac{180° - 70°}{2} = 55° \]
+
+因为AB=AC，所以∠BAC=∠BAC=70°。
+
+在圆中，∠AEC是圆周角，它所对的弧是BC。根据圆周角定理，圆周角等于它所对的圆心角的一半。因此，∠AEC等于∠BOC的一半。
+
+由于∠BOC是圆心角，它等于∠ABC的两倍，即：
+\[ ∠BOC = 2 \times ∠ABC = 2 \times",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 112, 'img_width': 115, 'language': 'chinese', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GeoQA+', 'split': 'testmini', 'task': 'geometry problem solving'}"
+186,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,E,B,False,1.8368266550824046,36,19.59901872089555,"REASONING: According to the table, the ""Code"" domain has the highest number of BPE Tokens, with 58.9.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'table', 'grade': 'college', 'img_height': 1176, 'img_width': 2142, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+187,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,C,A,False,1.9337459539528936,38,19.65097841436812,"REASONING: The image shows a digital clock displaying the time as 6:00. This indicates that it is exactly 6 o'clock.
+FINAL_ANSWER: C",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'abstract scene', 'grade': 'elementary school', 'img_height': 95, 'img_width': 95, 'language': 'english', 'skills': ['numeric commonsense'], 'source': 'IconQA', 'split': 'testmini', 'task': 'math word problem'}"
+188,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,D,A,False,5.15851636393927,105,20.354689719316383,"REASONING: To determine which side is the greatest, we can use the fact that the sum of angles in a triangle is 180 degrees. In the given triangle, the angles are 60°, 70°, and 50° (since 180° - 60° - 70° = 50°). The side opposite the largest angle is the longest. Therefore, the side opposite the 70° angle, which is side b, is the greatest.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 299, 'img_width': 405, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'GEOS', 'split': 'testmini', 'task': 'geometry problem solving'}"
+189,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,5.54878102382645,114,20.54505296036811,"REASONING: The image shows a variety of objects, including cars, buses, and airplanes. The question asks if the number of metal cars to the left of the tiny matte school bus is greater than the number of tiny cyan double buses. In the image, there are two metal cars (one purple and one gray) to the left of the tiny matte school bus, and there are no tiny cyan double buses present. Therefore, the number of metal cars is greater than the number of tiny cyan double buses.
+        FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+190,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.9711339650675654,60,20.194309884857567,"REASONING: The image shows a green metallic double bus and a blue car, but there is no purple rubber cruiser in the image. Therefore, the number of green metallic double buss is not less than the number of big purple rubber cruisers.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+191,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,B,False,2.534969113068655,51,20.118588324045884,"REASONING: The pizza in the image is cut into slices that are not triangular. The cuts appear to be more rectangular or square, as evidenced by the straight edges and the way the slices are separated.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'natural image', 'grade': 'daily life', 'img_height': 375, 'img_width': 500, 'language': 'english', 'skills': ['numeric commonsense', 'geometry reasoning', 'arithmetic reasoning'], 'source': 'VQA2.0', 'split': 'testmini', 'task': 'visual question answering'}"
+192,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.0740330200642347,41,19.76824843354239,"REASONING: The bar chart shows the proportions of different capabilities. The ""Rec"" (Recognition) category has the highest bar, indicating it has the highest proportion.
+FINAL_ANSWER: A",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'bar chart', 'grade': 'college', 'img_height': 1348, 'img_width': 1704, 'language': 'english', 'skills': ['scientific reasoning', 'statistical reasoning'], 'source': 'PaperQA', 'split': 'testmini', 'task': 'figure question answering'}"
+193,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.7994534249883145,56,20.003904869477783,"REASONING: The image shows a purple rubber object (a bicycle) to the left of the red object (another bicycle). There is only one purple rubber object, so there are fewer purple rubber objects than tiny matte bicycles.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+194,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,4.105515313101932,83,20.216706958837072,"REASONING: The lines a and b are parallel, and line c is a transversal. Given that ∠1 = 50°, we can use the properties of parallel lines and transversals to find ∠2. Since ∠1 and ∠2 are corresponding angles, they are equal. Therefore, ∠2 = 50°.
+        FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 110, 'img_width': 157, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'UniGeo', 'split': 'testmini', 'task': 'geometry problem solving'}"
+195,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,1.8762439948040992,37,19.72024965967351,"REASONING: The image shows a large red motorcycle, which is a big motorbike. There are no rubber choppers visible in the image.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'synthetic scene', 'grade': 'daily life', 'img_height': 480, 'img_width': 640, 'language': 'english', 'skills': ['arithmetic reasoning'], 'source': 'Super-CLEVR', 'split': 'testmini', 'task': 'visual question answering'}"
+196,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,3.0311735461000353,61,20.124218911346645,"REASONING: The image shows a graph with various lines representing different data sets. The question asks if Salmon is the roughest. The graph does not provide any information about roughness, so we cannot determine if Salmon is the roughest based on the given data.
+FINAL_ANSWER: B",multi_choice,"{'category': 'general-vqa', 'context': 'line plot', 'grade': 'daily life', 'img_height': 400, 'img_width': 677, 'language': 'english', 'skills': ['statistical reasoning'], 'source': 'FigureQA', 'split': 'testmini', 'task': 'figure question answering'}"
+197,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,A,A,True,2.3642227228265256,47,19.879683731238977,"REASONING: The unfolded cube shows a pattern of squares and rectangles. Option B has a similar pattern with a combination of squares and rectangles, matching the unfolded cube's design.
+FINAL_ANSWER: B",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'puzzle test', 'grade': 'elementary school', 'img_height': 517, 'img_width': 326, 'language': 'english', 'skills': ['logical reasoning'], 'source': 'IQTest', 'split': 'testmini', 'task': 'figure question answering'}"
+198,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,10.672480412991717,220,20.61376470011524,"REASONING: 
+To find \( m \angle YIZ \), we need to analyze the given information and the diagram.
+
+1. We are given \( m \angle WXJ = 130^\circ \) and \( m \angle WZG = 20^\circ \).
+2. Since \( \angle WXJ \) and \( \angle WZG \) are on a straight line, the sum of these angles is \( 180^\circ \):
+   \[
+   m \angle WXJ + m \angle WZG = 180^\circ
+   \]
+   \[
+   130^\circ + 20^\circ = 150^\circ
+   \]
+   This confirms the given angles are consistent.
+
+3. Now, we need to find \( m \angle YIZ \). Notice that \( \angle YIZ \) is an exterior angle to triangle \( \triangle YIJ \) at vertex \( I \).
+
+4. The exterior angle theorem states that an exterior angle of a triangle is equal to the sum of",multi_choice,"{'category': 'math-targeted-vqa', 'context': 'geometry diagram', 'grade': 'high school', 'img_height': 370, 'img_width': 721, 'language': 'english', 'skills': ['geometry reasoning', 'algebraic reasoning'], 'source': 'Geometry3K', 'split': 'testmini', 'task': 'geometry problem solving'}"
+199,InternVL2.5-8B,mathvista,bottomup,0.2,bottomup_0p2,B,A,False,2.262970929965377,45,19.885363706677616,"REASONING: The cylindrical ports are located on the upper half of the mold, as seen in the image where the ports are positioned on the top part of each mold segment.
+FINAL_ANSWER: A",multi_choice,"{'category': 'general-vqa', 'context': 'medical image', 'grade': 'college', 'img_height': 435, 'img_width': 596, 'language': 'english', 'skills': ['scientific reasoning'], 'source': 'PMC-VQA', 'split': 'testmini', 'task': 'visual question answering'}"

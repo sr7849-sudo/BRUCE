@@ -1,0 +1,196 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+InternVL2.5-8B,mmjee,0,C,A,chemistry_concept_error,1.0,The model failed to apply the correct chemistry concept regarding the change in molar conductivity at the critical micelle concentration.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemistry concept regarding the change in molar conductivity at the critical micelle concentration.""
+}"
+InternVL2.5-8B,mmjee,1,B,A,chemistry_concept_error,1.0,The model failed to correctly apply the concepts of electron withdrawing/donating effects and resonance on acid strength in carboxylic acids.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concepts of electron withdrawing/donating effects and resonance on acid strength in carboxylic acids.""
+}"
+InternVL2.5-8B,mmjee,2,CD,AC,chemistry_concept_error,1.0,"The model selected options (A) and (C) instead of the correct (C) and (D), indicating a misunderstanding of the chemical reaction mechanisms and product identification.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected options (A) and (C) instead of the correct (C) and (D), indicating a misunderstanding of the chemical reaction mechanisms and product identification.""
+}"
+InternVL2.5-8B,mmjee,4,AB,AC,chemistry_concept_error,0.95,"The model failed to correctly identify which reactions yield aromatic compounds, indicating a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify which reactions yield aromatic compounds, indicating a misunderstanding of the underlying chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,5,CD,AC,chemistry_concept_error,0.95,"The model failed to correctly apply the sequence of organic reactions and identify the correct major products, indicating a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply the sequence of organic reactions and identify the correct major products, indicating a misunderstanding of the underlying chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,6,B,A,chemistry_concept_error,1.0,"The model failed to apply the correct chemistry concept regarding the ratios of most probable, average, and root mean square speeds for a Maxwell-Boltzmann distribution.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemistry concept regarding the ratios of most probable, average, and root mean square speeds for a Maxwell-Boltzmann distribution.""
+}"
+InternVL2.5-8B,mmjee,8,D,A,molecular_structure_reasoning,1.0,"The model failed to correctly match the IUPAC name to the correct molecular structure, indicating an error in interpreting or reasoning about molecular structures.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly match the IUPAC name to the correct molecular structure, indicating an error in interpreting or reasoning about molecular structures.""
+}"
+InternVL2.5-8B,mmjee,9,C,A,molecular_structure_reasoning,1.0,"The model failed to correctly analyze the stereochemistry and relationships (identical, enantiomer, diastereomer) between the Fischer projections, which is a molecular structure reasoning error.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly analyze the stereochemistry and relationships (identical, enantiomer, diastereomer) between the Fischer projections, which is a molecular structure reasoning error.""
+}"
+InternVL2.5-8B,mmjee,10,ABC,AC,chemistry_concept_error,1.0,"The model missed option B, which requires understanding that the conjugate base of IV is aromatic, indicating a gap in chemistry concept knowledge.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model missed option B, which requires understanding that the conjugate base of IV is aromatic, indicating a gap in chemistry concept knowledge.""
+}"
+InternVL2.5-8B,mmjee,11,BD,AC,molecular_structure_reasoning,1.0,"The model failed to correctly deduce the structures of the organic products based on the reaction sequence, indicating an error in reasoning about molecular transformations.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly deduce the structures of the organic products based on the reaction sequence, indicating an error in reasoning about molecular transformations.""
+}"
+InternVL2.5-8B,mmjee,12,AC,BCD,chemistry_concept_error,0.95,"The model incorrectly identified the correct chemistry concepts related to unit cell structure, bond length ratios, and ionic radii, indicating a misunderstanding of the underlying chemical principles.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly identified the correct chemistry concepts related to unit cell structure, bond length ratios, and ionic radii, indicating a misunderstanding of the underlying chemical principles.""
+}"
+InternVL2.5-8B,mmjee,13,ABC,AC,chemistry_concept_error,0.95,"The model failed to identify that both H2O(l) and K4[Fe(CN)6](s) are diamagnetic (upward deflection), and O2(g) is paramagnetic (downward deflection), missing option B due to misunderstanding of magnetic properties.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to identify that both H2O(l) and K4[Fe(CN)6](s) are diamagnetic (upward deflection), and O2(g) is paramagnetic (downward deflection), missing option B due to misunderstanding of magnetic properties.""
+}"
+InternVL2.5-8B,mmjee,14,A,AC,chemistry_concept_error,1.0,"The model incorrectly selected option C, which does not match the expected kinetics for the reaction type (SN1), indicating a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly selected option C, which does not match the expected kinetics for the reaction type (SN1), indicating a misunderstanding of the underlying chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,15,CD,AC,chemistry_concept_error,0.95,"The model selected options that indicate a misunderstanding of resonance and steric effects in substituted anilines, which are core chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected options that indicate a misunderstanding of resonance and steric effects in substituted anilines, which are core chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,16,BC,AC,molecular_structure_reasoning,0.95,"The model failed to correctly deduce the structure of compound P from the reaction sequence, indicating an error in reasoning about molecular transformations.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly deduce the structure of compound P from the reaction sequence, indicating an error in reasoning about molecular transformations.""
+}"
+InternVL2.5-8B,mmjee,17,B,A,chemistry_concept_error,1.0,"The model failed to apply the correct chemical reasoning for the reaction conditions (Birch reduction), leading to an incorrect product selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemical reasoning for the reaction conditions (Birch reduction), leading to an incorrect product selection.""
+}"
+InternVL2.5-8B,mmjee,18,B,A,molecular_structure_reasoning,1.0,The model failed to correctly identify the most stable conformation based on the spatial arrangement of groups in the Newman projection.,"{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the most stable conformation based on the spatial arrangement of groups in the Newman projection.""
+}"
+InternVL2.5-8B,mmjee,19,B,A,chemistry_concept_error,1.0,"The model selected the packing fraction for a different structure (0.74, likely for FCC/HCP) instead of the correct value for the given structure (0.63, simple cubic), indicating a misunderstanding of the chemistry concept.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected the packing fraction for a different structure (0.74, likely for FCC/HCP) instead of the correct value for the given structure (0.63, simple cubic), indicating a misunderstanding of the chemistry concept.""
+}"
+InternVL2.5-8B,mmjee,20,CD,AC,chemistry_concept_error,1.0,"The model failed to correctly apply the concept of optical rotation and the effect of nitric acid oxidation on different stereoisomers of glucose, leading to an incorrect selection of options.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of optical rotation and the effect of nitric acid oxidation on different stereoisomers of glucose, leading to an incorrect selection of options.""
+}"
+InternVL2.5-8B,mmjee,21,AD,AC,chemistry_concept_error,1.0,"The model failed to correctly apply the chemical reasoning about the Carius test and the reactivity of the given compounds, leading to an incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the chemical reasoning about the Carius test and the reactivity of the given compounds, leading to an incorrect answer selection.""
+}"
+InternVL2.5-8B,mmjee,22,ABD,AC,chemistry_concept_error,1.0,"The model failed to correctly identify the thermodynamic process representations in the plots, indicating a misunderstanding of the chemistry concepts involved.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the thermodynamic process representations in the plots, indicating a misunderstanding of the chemistry concepts involved.""
+}"
+InternVL2.5-8B,mmjee,24,D,A,chemistry_concept_error,1.0,The model failed to correctly apply the concept of bond dissociation energies and reaction enthalpy calculations to identify the correct statement about the reaction.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of bond dissociation energies and reaction enthalpy calculations to identify the correct statement about the reaction.""
+}"
+InternVL2.5-8B,mmjee,25,AB,AC,chemistry_concept_error,1.0,"The model failed to correctly identify the reaction sequences that yield o-xylene, indicating a misunderstanding of the underlying organic chemistry transformations.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the reaction sequences that yield o-xylene, indicating a misunderstanding of the underlying organic chemistry transformations.""
+}"
+InternVL2.5-8B,mmjee,26,CD,AC,chemistry_concept_error,0.95,"The model selected options that do not match the correct chemical transformations and reagents in the reaction sequence, indicating a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected options that do not match the correct chemical transformations and reagents in the reaction sequence, indicating a misunderstanding of the underlying chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,27,BCD,AC,chemistry_concept_error,0.95,"The model failed to correctly apply organic reaction mechanisms and properties, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply organic reaction mechanisms and properties, leading to incorrect answer selection.""
+}"
+InternVL2.5-8B,mmjee,28,ABC,AC,distractor_confusion,1.0,"The model selected AC instead of ABC, missing option B, which suggests confusion between similar distractor options rather than a conceptual or reasoning error.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected AC instead of ABC, missing option B, which suggests confusion between similar distractor options rather than a conceptual or reasoning error.""
+}"
+InternVL2.5-8B,mmjee,29,C,A,chemistry_concept_error,1.0,"The model failed to apply the correct chemical reasoning about the reaction of D-glucose with NaOH, which involves the Lobry de Bruyn–Alberda van Ekenstein transformation, leading to a mixture of glucose, fructose, and mannose.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemical reasoning about the reaction of D-glucose with NaOH, which involves the Lobry de Bruyn–Alberda van Ekenstein transformation, leading to a mixture of glucose, fructose, and mannose.""
+}"
+InternVL2.5-8B,mmjee,31,B,AC,chemistry_concept_error,1.0,"The model selected options with incorrect chemical transformations, indicating a misunderstanding of the reaction mechanisms and expected products.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected options with incorrect chemical transformations, indicating a misunderstanding of the reaction mechanisms and expected products.""
+}"
+InternVL2.5-8B,mmjee,32,C,A,chemistry_concept_error,1.0,"The model failed to identify the correct molecular orbital diagram for F2, which is a chemistry concept error.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the correct molecular orbital diagram for F2, which is a chemistry concept error.""
+}"
+InternVL2.5-8B,mmjee,33,B,A,chemistry_concept_error,1.0,"The model failed to correctly apply organic reaction mechanisms and product identification, leading to an incorrect answer.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply organic reaction mechanisms and product identification, leading to an incorrect answer.""
+}"
+InternVL2.5-8B,mmjee,35,CD,AC,chemistry_concept_error,0.95,"The model incorrectly identified the chemical properties and reactions of the compounds, leading to a misunderstanding of which statements about the products are correct.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly identified the chemical properties and reactions of the compounds, leading to a misunderstanding of which statements about the products are correct.""
+}"
+InternVL2.5-8B,mmjee,36,B,D,molecular_structure_reasoning,1.0,"The model failed to correctly identify the structure of aspartame from the given molecular diagrams, indicating an error in reasoning about molecular connectivity and functional groups.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the structure of aspartame from the given molecular diagrams, indicating an error in reasoning about molecular connectivity and functional groups.""
+}"
+InternVL2.5-8B,mmjee,37,ABD,AC,chemistry_concept_error,1.0,"The model failed to correctly identify the chemical transformations and relationships between the compounds, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the chemical transformations and relationships between the compounds, leading to incorrect answer selection.""
+}"
+InternVL2.5-8B,mmjee,38,D,A,chemistry_concept_error,1.0,"The model failed to correctly apply the chemical reaction sequence and predict the correct chlorination product, indicating a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the chemical reaction sequence and predict the correct chlorination product, indicating a misunderstanding of the underlying chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,39,CD,BD,chemistry_concept_error,0.95,"The model failed to correctly identify the proper sequence of reagents needed for the chemical transformation, indicating a misunderstanding of the underlying organic chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the proper sequence of reagents needed for the chemical transformation, indicating a misunderstanding of the underlying organic chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,40,B,A,chemistry_concept_error,1.0,"The model failed to correctly identify the most acidic hydrogen, which requires understanding resonance stabilization and aromaticity in the conjugate base.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the most acidic hydrogen, which requires understanding resonance stabilization and aromaticity in the conjugate base.""
+}"
+InternVL2.5-8B,mmjee,41,B,AC,chemistry_concept_error,1.0,"The model selected options A and C, but the correct answer is B, indicating a misunderstanding of the chemical properties and trends involved in the reactions and bond enthalpies.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected options A and C, but the correct answer is B, indicating a misunderstanding of the chemical properties and trends involved in the reactions and bond enthalpies.""
+}"
+InternVL2.5-8B,mmjee,43,C,A,chemistry_concept_error,1.0,"The model failed to correctly identify which reaction sequence would yield a dicarboxylic acid, indicating a misunderstanding of the underlying organic chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which reaction sequence would yield a dicarboxylic acid, indicating a misunderstanding of the underlying organic chemistry concepts.""
+}"
+InternVL2.5-8B,mmjee,45,BC,AC,chemistry_concept_error,0.95,"The model incorrectly identified the chemical properties and reactivity of the intermediates and products in the reaction sequence, leading to the wrong answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly identified the chemical properties and reactivity of the intermediates and products in the reaction sequence, leading to the wrong answer selection.""
+}"

@@ -1,0 +1,7 @@
+model,domain,num_questions,correct,accuracy,accuracy_percent
+GPT-4.1,stereochemistry,7,2,0.2857142857142857,28.57142857142857
+GPT-4.1,molecular_geometry,4,3,0.75,75.0
+GPT-4.1,symbolic_reasoning,31,8,0.25806451612903225,25.806451612903224
+GPT-4.1,graph_interpretation,4,0,0.0,0.0
+GPT-4.1,coulombic_reasoning,1,0,0.0,0.0
+GPT-4.1,reaction_mechanisms,24,5,0.20833333333333334,20.833333333333336

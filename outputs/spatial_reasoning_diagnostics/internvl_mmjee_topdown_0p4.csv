@@ -1,0 +1,304 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata
+0,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,C,C,True,6.700796000659466,126,18.803736151287037,"REASONING: The correct answer is (C). The image shows a graph with the x-axis labeled as \( \sqrt{c} \) and the y-axis labeled as \( A_m \). The curve labeled ""CMC"" represents the critical micelle concentration. The graph in option (C) shows the curve crossing the x-axis at a point where \( \sqrt{c} \) is positive, indicating that the critical micelle concentration is positive. The other options do not show the curve crossing the x-axis at a positive value of \( \sqrt{c} \).
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,A,False,4.2456071600317955,86,20.25623114865765,"REASONING: The image shows a table with four columns labeled I, II, III, and IV. The correct order of these columns based on the given options is determined by comparing the relative positions of the columns in each option. Option (A) states that III > II > IV, which matches the order shown in the image. Therefore, option (A) is the correct answer.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,ABCD,False,3.0820246431976557,62,20.11664641839914,"REASONING: The correct answer is B. The image shows a series of chemical structures labeled A, B, C, and D. The question asks for the correct option, which is B. The reasoning is based on the given image and the specific question being asked.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AC,ABCD,False,9.490187736228108,195,20.547538723138377,"REASONING: 
+The image shows three chemical reactions involving the compound H₃C-CH₂-CH₂-COOH (butanoic acid). 
+
+(A) is incorrect because the reaction does not show the formation of a carboxylate ion (COO⁻) from butanoic acid.
+
+(B) is correct because the reaction shows the formation of a carboxylate ion (COO⁻) from butanoic acid through electrolysis.
+
+(C) is incorrect because the reaction shows the formation of a chloride ion (Cl⁻) from butanoic acid, but it does not show the formation of a carboxylate ion.
+
+(D) is incorrect because the reaction shows the formation of a bromide ion (Br⁻) from butanoic acid, but it does not show the formation of a carboxylate ion.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AB,ABCD,False,7.569598987698555,155,20.476646154161184,"REASONING: 
+The image shows four different chemical reactions:
+
+(A) This reaction shows a benzene ring being converted to a cyclohexene ring, which is not a typical reaction in organic chemistry.
+
+(B) This reaction shows a benzene ring being converted to a cyclohexene ring, which is not a typical reaction in organic chemistry.
+
+(C) This reaction shows a benzene ring being converted to a cyclohexene ring, which is not a typical reaction in organic chemistry.
+
+(D) This reaction shows a benzene ring being converted to a cyclohexene ring, which is not a typical reaction in organic chemistry.
+
+None of the reactions shown in the image are typical or common in organic chemistry.
+
+FINAL_ANSWER:",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,AC,False,3.415057048201561,69,20.204640515840524,"REASONING: The correct answer is (C) because it is the only option where the compound labeled ""Q"" has a carboxylic acid group (-COOH) attached to the benzene ring. The other options do not have this functional group present in the benzene ring.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,A,False,4.5244416650384665,92,20.334000703536052,"REASONING: The graph shows a normal distribution curve, which is symmetric about the mean. The fraction of molecules with speeds less than the mean speed is equal to the fraction of molecules with speeds greater than the mean speed. Therefore, the ratio of the fraction of molecules with speeds less than the mean to the fraction of molecules with speeds greater than the mean is 1:1.
+FINAL_ANSWER: (A) 1:1:1",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,C,C,True,4.041583653539419,82,20.28907651786162,"REASONING: To determine which molecules are identical, we need to compare the molecular structures of the given options. The structures of P and Q are identical, as they have the same arrangement of atoms and bonds. The structures of R and S are also identical. Therefore, the correct answer is (C) Q and R, as they represent identical molecules.
+        
+FINAL_ANSWER: (C)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,D,C,False,3.3168408274650574,67,20.199944310021564,"REASONING: The image shows four different chemical structures labeled (C), (D), (E), and (F). The question asks to identify the correct option, but the options are not visible in the provided text. However, based on the given answer, the correct option is (D).
+
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,C,A,False,10.299431724473834,212,20.583659921375947,"REASONING: The image shows four different organic compounds labeled P, Q, R, and S. The question asks to identify the correct sequence of these compounds based on their structural features. 
+
+1. Diastereomer: Compounds P and Q are diastereomers because they have the same molecular formula but different spatial arrangements of atoms.
+2. Identical: Compounds Q and R are identical because they have the same molecular structure.
+3. Enantiomer: Compounds R and S are enantiomers because they are mirror images of each other and have the same molecular formula but different spatial arrangements of atoms.
+
+Based on the given options, the correct sequence is:
+- P (diastereomer) → Q (identical) → R (enantiomer) → S (identical) → 2 (diastereomer)
+
+Therefore, the correct option is (A) P → Q → R → S → 2.
+FINAL_ANSWER: (A)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,ABC,ABCDI,False,10.66583613306284,220,20.626606039635828,"REASONING: 
+To determine the correct answer, we need to analyze the acidity of the given compounds based on their conjugate bases and substituents.
+
+(A) The acidity of compound I is due to delocalization in the conjugate base. This is true because the conjugate base of compound I has resonance stabilization, which increases its stability and thus the acidity of the compound.
+
+(B) The conjugate base of compound IV is aromatic. This is incorrect because the conjugate base of compound IV is not aromatic; it lacks the necessary alternating double bonds to form a closed ring with delocalized π electrons.
+
+(C) Compound II becomes more acidic when it has a -NO2 substituent. This is true because the -NO2 group is an electron-withdrawing group, which increases the acidity of the compound by stabilizing the negative charge on the conjugate base.
+
+(D) The acidity of compounds follows the order > II > IV > III. This is incorrect because the correct order based on the",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,BD,ABCD,False,2.9801590368151665,60,20.13315372058826,"REASONING: The correct structure of the compound is (A) S is. The structure in (A) shows the correct arrangement of atoms and bonds, while the other options (B), (C), and (D) have incorrect structures or missing elements.
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AC,ABCD,False,10.64057169854641,220,20.675580808318205,"REASONING: 
+To determine the correct options, we need to analyze the given information about the compound structure and the provided options:
+
+(A) The empirical formula of the compound is MX. 
+- The image shows a structure with one M atom and one X atom, suggesting the empirical formula is indeed MX. This option is correct.
+
+(B) The cation M and anion X have different coordination geometries.
+- The image shows a square planar geometry for the M atom and a linear geometry for the X atom. This indicates different coordination geometries. This option is correct.
+
+(C) The ratio of M-X bond length to the cubic unit cell edge length is 0.866.
+- The image shows a square planar geometry, which typically has a bond angle of 90 degrees. The M-X bond length can be calculated using the geometry, but the given ratio of 0.866 is not directly evident from the image. This option is incorrect.
+
+(D) The ratio of the ionic radii of cation M to anion X is 0.414.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,ABC,ABCD,False,9.835904378443956,202,20.53700323100909,"REASONING: The image shows a setup with a magnet and a pan. The deflection of the pan depends on the type of salt (X) used. When X is a non-magnetic salt, the pan will deflect upwards due to the repulsion of the magnetic field. When X is a magnetic salt, the pan will deflect downwards due to the attraction of the magnetic field.
+
+Option A: H₂O (water) is not a salt, so it is not a valid choice for X.
+Option B: Fe(CN)₆³⁻ is a magnetic salt, so the pan will deflect downwards.
+Option C: O₂ (oxygen) is not a salt, so it is not a valid choice for X.
+Option D: CH₃OH (methanol) is not a salt, so it is not a valid choice for X.
+
+Therefore, the correct option is B.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,A,ABCD,False,7.8630830477923155,161,20.47542916963128,"REASONING: The image shows four graphs representing different types of chemical reactions. 
+
+- Graph (C) shows a horizontal line, indicating a zero-order reaction where the rate is independent of the concentration.
+- Graph (D) shows a straight line with a positive slope, indicating a first-order reaction where the rate is directly proportional to the concentration.
+- Graph (A) shows a curve that starts steep and then flattens, indicating a second-order reaction where the rate is proportional to the square of the concentration.
+- Graph (B) shows a curve that starts shallow and then becomes steeper, indicating a reaction order that is not clearly defined by the given options.
+
+The correct options are C and D, as they represent zero-order and first-order reactions, respectively.
+FINAL_ANSWER: CD",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,ABCI,False,10.632600214332342,220,20.691081726504525,"REASONING: 
+To determine the correct statements, we need to analyze the given compounds and their properties:
+
+- **I** and **II** are aromatic compounds with different substituents.
+- **III** and **IV** are nitro compounds with different positions of the nitro group.
+
+(A) The order of basicity is determined by the availability of the lone pair on nitrogen for bonding. In aromatic compounds, the lone pair is delocalized, reducing basicity. Thus, the basicity order is **II > I > IV**, making this statement correct.
+
+(B) The magnitude of \( pK_b \) difference between **I** and **II** is influenced by the electron-donating or withdrawing nature of the substituents. Since **I** has a more electron-withdrawing group, the difference in \( pK_b \) between **I** and **II** is less than that between **III** and **IV**, making this statement incorrect.
+
+(C) Resonance effect in **III** and **IV**",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,BC,ABCD,False,4.375984832644463,89,20.3382789026296,"REASONING: The image shows a question about the reaction of a compound with Pd-Catalyst in the presence of CuCl₂ and H₂. The correct answer is (B) X is, as it indicates the correct product formed from the given reaction conditions. The other options (A), (C), and (D) do not match the expected product of the reaction.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,C,False,4.471767522394657,91,20.34989510171785,"REASONING: The correct answer is (C) because it is the only option that shows a conjugated system with alternating single and double bonds. This is a characteristic of conjugated dienes, which are important in organic chemistry for their unique chemical properties. The other options either show only single bonds (A) or only double bonds (B and D), which do not form conjugated systems.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,C,False,3.894119806587696,79,20.286997813050185,"REASONING: The correct answer is (C) because the molecule in option (C) has the highest degree of unsaturation. Unsaturation is determined by the number of rings and multiple bonds in a molecule. The molecule in option (C) has two rings and no multiple bonds, making it the most unsaturated compared to the other options.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,A,False,10.638163570314646,220,20.680261075689874,"REASONING: The image shows a cube with a sphere inscribed within it. The sphere touches the cube at the center of each face. The diameter of the sphere is equal to the side length of the cube. The volume of the sphere is given by the formula \( V = \frac{4}{3} \pi r^3 \), where \( r \) is the radius of the sphere. The radius is half the side length of the cube. The volume of the cube is \( s^3 \), where \( s \) is the side length. The ratio of the volume of the sphere to the volume of the cube is \( \frac{\frac{4}{3} \pi r^3}{s^3} = \frac{\frac{4}{3} \pi (\frac{s}{2})^3}{s^3} = \frac{\frac{4}{3} \pi \frac{s^3}{8}}{s^3} = \frac{\pi}{6} \approx 0.52 \).
+FIN",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,ABCD,False,7.795209858566523,160,20.525425601488905,"REASONING: The image shows four different structures labeled (A), (B), (C), and (D). The correct answer is the structure that represents a cyclic compound with a hydroxyl group (-OH) attached to a carbon atom that is part of a ring. 
+
+- (A) and (B) are linear structures with a hydroxyl group attached to a carbon atom, but they do not form a ring.
+- (C) is a linear structure with a hydroxyl group attached to a carbon atom, but it does not form a ring.
+- (D) is a cyclic structure with a hydroxyl group attached to a carbon atom that is part of the ring.
+
+Therefore, the correct answer is (D).
+
+FINAL_ANSWER: D",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AD,ABCD,False,5.4295016042888165,111,20.443865402364008,"REASONING: The correct answer is C and D. 
+
+- For option C, the compound is a nitrobenzene derivative with a methylsulfide group attached to the benzene ring. This structure is correct.
+- For option D, the compound is a nitrobenzene derivative with a methylsulfide group attached to the benzene ring. This structure is also correct.
+
+Options A and B are incorrect because they do not match the given structures in the image.
+FINAL_ANSWER: CD",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,ABD,ACI,False,4.571785008534789,93,20.34216390892921,"REASONING: The correct answer is (C) because the figure shows a phase diagram with three phases: solid (I), liquid (II), and gas (III). The solid phase (I) is at the lowest energy state, followed by the liquid phase (II), and then the gas phase (III) at the highest energy state. This is consistent with the general understanding of phase transitions and energy states in chemistry.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,A,C,False,10.629695739597082,220,20.696735390126893,"REASONING: To determine the correct match of the C-H bonds with their bond dissociation energy (BDE), we need to compare the given BDE values with the bond dissociation energies provided in the image. The BDE values for the C-H bonds in the molecules are as follows:
+
+- (P) H-CH(CH₃)₂: 132 kcal mol⁻¹
+- (Q) H-CH₂Ph: 110 kcal mol⁻¹
+- (R) H-CH=CH₂: 95 kcal mol⁻¹
+- (S) C≡CH: 88 kcal mol⁻¹
+
+The BDE values in the image are:
+
+- (i) 85 kcal mol⁻¹
+- (ii) 103 kcal mol⁻¹
+- (iii) 95 kcal mol⁻¹
+- (iv) 88 kcal mol⁻",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,D,H,False,10.64383645169437,220,20.669239047259005,"REASONING: To determine the overall enthalpy change (ΔH) for the reaction, we need to consider the enthalpy changes of the individual steps involved. The given reactions are:
+
+1. \( \text{H}_2\text{C}l(g) \rightarrow \text{HCl}(g) + \text{Cl}(g) \) with ΔH = +85 kcal mol⁻¹
+2. \( \text{HCl}(g) \rightarrow \text{H}(g) + \text{Cl}(g) \) with ΔH = +103 kcal mol⁻¹
+
+The overall reaction is:
+\[ \text{CH}_4(g) + \text{Cl}_2(g) \rightarrow \text{CHCl}_3(g) + \text{HCl}(g) \]
+
+We need to find the enthalpy change for the formation of CHCl₃ and HCl. The enthalpy change for the formation of CHCl₃ can be calculated",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AB,ACD,False,4.712738065049052,96,20.3703237215669,"REASONING: The image shows two chemical reaction schemes labeled (C) and (D). The question asks to identify the correct option for the given reaction scheme. The correct option is (D) because it shows a stepwise conversion of a compound to another compound through a series of reactions, which matches the format of the given reaction scheme. Option (C) does not match the given reaction scheme as it shows a different set of reactions.
+FINAL_ANSWER: D",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,ABCD,False,9.51548558101058,196,20.59800294281819,"REASONING: The image shows a chemical reaction sequence involving the formation of a complex. The sequence involves the use of KOH, NH3, and heat, followed by the addition of a complexing agent (W) and a precipitating agent (V). The correct answer must match the sequence and the reagents used.
+
+Option (A) involves KNO2 and LiAlH4, which do not fit the sequence or the reagents shown in the image.
+Option (B) involves benzenamine and KCN, which also do not fit the sequence or the reagents shown in the image.
+Option (C) involves AgNO2 and phenylmethanamine, which do not fit the sequence or the reagents shown in the image.
+Option (D) involves LiAlH4 and AgCN, which match the sequence and the reagents shown in the image.
+
+Therefore, the correct answer is (D).
+FINAL_ANSWER: D",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,BCD,ABCD,False,10.001218048855662,206,20.597491124950572,"REASONING: 
+(A) The compound P can be reduced to a primary alcohol using NaBH₄. This is correct because NaBH₄ is a reducing agent that can convert esters to primary alcohols.
+(B) Treating P with conc. NH₂OH solution followed by acidification gives Q. This is incorrect because the reaction would not yield Q, as the amine would not react with the ester in this manner.
+(C) Treating Q with a solution of NaNO₂ in aq. HCl liberates N₂. This is incorrect because the reaction would not liberate N₂, as the nitrite would not react with the ester in this manner.
+(D) P is more acidic than CH₃CH₂COOH. This is incorrect because the carboxylic acid CH₃CH₂COOH is more acidic than the ester P.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,ABC,ABCD,False,10.621701376512647,220,20.7123126702166,"REASONING: 
+To determine the correct answer, we need to identify the correct reagents and conditions for the given chemical transformations. 
+
+(A) The reagents and conditions are:
+- P = H2/Pd, ethanol
+- R = NaNO2/HCl
+- U = 1. H2O2, 2. KMnO4-KOH, heat
+
+These reagents and conditions are suitable for the given transformations.
+
+(B) The reagents and conditions are:
+- P = Sn/HCl
+- R = HNO2
+- S = H2O2
+
+These reagents and conditions are suitable for the given transformations.
+
+(C) The reagents and conditions are:
+- S = H2O2
+- T = H2O2
+
+These reagents and conditions are suitable for the given transformations.
+
+(D) The reagents and conditions are:
+- Q = H2O2
+- R = H2/Pd, ethanol
+- T = H2O2
+
+These reagents and conditions are suitable for the given transformations.
+
+Therefore,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,C,D,False,5.287487164139748,108,20.425581499746517,"REASONING: The image shows different structural formulas of alcohols. The correct option is (D) because it represents a compound with a hydroxyl group (-OH) attached to a carbon atom that is also bonded to a carbonyl group (C=O). This structure is characteristic of aldehydes, which are organic compounds containing a carbonyl group bonded to a hydrogen atom and an alkyl or aryl group. The other options do not match this description.
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AC,ABCD,False,9.385408885776997,193,20.563835028272397,"REASONING: 
+(A) Compounds P and Q are not carboxylic acids. They are alcohols, as indicated by the reaction with Zn/Hg/HCl to form S, which is a sulfide, not a carboxylic acid.
+(B) Compound S does not decolorize bromine water. It is a sulfide, which does not have the oxidizing properties to decolorize bromine water.
+(C) Compounds P and Q react with hydroxylamine to give the corresponding oximes. This is a known reaction of alcohols with hydroxylamine.
+(D) Compound R does not react with dialkylcadmium to give the corresponding tertiary alcohol. It is a carboxylic acid, which would react with dialkylcadmium to form a tertiary alkyl halide, not a tertiary alcohol.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,A,False,4.564649939537048,93,20.37396103356661,"REASONING: The question asks to identify the correct option that matches the given molecular structures. The correct option should have the same connectivity and functional groups as the given structures. 
+
+Option (A) has the correct connectivity and functional groups, including a chlorine atom, a carboxylic acid group, and a benzene ring. The other options do not match the given structures in terms of connectivity or functional groups.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,C,A,False,5.294669447466731,108,20.397873950690784,"REASONING: The image shows the molecular orbitals for a molecule with a central atom and two substituents. The molecular orbitals are labeled with their respective energies and types (σ, π, etc.). The correct answer is the one that correctly identifies the molecular orbitals and their energies for the given molecule.
+
+In the image, the molecular orbitals are labeled as σ, π, and π*, with their respective energies. The correct answer should match these labels and energies.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,A,False,9.526556506752968,196,20.574065756190496,"REASONING: The image shows the synthesis of compounds P, Q, R, and S from a starting material. P is formed by the reaction of a chloroalkane with magnesium dry ether, followed by hydrolysis with methanol and water, resulting in a primary alcohol with four carbons. Q is formed by the reaction of a chloroalkane with sodium cyanide in an ethanolic solution, followed by hydrogenation and hydrolysis, resulting in a primary amine with six carbons. R is formed by the reaction of a chloroalkane with chromium oxide, resulting in an eight-carbon product. S is formed by the reaction of a chloroalkane with potassium hydroxide, followed by reaction with lithium aluminum hydride, resulting in a primary amine with six carbons. Therefore, the correct statement is that S is a primary amine with six carbons.
+FINAL_ANSWER: (D)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,A,C,False,3.7980000488460064,77,20.27382806995905,"REASONING: The correct answer is (C) because it is the only option that shows a cyclic structure with a hydroxyl group (OH) attached to a carbon atom, which is a characteristic of a cyclic ether. The other options either show linear structures or do not have a hydroxyl group attached to a carbon atom.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,ABCD,False,10.428143495693803,215,20.617284379408673,"REASONING: 
+(A) P and Q are not monomers of polymers dacon and glyptal, respectively. P is a cyclohexanone derivative, and Q is a benzaldehyde derivative. Therefore, option (A) is incorrect.
+
+(B) P, Q, and R are not dicarboxylic acids. P is a cyclohexanone derivative, Q is a benzaldehyde derivative, and R is a benzoic acid derivative. Therefore, option (B) is incorrect.
+
+(C) Compounds Q and R are not the same. Q is a benzaldehyde derivative, and R is a benzoic acid derivative. Therefore, option (C) is incorrect.
+
+(D) P does not undergo aldol condensation because it lacks an aldehyde or ketone group. S does not undergo Cannizzaro reaction because it lacks an aldehyde group. Therefore, option (D) is correct.
+
+FINAL_ANSWER: D",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,C,False,7.315825836732984,150,20.503495209911293,"REASONING: The correct answer is (C) because it is the only structure that contains a hydroxyl group (-OH) attached to a carbon atom that is also bonded to a nitrogen atom. This is a characteristic of alcohols, which are organic compounds containing a hydroxyl group. The other structures do not have this specific functional group.
+        
+        (A) and (B) do not have a hydroxyl group attached to a carbon atom bonded to a nitrogen atom.
+        (D) has a hydroxyl group, but it is not attached to a carbon atom that is also bonded to a nitrogen atom.
+        
+        Therefore, the correct answer is (C).
+        
+        FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,ABD,ABCD,False,10.632580218836665,220,20.691120637890723,"REASONING: 
+(A) The reaction of P (presumably a compound like acetaldehyde) with R (likely a halogen) in the presence of KOH followed by acidification would typically yield a carboxylic acid. However, the given product is a ketone, which is not consistent with the expected product of this reaction.
+(B) The reaction of R (likely a halogen) with O2 in the presence of light is a common reaction that produces phosgene gas (COCl2). This is a plausible reaction.
+(C) Q reacting with aqueous NaOH to produce ClCH2OH and ClCOONa suggests a reaction where Q is a chloro compound that undergoes hydrolysis. This is a plausible reaction.
+(D) S on heating giving P suggests a dehydration reaction, but the given product is a ketone, which is not consistent with the expected product of a dehydration reaction.
+
+Based on the given options, (B) and (C) are plausible reactions.
+
+FINAL_ANSWER",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,D,C,False,3.1266878247261047,63,20.14911738287104,"REASONING: The correct answer is (C) because it is the only option that shows a benzene ring with three chlorine atoms attached to it. The other options either have fewer or more chlorine atoms, or they do not show a benzene ring.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,CD,ABCDI,False,10.247193071991205,211,20.591004630988092,"REASONING: The image shows a reaction sequence involving a phosphorus-containing compound and a hydroxyl group. The correct sequence of reagents and conditions to convert the phosphorus compound to the hydroxylated product involves the use of Lindlar's catalyst, hydrogen gas, and aqueous hydrogen peroxide. The correct sequence is: i) Lindlar's catalyst, ii) H2, iii) SnCl2/HCl, iv) NaBH4, v) H2O2. This sequence matches option (A).
+        
+        Option (B) is incorrect because it does not include the necessary steps to convert the phosphorus compound to the hydroxylated product.
+        
+        Option (C) is incorrect because it does not include the necessary steps to convert the phosphorus compound to the hydroxylated product.
+        
+        Option (D) is incorrect because it does not include the necessary steps to convert the phosphorus compound to the hydroxylated product.
+        
+        FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,A,False,3.751554973423481,76,20.2582663824452,"REASONING: The image shows two benzene derivatives. The correct answer is the one that has a hydrogen atom attached to the benzene ring. In the image, option (C) has a hydrogen atom attached to the benzene ring, while option (D) does not. Therefore, the correct answer is (C).
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,B,ABCD,False,10.63371272943914,220,20.688916994243797,"REASONING: 
+To determine the correct answer, we need to analyze the given options in the context of the periodic table and chemical properties.
+
+(A) C-X bond length: Generally, bond length decreases as we move down a group in the periodic table due to increased atomic size. Therefore, the C-X bond length in P (Phosphorus) and R (Sulfur) should be longer than in Q (Nitrogen). This option is incorrect.
+
+(B) C-X bond enthalpy: Bond enthalpy generally increases as we move down a group in the periodic table due to increased bond strength. Therefore, the C-X bond enthalpy in P and R should be higher than in Q. This option is incorrect.
+
+(C) Reactivity towards S2 reaction: The reactivity of an element towards a specific reaction can vary. However, generally, elements in the same group (P and R) have similar reactivity patterns. This option is incorrect.
+
+(D) pKa value of conjugate acids: The pKa value of conjugate acids generally",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,D,D,True,7.6008995827287436,156,20.52388645608124,"REASONING: The image shows two chemical reactions leading to the formation of two products, R and S. The question asks for the product with the highest number of unsaturated carbon atoms. 
+
+In the first reaction, the starting material is treated with sodium hydride (NaH) and bromine (Br2), resulting in the formation of product R. The second reaction involves the starting material being treated with hydrogen peroxide (H2O2) and zinc (Zn) in an acidic medium, leading to the formation of product S.
+
+From the image, it is clear that product S has more double bonds (unsaturated carbon atoms) compared to product R. Therefore, the correct answer is S.
+
+FINAL_ANSWER: (D) S",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,C,A,False,4.471599988639355,91,20.350657534483542,"REASONING: The image shows a series of chemical reactions. In option (B), the reaction involves the conversion of an aldehyde (CHO) to an alcohol (CH2OH) using bromine water (Br2, H2O). This is a typical reduction reaction where the aldehyde group is reduced to an alcohol group. The other options do not show a similar reduction process.
+FINAL_ANSWER: B",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,AC,ABCD,False,7.271176710724831,149,20.49186891307815,"REASONING: 
+(A) Both X and Y are oxygen-containing compounds. This is true as both X and Y have oxygen atoms in their structures.
+(B) Y on heating with CH₃KOH forms isocyanide. This is incorrect because Y is an ester, and esters do not form isocyanides upon heating with CH₃KOH.
+(C) Z reacts with Hinsberg's reagent. This is incorrect because Z is an amine, and amines do not react with Hinsberg's reagent.
+(D) Z is an aromatic primary amine. This is incorrect because Z is a secondary amine, not a primary amine.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,InternVL2.5-8B,mmjee,topdown,0.4,topdown_0p4,BC,ABC,False,10.63283391110599,220,20.69062696166166,"REASONING: The image shows a chemical reaction where sulfur (S) is being treated with concentrated sulfuric acid (H₂SO₄) at 443 K. The reaction produces a substance labeled as ""P."" Given the context, ""P"" is likely to be a product of the reaction between sulfur and sulfuric acid. In such reactions, sulfur can form various compounds, including sulfur dioxide (SO₂) and sulfur trioxide (SO₃). Sulfur dioxide is optically active, meaning it can rotate plane-polarized light. Therefore, option (A) is correct.
+
+Sulfur dioxide does not typically give Bayer's test, which is used to detect the presence of phenols. Therefore, option (B) is incorrect.
+
+Sulfur dioxide does not give effervescence with sodium bicarbonate (NaHCO₃). Therefore, option (C) is incorrect.
+
+Sulfur dioxide (SO₂) is not an alkyne. Alkynes are hydro",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

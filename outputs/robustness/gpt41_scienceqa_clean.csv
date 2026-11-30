@@ -1,0 +1,125 @@
+idx,model,dataset,perturbation,ground_truth,prediction,correct,latency_sec,raw_output,input_tokens,output_tokens,total_tokens,question,choices
+0,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,3.4259963296353817,C,485,2,487,Look at the models of molecules below. Select the elementary substance.,carbon tetrachloride | acetaldehyde | bromine
+1,GPT-4.1,ScienceQA-Chemistry,clean,B,C,False,1.291298497468233,C,313,2,315,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+2,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,2.0946075543761253,A,303,2,305,"Complete the statement.
+Hydrogen is ().",an elementary substance | a compound
+3,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.3681281730532646,B,303,2,305,"Complete the statement.
+Ethane is ().",an elementary substance | a compound
+4,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,2.489881731569767,B,313,2,315,Which solution has a higher concentration of pink particles?,neither; their concentrations are the same | Solution B | Solution A
+5,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.6648296602070332,B,313,2,315,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+6,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9494605921208858,A,475,2,477,"Complete the statement.
+Beryllium is ().",an elementary substance | a compound
+7,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.3437236063182354,C,313,2,315,Which solution has a higher concentration of green particles?,Solution A | neither; their concentrations are the same | Solution B
+8,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.2637736164033413,C,482,2,484,Look at the models of molecules below. Select the elementary substance.,acetaldehyde | hydrazine | ozone
+9,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,2.348723381757736,C,483,2,485,Look at the models of molecules below. Select the elementary substance.,cyclopropane | chloroform | nitrogen
+10,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.6842777468264103,B,313,2,315,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution A | Solution B
+11,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.5104746408760548,C,313,2,315,Which solution has a higher concentration of green particles?,Solution A | neither; their concentrations are the same | Solution B
+12,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.1831311956048012,B,484,2,486,Look at the models of molecules below. Select the elementary substance.,fluoromethanol | tetraphosphorus | methane
+13,GPT-4.1,ScienceQA-Chemistry,clean,B,A,False,1.1861877292394638,A,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the right than to the left | to the left than to the right
+14,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.8396541215479374,B,313,2,315,Which solution has a higher concentration of blue particles?,Solution B | Solution A | neither; their concentrations are the same
+15,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.852294858545065,B,313,2,315,Which solution has a higher concentration of purple particles?,Solution B | Solution A | neither; their concentrations are the same
+16,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.9115062728524208,B,313,2,315,Which solution has a higher concentration of yellow particles?,neither; their concentrations are the same | Solution B | Solution A
+17,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,0.9662263914942741,C,313,2,315,Which solution has a higher concentration of pink particles?,Solution B | neither; their concentrations are the same | Solution A
+18,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.264541171491146,B,313,2,315,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+19,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.2033352479338646,B,485,2,487,Look at the models of molecules below. Select the elementary substance.,carbon tetrachloride | nitrogen | fluoromethanol
+20,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.1506527923047543,B,480,2,482,Look at the models of molecules below. Select the elementary substance.,silane | nitrogen | ethane
+21,GPT-4.1,ScienceQA-Chemistry,clean,A,C,False,1.0562143474817276,C,313,2,315,Which solution has a higher concentration of blue particles?,Solution B | neither; their concentrations are the same | Solution A
+22,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.8004123605787754,B,313,2,315,Which solution has a higher concentration of yellow particles?,Solution A | Solution B | neither; their concentrations are the same
+23,GPT-4.1,ScienceQA-Chemistry,clean,A,B,False,0.956109993159771,B,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+24,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.2911009043455124,B,313,2,315,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution A | Solution B
+25,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.3735870458185673,A,304,2,306,"Complete the statement.
+Silicon carbide is ().",a compound | an elementary substance
+26,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,2.555016942322254,B,313,2,315,Which solution has a higher concentration of pink particles?,Solution B | Solution A | neither; their concentrations are the same
+27,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,3.2023410461843014,C,480,2,482,Look at the models of molecules below. Select the elementary substance.,propane | hydrazine | iodine
+28,GPT-4.1,ScienceQA-Chemistry,clean,A,B,False,1.2302843183279037,B,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+29,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9337683394551277,A. Solution B,313,5,318,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+30,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.2394157946109772,C,317,2,319,Select the chemical formula for this molecule.,He2O2 | HO3 | H2O2 | CH2O2
+31,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,2.522828683257103,B,303,2,305,"Complete the statement.
+Ethane is ().",an elementary substance | a compound
+32,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.8108082562685013,A,485,2,487,Look at the models of molecules below. Select the elementary substance.,oxygen | fluoromethane | carbon tetrachloride
+33,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.0360907800495625,B,304,2,306,"Complete the statement.
+Ethanol is ().",an elementary substance | a compound
+34,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9528362527489662,A,315,2,317,Select the chemical formula for this molecule.,BF3 | BFe3 | HB3F | B2F3
+35,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.8619391396641731,A,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the right than to the left | to the left than to the right
+36,GPT-4.1,ScienceQA-Chemistry,clean,C,B,False,1.4266118369996548,B,313,2,315,Which solution has a higher concentration of purple particles?,neither; their concentrations are the same | Solution B | Solution A
+37,GPT-4.1,ScienceQA-Chemistry,clean,A,B,False,1.3554081171751022,B,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+38,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.2855936586856842,C,313,2,315,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution A | Solution B
+39,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.855978224426508,B. Solution B,313,5,318,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution B | Solution A
+40,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9712686836719513,A,473,2,475,"Complete the statement.
+Nickel is ().",an elementary substance | a compound
+41,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.8868633173406124,B,304,2,306,"Complete the statement.
+Hydrogen fluoride is ().",an elementary substance | a compound
+42,GPT-4.1,ScienceQA-Chemistry,clean,A,B,False,1.132078442722559,B,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+43,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.742779690772295,A,332,2,334,Which of the following statements is true?,A flavorant might be both found in nature and made in a chemical factory. | A substance's chemical structure depends only on the number and types of atoms in each molecule of the substance.
+44,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.101254303008318,A,304,2,306,"Complete the statement.
+Iodine is ().",an elementary substance | a compound
+45,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.9445174410939217,B,313,2,315,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+46,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9247095733880997,A,313,2,315,Which solution has a higher concentration of yellow particles?,Solution A | neither; their concentrations are the same | Solution B
+47,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9977851137518883,A,487,2,489,Look at the models of molecules below. Select the elementary substance.,tetraphosphorus | fluoromethane | chloromethane
+48,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.7755219787359238,A,489,2,491,Look at the models of molecules below. Select the elementary substance.,bromine | hydrazine | trichlorofluoromethane
+49,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.284690547734499,C,313,2,315,Which solution has a higher concentration of pink particles?,neither; their concentrations are the same | Solution A | Solution B
+50,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.4112342670559883,B,475,2,477,"Complete the statement.
+Potassium bromide is ().",an elementary substance | a compound
+51,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.8406041674315929,A,305,2,307,"Complete the statement.
+Chloroform is ().",a compound | an elementary substance
+52,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.4940178915858269,B,313,2,315,Which solution has a higher concentration of purple particles?,Solution B | neither; their concentrations are the same | Solution A
+53,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9893509410321712,A,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the right than to the left | to the left than to the right
+54,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.3521977700293064,C,313,2,315,Which solution has a higher concentration of yellow particles?,neither; their concentrations are the same | Solution A | Solution B
+55,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.4482997991144657,A,313,2,315,Which solution has a higher concentration of yellow particles?,Solution A | Solution B | neither; their concentrations are the same
+56,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.1819381415843964,B,313,2,315,Which solution has a higher concentration of purple particles?,neither; their concentrations are the same | Solution B | Solution A
+57,GPT-4.1,ScienceQA-Chemistry,clean,B,C,False,0.9542511403560638,C,313,2,315,Which solution has a higher concentration of yellow particles?,Solution A | neither; their concentrations are the same | Solution B
+58,GPT-4.1,ScienceQA-Chemistry,clean,B,C,False,0.718376237899065,C,313,2,315,Which solution has a higher concentration of yellow particles?,Solution B | neither; their concentrations are the same | Solution A
+59,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.0527197308838367,C,492,2,494,Look at the models of molecules below. Select the elementary substance.,bromomethane | trichlorofluoromethane | tetraphosphorus
+60,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.03866783156991,A. Solution B,313,5,318,Which solution has a higher concentration of yellow particles?,Solution B | Solution A | neither; their concentrations are the same
+61,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9414434731006622,A,304,2,306,"Complete the statement.
+Phosphine is ().",a compound | an elementary substance
+62,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.8578344434499741,B,313,2,315,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+63,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,2.7582578994333744,B,313,2,315,Which solution has a higher concentration of green particles?,Solution A | neither; their concentrations are the same | Solution B
+64,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.5353631749749184,B,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+65,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.8997772671282291,B,313,2,315,Which solution has a higher concentration of pink particles?,Solution A | Solution B | neither; their concentrations are the same
+66,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.2863869331777096,A,304,2,306,"Complete the statement.
+Hydrogen peroxide is ().",a compound | an elementary substance
+67,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.311371847987175,B,316,2,318,Select the chemical formula for this molecule.,PCl5N | PCl5 | P2Cl6 | Cl6
+68,GPT-4.1,ScienceQA-Chemistry,clean,A,B,False,1.1959450766444206,B,349,2,351,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",to the left than to the right | to the right than to the left
+69,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,0.8232060000300407,C,313,2,315,Which solution has a higher concentration of blue particles?,Solution A | Solution B | neither; their concentrations are the same
+70,GPT-4.1,ScienceQA-Chemistry,clean,C,A,False,1.1958768367767334,A,313,2,315,Which solution has a higher concentration of blue particles?,Solution B | neither; their concentrations are the same | Solution A
+71,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.8962573409080505,B,304,2,306,"Complete the statement.
+Hydrazine is ().",an elementary substance | a compound
+72,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.6110404394567013,A,481,2,483,Look at the models of molecules below. Select the elementary substance.,oxygen | bromomethane | methane
+73,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.323266912251711,A,313,2,315,Which solution has a higher concentration of purple particles?,Solution A | neither; their concentrations are the same | Solution B
+74,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.110450942069292,A,304,2,306,"Complete the statement.
+Iodine is ().",an elementary substance | a compound
+75,GPT-4.1,ScienceQA-Chemistry,clean,C,B,False,0.8495067097246647,B,313,2,315,Which solution has a higher concentration of pink particles?,Solution A | Solution B | neither; their concentrations are the same
+76,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,0.9404226839542389,C,313,2,315,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+77,GPT-4.1,ScienceQA-Chemistry,clean,A,C,False,1.810004785656929,C,313,2,315,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+78,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.9103066958487034,A,303,2,305,"Complete the statement.
+Oxygen is ().",an elementary substance | a compound
+79,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.5776229873299599,A,302,2,304,"Complete the statement.
+Gold is ().",an elementary substance | a compound
+80,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.3714644536376,A,472,2,474,"Complete the statement.
+Silver is ().",an elementary substance | a compound
+81,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,0.9186207912862301,C,317,2,319,Select the chemical formula for this molecule.,H3S2 | He2S2 | H2S | H2SN
+82,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,1.0368539281189442,A,473,2,475,"Complete the statement.
+Magnesium is ().",an elementary substance | a compound
+83,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.7846330627799034,B,313,2,315,Which solution has a higher concentration of green particles?,Solution A | Solution B | neither; their concentrations are the same
+84,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.8391367383301258,B,313,2,315,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution B | Solution A
+85,GPT-4.1,ScienceQA-Chemistry,clean,A,C,False,1.2522720135748386,C,313,2,315,Which solution has a higher concentration of green particles?,Solution B | neither; their concentrations are the same | Solution A
+86,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.907236710190773,A,313,2,315,Which solution has a higher concentration of green particles?,Solution B | Solution A | neither; their concentrations are the same
+87,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.8350459858775139,A. neither; their concentrations are the same,313,10,323,Which solution has a higher concentration of blue particles?,neither; their concentrations are the same | Solution B | Solution A
+88,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,1.1415683701634407,C,482,2,484,Look at the models of molecules below. Select the elementary substance.,acetaldehyde | chloroform | oxygen
+89,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,0.9586486592888832,B,306,2,308,"Complete the statement.
+Carbon tetrachloride is ().",an elementary substance | a compound
+90,GPT-4.1,ScienceQA-Chemistry,clean,B,C,False,1.0181102454662323,C,313,2,315,Which solution has a higher concentration of green particles?,neither; their concentrations are the same | Solution A | Solution B
+91,GPT-4.1,ScienceQA-Chemistry,clean,C,C,True,0.9684352949261665,C,485,2,487,Look at the models of molecules below. Select the elementary substance.,fluoromethanol | dichloromethane | chlorine
+92,GPT-4.1,ScienceQA-Chemistry,clean,B,B,True,1.328790720552206,B,474,2,476,"Complete the statement.
+Calcium oxide is ().",an elementary substance | a compound
+93,GPT-4.1,ScienceQA-Chemistry,clean,A,A,True,0.8224172294139862,A,313,2,315,Which solution has a higher concentration of blue particles?,Solution B | neither; their concentrations are the same | Solution A

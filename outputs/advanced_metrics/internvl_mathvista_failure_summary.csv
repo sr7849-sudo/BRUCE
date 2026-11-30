@@ -1,0 +1,7 @@
+model,failure_type,count,percentage
+internvl_mathvista,algebraic_reasoning_failure,5,5.0
+internvl_mathvista,arithmetic_computation_error,2,2.0
+internvl_mathvista,geometric_reasoning_failure,41,41.0
+internvl_mathvista,logical_reasoning_failure,6,6.0
+internvl_mathvista,statistical_reasoning_failure,13,13.0
+internvl_mathvista,visual_grounding_failure,33,33.0

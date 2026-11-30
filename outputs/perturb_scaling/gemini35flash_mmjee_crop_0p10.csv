@@ -1,0 +1,57 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,C,A,A,False,5.457316683605313,REASONING: Below the critical,REASONING: Below the critical,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.1766695976257324,REASONING: Comparing the acidity of,REASONING: Comparing the acidity of,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,A,A,False,5.090601747855544,6 + 1 - 10,6 + 1 - 10,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AC,A,A,False,3.4390392545610666,2-CH_2-CH_2,2-CH_2-CH_2,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AB,A,A,False,5.427817739546299,REASONING: Reaction (A) produces,REASONING: Reaction (A) produces,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,I,I,False,3.9257990811020136,"Wait, the first step (i)","Wait, the first step (i)",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.597585689276457,REASONING: The symmetric Maxwell,REASONING: The symmetric Maxwell,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,C,A,A,False,3.516496855765581,REASONING: By determining the,REASONING: By determining the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,D,A,A,False,3.471622930839658,"-yn, C5≡C6).","-yn, C5≡C6).",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,C,A,A,False,5.926408553496003,,,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,ABC,A,A,False,3.2346938960254192,"REASONING: Analyzing the structures,","REASONING: Analyzing the structures,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,BD,A,A,False,4.784741964191198,Let's draw the indane ring,Let's draw the indane ring,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AC,A,A,False,3.2826674468815327,REASONING: By analyzing the,REASONING: By analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,ABC,H,H,False,3.05450377240777,}$ is $\text{H}_,}$ is $\text{H}_,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,A,A,A,True,3.516236314550042,}$ which is independent of the initial concentration $[,}$ which is independent of the initial concentration $[,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,A,A,False,3.318017765879631,- Let's check the basicity,- Let's check the basicity,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,BC,B,B,False,2.910194754600525,reduces all $\pi$-b,reduces all $\pi$-b,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.1555093098431826,REASONING: The,REASONING: The,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.189433926716447,REASONING: The most stable conformation,REASONING: The most stable conformation,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.776778317987919,,,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,A,A,False,3.0749581903219223,REASONING: By analyzing the structures,REASONING: By analyzing the structures,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AD,A,A,False,4.805243816226721,REASONING:,REASONING:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,ABD,A,A,False,5.576492708176374,REASONING: Analyzing the thermodynamic processes,REASONING: Analyzing the thermodynamic processes,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,A,H,H,False,3.873570928350091,"}$ wait, $\mathbf{H","}$ wait, $\mathbf{H",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,D,A,A,False,4.046205615624785,"kcal mol^{-1}$
+4.","kcal mol^{-1}$
+4.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AB,H,H,False,3.407264130190015,H}$ then $\text{H,H}$ then $\text{H,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,A,A,False,2.9056823048740625,"$\mathbf{U}$ is benzamide,","$\mathbf{U}$ is benzamide,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,BCD,A,A,False,3.716791559010744,"Based on the reaction scheme:
+
+1.","Based on the reaction scheme:
+
+1.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,ABC,A,A,False,3.6241753548383713,"to form $Q$,","to form $Q$,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,C,A,A,False,3.651973208412528,REASONING: Analyzing the structures of the,REASONING: Analyzing the structures of the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AC,A,A,False,3.936313735321164,REASONING: Analyzing the reaction sequence,REASONING: Analyzing the reaction sequence,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,13.778510058298707,"REASONING: Analyzing the reaction steps,","REASONING: Analyzing the reaction steps,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,C,A,A,False,3.4244625829160213,REASONING: Diagram (A,REASONING: Diagram (A,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,5.574796382337809,_2-Cl \xrightarrow{\,_2-Cl \xrightarrow{\,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,A,A,A,True,3.943460561335087,REASONING: Structure A represents,REASONING: Structure A represents,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,A,A,False,3.5012772120535374,"REASONING: Analyzing the reactions, P","REASONING: Analyzing the reactions, P",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.3117731139063835,REASONING: Aspartame,REASONING: Aspartame,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,ABD,A,A,False,3.377727035433054,An analysis of the chemical reactions,An analysis of the chemical reactions,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,D,A,A,False,3.0074635073542595,"$).
+4. **Step","$).
+4. **Step",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,CD,A,A,False,6.542718270793557,Let's trace the positions on the,Let's trace the positions on the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.4368301071226597,REASONING: Based on,REASONING: Based on,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,B,A,A,False,3.104800259694457,is fluorocyclohexane,is fluorocyclohexane,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,D,A,A,False,3.043507097288966,"(Br)-COOH$.
+Let","(Br)-COOH$.
+Let",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,C,A,A,False,3.302147353067994,$ to give $HO-CH_,$ to give $HO-CH_,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,AC,A,A,False,3.5649548824876547,An analysis of the reaction scheme is,An analysis of the reaction scheme is,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,crop,0.10,crop_0p10,BC,A,A,False,3.1406174041330814,Let's verify the ring size,Let's verify the ring size,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

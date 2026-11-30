@@ -1,0 +1,2 @@
+model,prompt_id,num_questions,correct,accuracy,accuracy_percent,unique_predictions,entropy,normalized_entropy,benchmark_time_sec,avg_latency_sec,avg_input_tokens,avg_output_tokens,avg_total_tokens
+GPT-4.1,p2_zero_shot_cot,94,76,0.8085106382978723,80.85106382978722,3,1.5250700410521083,0.9622120651802193,117.49344051629305,1.234698676563641,364.0851063829787,2.0106382978723403,366.09574468085106

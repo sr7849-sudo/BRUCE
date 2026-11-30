@@ -1,0 +1,2 @@
+model,num_questions,correct,accuracy,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_input_tokens,avg_output_tokens,avg_total_tokens
+GPT-4.1,540,333,0.6166666666666667,720.9303751923144,1.2845060384935802,API,API,528.3425925925926,2.140740740740741,530.4833333333333

@@ -1,0 +1,2 @@
+model,num_samples,unique_predictions,entropy,normalized_entropy
+InternVL2.5-8B,540,7,2.1116545531875737,0.752186528534793

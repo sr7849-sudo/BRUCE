@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,benchmark_time_sec,avg_latency_sec
+anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,crop,0.10,crop_0p10,94,45,0.4787234042553192,47.87234042553192,0,7,477.40616750204936,5.076342234519271

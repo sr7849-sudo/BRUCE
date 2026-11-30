@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,avg_latency_sec
+GPT-4.1,MathVista-MCQ,rotate,540,328,0.6074074074074074,60.74074074074074,1.6871630248648148

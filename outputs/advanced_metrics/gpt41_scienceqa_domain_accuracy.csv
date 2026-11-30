@@ -1,0 +1,2 @@
+model,domain,num_questions,correct,accuracy,accuracy_percent
+GPT-4.1,symbolic_reasoning,94,77,0.8191489361702128,81.91489361702128

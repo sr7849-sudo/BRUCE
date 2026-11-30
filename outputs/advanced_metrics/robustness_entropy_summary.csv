@@ -1,0 +1,342 @@
+dataset,dataset_key,model,model_key,perturbation,num_samples,unique_predictions,entropy,normalized_entropy
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,blur_1,46,6,2.3620835501373385,0.9137786522931615
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,blur_2,46,7,2.451211060357118,0.8731389968178814
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,blur_3,46,6,2.1630603730572067,0.8367859775349752
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,blur_4,46,4,1.8741838269462516,0.9370919134731258
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,clean,46,7,2.5373859277523265,0.9038351039321354
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,contrast_0p3,46,7,2.4165669724563945,0.8607985237168416
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,contrast_0p5,46,7,2.466278448474078,0.8785061087560885
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,contrast_0p7,46,7,2.5114480154259655,0.8945958331429078
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,contrast_0p9,46,7,2.3706149464992436,0.84443008180873
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,crop_0p05,46,5,1.840246893128135,0.7925511979376805
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,crop_0p10,46,7,2.2102417310834404,0.7873039898579979
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,crop_0p15,46,4,1.3222474848990602,0.6611237424495301
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,crop_0p20,46,4,1.3672635626563618,0.6836317813281809
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,rotate_10,46,6,1.8956822357368934,0.7333499945194693
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,rotate_15,46,6,1.6433208835975257,0.6357232970068502
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,rotate_20,46,6,1.7146296955847498,0.663309311104668
+MMJEE-Chemistry-MCQ,mmjee,ChemVLM-8B,chemvlm8b,rotate_5,46,6,2.0680286001319135,0.80002266940235
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,blur_1,46,7,2.086473721640622,0.7432169353604124
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,blur_2,46,8,2.0132889647416117,0.6710963215805372
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,blur_3,46,5,1.486820995929332,0.6403389489980991
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,blur_4,46,4,1.2586833089373162,0.6293416544686581
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,clean,46,6,1.79168858489271,0.6931197587558282
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,contrast_0p3,46,7,2.0991515561983554,0.7477328711468435
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,contrast_0p5,46,6,1.9885827229987831,0.7692888088101881
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,contrast_0p7,46,8,1.996376462818401,0.6654588209394671
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,contrast_0p9,46,6,1.7646209218962634,0.6826485573403743
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,crop_0p05,46,8,2.138922620324088,0.712974206774696
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,crop_0p10,46,8,2.1110049569513865,0.7036683189837954
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,crop_0p15,46,6,1.434982686203409,0.5551270804907521
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,crop_0p20,46,5,1.3593390414259208,0.585435459616101
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,rotate_10,46,7,1.8901521721314232,0.6732857884410524
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,rotate_15,46,7,1.6438262430766735,0.5855427221406898
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,rotate_20,46,5,1.3593390414259208,0.585435459616101
+MMJEE-Chemistry-MCQ,mmjee,Claude Opus 4.7,claude_opus47,rotate_5,46,10,2.469699740512339,0.7434537021777649
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,blur_1,46,13,3.3925202983168528,0.9167884242743665
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,blur_2,46,14,3.568922760443209,0.9373759036140661
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,blur_3,46,11,3.2122625005178462,0.9285521017996554
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,blur_4,46,11,3.139545588171185,0.9075322001617947
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,clean,46,14,3.6154220101696795,0.9495889099343019
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,contrast_0p3,46,14,3.5703343162317016,0.9377466480855927
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,contrast_0p5,46,14,3.5822527180972785,0.940877010793973
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,contrast_0p7,46,15,3.6847101859711273,0.9431311411977776
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,contrast_0p9,46,13,3.534432480266414,0.95513851041517
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,crop_0p05,46,11,2.9891473295789455,0.8640573536633162
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,crop_0p10,46,12,3.218364129593801,0.8977399704868294
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,crop_0p15,46,12,3.054760054912704,0.8521037679747568
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,crop_0p20,46,9,2.911999122750124,0.918633444458518
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,rotate_10,46,15,3.48554878297322,0.8921541818680816
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,rotate_15,46,14,3.4384283264723683,0.903101601206683
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,rotate_20,46,12,3.3204735011414868,0.9262226593649266
+MMJEE-Chemistry-MCQ,mmjee,GPT-4.1,gpt41,rotate_5,46,15,3.657290837970832,0.9361129390420491
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,blur_1,46,5,0.808841873546263,0.3483492341245392
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,blur_2,46,2,0.15109697051711368,0.15109697051711368
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,blur_3,46,3,0.4077057723137474,0.25723370245557337
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,blur_4,46,3,0.3014969295343807,0.19022338345367787
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,clean,46,4,0.6449854410242978,0.3224927205121489
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,contrast_0p3,46,4,0.4511840331833126,0.2255920165916563
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,contrast_0p5,46,4,0.4511840331833126,0.2255920165916563
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,contrast_0p7,46,3,0.5131851787372753,0.3237837983572335
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,contrast_0p9,46,1,-0.0,0.0
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,crop_0p05,46,4,0.6449854410242978,0.3224927205121489
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,crop_0p10,46,4,0.6449854410242978,0.3224927205121489
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,crop_0p15,46,4,0.6613960388974166,0.3306980194487083
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,crop_0p20,46,3,0.4077057723137474,0.25723370245557337
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,rotate_10,46,3,0.3014969295343807,0.19022338345367787
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,rotate_15,46,4,0.5566634396068405,0.27833171980342025
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,rotate_20,46,4,0.5566634396068405,0.27833171980342025
+MMJEE-Chemistry-MCQ,mmjee,Gemini 3.5 Flash,gemini35flash,rotate_5,46,5,0.7924312756731442,0.3412815743166179
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,blur_1,46,7,2.0599363786897484,0.7337641430745608
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,blur_2,46,6,2.008974599114453,0.777177463330314
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,blur_3,46,4,1.47335751794978,0.73667875897489
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,blur_4,46,2,0.9876925088958034,0.9876925088958034
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,clean,46,6,1.8143228732895698,0.7018758967619095
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,contrast_0p3,46,6,2.0091143942401755,0.7772315434671374
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,contrast_0p5,46,7,2.0599363786897484,0.7337641430745608
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,contrast_0p7,46,6,1.8998539467524123,0.734963832636794
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,contrast_0p9,46,8,2.0417957948606906,0.6805985982868968
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,crop_0p05,46,7,2.065703803927335,0.7358185413952973
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,crop_0p10,46,5,1.8710381856146567,0.8058122858044068
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,crop_0p15,46,6,1.622373886912244,0.6276198925360164
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,crop_0p20,46,5,1.4456647159347544,0.6226139039869296
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,rotate_10,46,6,1.808351002680808,0.6995656618524687
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,rotate_15,46,5,1.6739489544277684,0.7209305740835064
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,rotate_20,46,5,1.718777869560445,0.7402373369550118
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,rotate_5,46,6,1.8786760229537938,0.7267710933638992
+MMJEE-Chemistry-MCQ,mmjee,InternVL2.5-8B,internvl,topdown_0p2,3,3,1.584962500721156,1.0
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,blur_1,46,3,1.1836960119917215,0.7468290331494538
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,blur_2,46,3,0.9571656385340861,0.6039042804473777
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,blur_3,46,2,0.9876925088958034,0.9876925088958034
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,blur_4,46,2,0.9503376699710268,0.9503376699710268
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,clean,46,3,1.0956097395825057,0.691252783005279
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,contrast_0p3,46,3,1.0792320780164464,0.6809196290293285
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,contrast_0p5,46,3,1.1146785798141057,0.7032838816734959
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,contrast_0p7,46,3,1.0340238311909427,0.6523964010003158
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,contrast_0p9,46,3,1.0666152167384504,0.6729592758523573
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,crop_0p05,46,3,0.9360079471978432,0.590555263466461
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,crop_0p10,46,5,1.8220216121540889,0.7847019966578578
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,crop_0p15,46,6,1.964423833315217,0.7599428745164309
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,crop_0p20,46,6,2.0991515561983554,0.8120626723260904
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,rotate_10,46,3,1.4137606928487998,0.8919836855481063
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,rotate_15,46,3,1.1742723537471602,0.7408833667754712
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,rotate_20,46,3,1.0956097395825057,0.691252783005279
+MMJEE-Chemistry-MCQ,mmjee,LLaVA-NeXT-Mistral-7B,llava,rotate_5,46,3,1.3249692858267144,0.8359625449963989
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_1,46,12,3.367534306280194,0.9393499389750315
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_2,46,12,3.3466279237218473,0.9335182510412968
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_3,46,10,2.981541238515951,0.8975333461024378
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_4,46,8,2.7066751891508813,0.9022250630502938
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,clean,46,12,3.2845680764985135,0.9162070944501609
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p3,46,9,3.1049015002704614,0.9794873692146454
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p5,46,10,3.1878677300521416,0.9596438089549418
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p7,46,11,3.2726532633106227,0.946008947157554
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p9,46,13,3.444241510584305,0.9307654692222664
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p05,46,11,3.28947160887205,0.9508705392962222
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p10,46,10,3.034007480078287,0.9133272585724532
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p15,46,11,3.0981786644201246,0.8955744775323891
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p20,46,9,2.5651423388941472,0.8092123118770982
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_10,46,11,3.2522487848023682,0.9401107301214584
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_15,46,11,3.28421998017235,0.9493524781582575
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_20,46,10,3.139137840482877,0.9449746505091998
+MMJEE-Chemistry-MCQ,mmjee,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_5,46,10,3.1861044892598005,0.9591130205868688
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,blur_1,540,6,1.4587998693443527,0.5643408246492454
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,blur_2,540,6,1.4835225569545274,0.5739048657536241
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,blur_3,540,6,1.4343686389577175,0.5548895345899817
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,blur_4,540,6,1.4492068815410748,0.5606297503877806
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,clean,540,6,1.4428066485597504,0.5581538022920002
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,contrast_0p3,540,6,1.460069511472071,0.5648319892705363
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,contrast_0p5,540,6,1.468887341446109,0.5682431915497099
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,contrast_0p7,540,6,1.483434073000106,0.573870635487461
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,contrast_0p9,540,6,1.447884988717443,0.5601183724380954
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,crop_0p05,540,6,1.442231020490426,0.5579311189574591
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,crop_0p10,540,6,1.4500720859064298,0.5609644571253497
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,crop_0p15,540,6,1.4550955514966983,0.5629077988909913
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,crop_0p20,540,6,1.4686718257452538,0.568159818695831
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,rotate_10,540,6,1.4308242777846092,0.5535183885203117
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,rotate_15,540,6,1.426047473352692,0.551670468316214
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,rotate_20,540,6,1.440788831181901,0.5573732039748924
+MathVista-MCQ,mathvista,Claude Opus 4.7,claude_opus47,rotate_5,540,6,1.4296079091915197,0.553047832915443
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,blur_1,540,7,1.9733389907304324,0.7029175310986707
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,blur_2,540,7,1.9192141818033526,0.6836378851579965
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,blur_3,540,7,1.937599448156707,0.6901868491699567
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,blur_4,540,7,1.9107075791525103,0.6806077721558943
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,clean,540,7,1.9306384953942317,0.6877073077668435
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,contrast_0p3,540,7,1.9542375972155854,0.6961134774449037
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,contrast_0p5,540,7,1.9390048866980967,0.6906874764794383
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,contrast_0p7,540,7,1.9451489998545854,0.6928760537441845
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,contrast_0p9,540,7,1.9588137605044917,0.697743539697792
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,crop_0p05,540,7,1.969016476110459,0.7013778203246567
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,crop_0p10,540,6,1.8887117779440212,0.7306534533545868
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,crop_0p15,540,7,1.91527587843171,0.6822350331920056
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,crop_0p20,540,7,1.881479851469785,0.6701966454924715
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,rotate_10,540,7,1.9633300451002214,0.6993522727298161
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,rotate_15,540,7,1.964872492608248,0.699901703617912
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,rotate_20,540,7,1.9515402154840498,0.6951526506857568
+MathVista-MCQ,mathvista,GPT-4.1,gpt41,rotate_5,540,7,1.9492852904029092,0.6943494301654644
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,blur_1,50,3,0.4670814401590034,0.2946955779373215
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,blur_2,50,3,0.4670814401590034,0.2946955779373215
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,blur_3,50,3,0.38254266919774566,0.24135755200750125
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,blur_4,50,2,0.14144054254182067,0.14144054254182067
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,clean,50,3,0.28229218908241477,0.17810654129291523
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,contrast_0p3,50,3,0.38254266919774566,0.24135755200750125
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,contrast_0p5,50,3,0.48217919020227284,0.30422119765160494
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,contrast_0p7,50,3,0.38254266919774566,0.24135755200750125
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,contrast_0p9,50,3,0.5411884030780174,0.3414518657897441
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,crop_0p05,50,3,0.38254266919774566,0.24135755200750125
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,crop_0p10,50,2,0.24229218908241482,0.24229218908241482
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,crop_0p15,50,4,0.5221791902022728,0.2610895951011364
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,crop_0p20,50,4,0.6211884030780175,0.31059420153900874
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,rotate_10,50,2,0.32744491915447627,0.32744491915447627
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,rotate_15,50,2,0.32744491915447627,0.32744491915447627
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,rotate_20,50,2,0.32744491915447627,0.32744491915447627
+MathVista-MCQ,mathvista,Gemini 3.5 Flash,gemini35flash,rotate_5,50,4,0.5221791902022728,0.2610895951011364
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,blur_1,540,7,2.110712498316717,0.7518509618191438
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,blur_2,540,7,2.0908362735650647,0.7447709077100308
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,blur_3,540,7,2.0659119349540824,0.7358926791628849
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,blur_4,540,7,2.051765766735135,0.7308537123732568
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,clean,540,7,2.1113585861515114,0.7520811029494006
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,contrast_0p3,540,7,2.0984620635710023,0.7474872689175224
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,contrast_0p5,540,7,2.0959690571316942,0.7465992421063342
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,contrast_0p7,540,7,2.1159795419444003,0.753727120614136
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,contrast_0p9,540,7,2.108163365106401,0.7509429422487334
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,crop_0p05,540,6,2.064669572270501,0.7987232200445836
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,crop_0p10,540,5,2.0229836198005153,0.8712516224145396
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,crop_0p15,540,6,2.0316787725779393,0.7859606365706037
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,crop_0p20,540,6,2.025092784042128,0.7834128284171106
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,rotate_10,540,7,2.1110850822968876,0.7519836789106819
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,rotate_15,540,6,2.0938355204486965,0.8100061489729756
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,rotate_20,540,6,2.082522957822933,0.8056298523641825
+MathVista-MCQ,mathvista,InternVL2.5-8B,internvl,rotate_5,540,6,2.088058532492355,0.8077713049647047
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,blur_1,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,blur_2,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,blur_3,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,blur_4,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,clean,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,contrast_0p3,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,contrast_0p5,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,contrast_0p7,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,contrast_0p9,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,crop_0p05,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,crop_0p10,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,crop_0p15,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,crop_0p20,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,rotate_10,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,rotate_15,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,rotate_20,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,LLaVA-NeXT-Mistral-7B,llava,rotate_5,540,2,0.5250873464312362,0.5250873464312362
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_1,540,7,2.1302647145077978,0.7588156017502965
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_2,540,8,2.1317521025712467,0.7105840341904156
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_3,540,7,2.096958867074299,0.7469518195217609
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_4,540,7,2.0935109498686137,0.7457236466325425
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,clean,540,7,2.1169847777883857,0.7540851928465022
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p3,540,7,2.1215788746425934,0.7557216431642414
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p5,540,7,2.1170832503973163,0.7541202694975366
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p7,540,7,2.1119597370379113,0.7522952372156726
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p9,540,7,2.110058625074294,0.751618047470735
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p05,540,7,2.125655725085557,0.7571738465927895
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p10,540,6,2.0742352791167358,0.8024237405912322
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p15,540,8,2.0592964328514007,0.6864321442838003
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p20,540,7,2.011840137092555,0.7166319161447566
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_10,540,7,2.121237293148843,0.7555999693811843
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_15,540,7,2.114958117983633,0.7533632820582264
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_20,540,7,2.1364924749661434,0.7610339747851464
+MathVista-MCQ,mathvista,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_5,540,8,2.119179001731121,0.7063930005770404
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,blur_1,94,3,1.5235687064174757,0.9612648284891622
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,blur_2,94,3,1.5157275702843924,0.9563176224009957
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,blur_3,94,3,1.5001870790710266,0.9465126641093674
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,blur_4,94,3,1.5126834145514625,0.9543969739745851
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,clean,94,3,1.5302332953398365,0.9654697159356024
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,contrast_0p3,94,3,1.5302332953398365,0.9654697159356024
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,contrast_0p5,94,3,1.537771877074686,0.9702260314518493
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,contrast_0p7,94,3,1.537771877074686,0.9702260314518493
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,contrast_0p9,94,3,1.5214755309968242,0.9599441818368287
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,crop_0p05,94,3,1.5492433439820168,0.9774637212407946
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,crop_0p10,94,3,1.5029607621352885,0.9482626632815875
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,crop_0p15,94,3,1.509448555843841,0.952356005367347
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,crop_0p20,94,3,1.4929932202312808,0.9419738445243787
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,rotate_10,94,3,1.5492433439820168,0.9774637212407946
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,rotate_15,94,3,1.5492433439820168,0.9774637212407946
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,rotate_20,94,3,1.5471081273746885,0.9761165495529113
+ScienceQA-Chemistry,scienceqa,ChemVLM-8B,chemvlm8b,rotate_5,94,3,1.5419844156958922,0.9728838474060371
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,blur_1,94,4,1.1465805527951467,0.5732902763975734
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,blur_2,94,4,1.461367638160284,0.730683819080142
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,blur_3,94,4,1.1846067428430767,0.5923033714215383
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,blur_4,94,4,1.1960888089886026,0.5980444044943013
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,clean,94,4,1.238834587740174,0.619417293870087
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,contrast_0p3,94,4,1.3658608341237246,0.6829304170618623
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,contrast_0p5,94,4,1.3360007400605587,0.6680003700302793
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,contrast_0p7,94,4,1.2455281035177346,0.6227640517588673
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,contrast_0p9,94,4,1.3423594699083625,0.6711797349541813
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,crop_0p05,94,4,1.185746878250614,0.592873439125307
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,crop_0p10,94,4,1.2512743086705143,0.6256371543352571
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,crop_0p15,94,4,1.359668437662102,0.679834218831051
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,crop_0p20,94,4,1.0704651404251866,0.5352325702125933
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,rotate_10,94,4,1.17563752018209,0.587818760091045
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,rotate_15,94,4,1.275053182926757,0.6375265914633785
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,rotate_20,94,4,1.4196299201611504,0.7098149600805752
+ScienceQA-Chemistry,scienceqa,Claude Opus 4.7,claude_opus47,rotate_5,94,4,1.2845765395496467,0.6422882697748233
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,blur_1,94,3,1.557249785986908,0.9825152237219248
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,blur_2,94,3,1.5527525588591375,0.9796777893184456
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,blur_3,94,3,1.5302332953398365,0.9654697159356024
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,blur_4,94,3,1.5190144735150726,0.958391427446342
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,clean,94,3,1.5191090010702477,0.9584510676934344
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,contrast_0p3,94,3,1.5250700410521083,0.9622120651802193
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,contrast_0p5,94,3,1.5191090010702477,0.9584510676934344
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,contrast_0p7,94,3,1.5355298598161051,0.9688114760553899
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,contrast_0p9,94,3,1.542648749639035,0.9733029954570734
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,crop_0p05,94,3,1.540300670651114,0.971821522559858
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,crop_0p10,94,3,1.568645120452953,0.9897048792884509
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,crop_0p15,94,3,1.5733424558841944,0.9926685679745265
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,crop_0p20,94,3,1.5641874061753236,0.9868923747177741
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,rotate_10,94,3,1.5343941913830057,0.9680949490507555
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,rotate_15,94,3,1.5273207662955346,0.9636321147034113
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,rotate_20,94,3,1.5471081273746885,0.9761165495529113
+ScienceQA-Chemistry,scienceqa,GPT-4.1,gpt41,rotate_5,94,3,1.540300670651114,0.971821522559858
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,blur_1,50,3,1.1271693809645407,0.7111646997652499
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,blur_2,50,3,1.1924417442814614,0.7523469758678214
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,blur_3,50,3,0.987298699737119,0.6229161253265609
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,blur_4,50,3,0.8157272136052186,0.5146665698614722
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,clean,50,3,1.0783220795483648,0.6803454839201114
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,contrast_0p3,50,3,1.0123142790419382,0.6386991986127977
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,contrast_0p5,50,3,1.1533989427787468,0.7277137107369743
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,contrast_0p7,50,3,0.989747029254714,0.6244608492657588
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,contrast_0p9,50,3,0.9593958620195759,0.6053113948014871
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,crop_0p05,50,3,0.9510456605801272,0.6000430042650237
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,crop_0p10,50,3,1.0211191885631825,0.6442544780072553
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,crop_0p15,50,3,0.9284696990362244,0.5857991584114903
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,crop_0p20,50,3,0.7706635459878962,0.4862345611566489
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,rotate_10,50,3,0.9510456605801272,0.6000430042650237
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,rotate_15,50,3,1.1533989427787468,0.7277137107369743
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,rotate_20,50,3,1.0978693276969014,0.6926784243774676
+ScienceQA-Chemistry,scienceqa,Gemini 3.5 Flash,gemini35flash,rotate_5,50,3,1.0512437511965642,0.6632609608859829
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,blur_1,94,3,1.5419844156958922,0.9728838474060371
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,blur_2,94,3,1.5235687064174757,0.9612648284891622
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,blur_3,94,3,1.537771877074686,0.9702260314518493
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,blur_4,94,3,1.5214755309968242,0.9599441818368287
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,clean,94,3,1.5231142841991367,0.9609781199909282
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,contrast_0p3,94,3,1.5029607621352885,0.9482626632815875
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,contrast_0p5,94,3,1.509448555843841,0.952356005367347
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,contrast_0p7,94,3,1.5231142841991367,0.9609781199909282
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,contrast_0p9,94,3,1.5231142841991367,0.9609781199909282
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,crop_0p05,94,3,1.5273207662955346,0.9636321147034113
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,crop_0p10,94,3,1.5471081273746885,0.9761165495529113
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,crop_0p15,94,3,1.537771877074686,0.9702260314518493
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,crop_0p20,94,3,1.537771877074686,0.9702260314518493
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,rotate_10,94,3,1.5009845926591299,0.9470158391609793
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,rotate_15,94,3,1.487584922886672,0.9385615888135035
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,rotate_20,94,3,1.5239330772674722,0.9614947208997591
+ScienceQA-Chemistry,scienceqa,InternVL2.5-8B,internvl,rotate_5,94,3,1.5239330772674722,0.9614947208997591
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,blur_1,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,blur_2,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,blur_3,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,blur_4,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,clean,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,contrast_0p3,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,contrast_0p5,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,contrast_0p7,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,contrast_0p9,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,crop_0p05,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,crop_0p10,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,crop_0p15,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,crop_0p20,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,rotate_10,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,rotate_15,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,rotate_20,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,LLaVA-NeXT-Mistral-7B,llava,rotate_5,94,1,-0.0,0.0
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_1,94,3,1.5419844156958922,0.9728838474060371
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_2,94,3,1.5471081273746885,0.9761165495529113
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_3,94,3,1.5157275702843924,0.9563176224009957
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,blur_4,94,3,1.5492433439820168,0.9774637212407946
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,clean,94,3,1.5273207662955346,0.9636321147034113
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p3,94,3,1.509448555843841,0.952356005367347
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p5,94,3,1.5231142841991367,0.9609781199909282
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p7,94,3,1.5066131241757108,0.9505670471637049
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,contrast_0p9,94,3,1.5066131241757108,0.9505670471637049
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p05,94,3,1.5066131241757108,0.9505670471637049
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p10,94,3,1.5116100515965911,0.9537197573499754
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p15,94,3,1.544926351178613,0.9747400020351733
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,crop_0p20,94,3,1.4929932202312808,0.9419738445243787
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_10,94,3,1.509448555843841,0.952356005367347
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_15,94,3,1.5214755309968242,0.9599441818368287
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_20,94,3,1.5231142841991367,0.9609781199909282
+ScienceQA-Chemistry,scienceqa,Qwen2.5-VL-72B-Instruct,qwen25vl72b,rotate_5,94,3,1.5157275702843924,0.9563176224009957

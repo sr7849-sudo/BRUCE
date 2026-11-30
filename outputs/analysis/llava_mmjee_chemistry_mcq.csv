@@ -1,0 +1,603 @@
+idx,model,question_id,subject,question_type,year,paper,language,requires_image,ground_truth,prediction,raw_output,correct,answer_sources
+0,llava-hf/llava-v1.6-mistral-7b-hf,2019_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page12,Chemistry,MCQ-Single,2019,P1,English,True,C,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,{'Official Key': 'C'}
+1,llava-hf/llava-v1.6-mistral-7b-hf,2019_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,Chemistry,MCQ-Single,2019,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,{'Official Key': 'B'}
+2,llava-hf/llava-v1.6-mistral-7b-hf,2019_P1_English_Chemistry_MCQ-Multiple_q8_MCQ-Multiple_page17,Chemistry,MCQ-Multiple,2019,P1,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A) ",False,{'Official Key': 'CD'}
+3,llava-hf/llava-v1.6-mistral-7b-hf,2019_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page15,Chemistry,MCQ-Multiple,2019,P2,English,True,AC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,{'Official Key': 'AC'}
+4,llava-hf/llava-v1.6-mistral-7b-hf,2019_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page16,Chemistry,MCQ-Multiple,2019,P2,English,True,AB,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,{'Official Key': 'AB'}
+5,llava-hf/llava-v1.6-mistral-7b-hf,2019_P2_English_Chemistry_MCQ-Multiple_q7_MCQ-Multiple_page17,Chemistry,MCQ-Multiple,2019,P2,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,{'Official Key': 'CD'}
+6,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,Chemistry,MCQ-Single,2020,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'B', 'FIITJEE': 'B', 'Resonance': 'B', 'Aakash': 'B', 'Motion Education': 'B', 'Allen Kota': 'B'}"
+7,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,Chemistry,MCQ-Single,2020,P1,English,True,C,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'C', 'FIITJEE': 'C', 'Resonance': 'C', 'Aakash': 'C', 'Motion Education': 'C', 'Allen Kota': 'C'}"
+8,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Single_q5_MCQ-Single_page13,Chemistry,MCQ-Single,2020,P1,English,True,D,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'D', 'FIITJEE': 'D', 'Resonance': 'D', 'Aakash': 'D', 'Motion Education': 'D', 'Allen Kota': 'D'}"
+9,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Single_q6_MCQ-Single_page14,Chemistry,MCQ-Single,2020,P1,English,True,C,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'C', 'FIITJEE': 'C', 'Resonance': 'C', 'Aakash': 'C', 'Motion Education': 'C', 'Allen Kota': 'C'}"
+10,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page15,Chemistry,MCQ-Multiple,2020,P1,English,True,ABC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,"{'Official Key': 'ABC', 'FIITJEE': 'ABC', 'Resonance': 'ABC', 'Aakash': 'ABC', 'Motion Education': 'ABC', 'Allen Kota': 'ABC'}"
+11,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page16,Chemistry,MCQ-Multiple,2020,P1,English,True,BD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A) R is ",False,"{'Official Key': 'BD', 'FIITJEE': 'BD', 'Resonance': 'BD', 'Aakash': 'BD', 'Motion Education': 'BD', 'Allen Kota': 'BD'}"
+12,llava-hf/llava-v1.6-mistral-7b-hf,2020_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page17,Chemistry,MCQ-Multiple,2020,P1,English,True,AC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] BD ",False,"{'Official Key': 'AC', 'FIITJEE': 'AC', 'Resonance': 'AC', 'Aakash': 'AC', 'Motion Education': 'AC', 'Allen Kota': 'AC'}"
+13,llava-hf/llava-v1.6-mistral-7b-hf,2020_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page12,Chemistry,MCQ-Multiple,2020,P2,English,True,ABC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'ABC', 'FIITJEE': 'ABC', 'Resonance': 'ABC', 'Aakash': 'ABC', 'Motion Education': 'ABC', 'Allen Kota': 'ABC'}"
+14,llava-hf/llava-v1.6-mistral-7b-hf,2020_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page13,Chemistry,MCQ-Multiple,2020,P2,English,True,A,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'A', 'FIITJEE': 'A', 'Resonance': 'A', 'Aakash': 'A', 'Motion Education': 'A', 'Allen Kota': 'A'}"
+15,llava-hf/llava-v1.6-mistral-7b-hf,2020_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page14,Chemistry,MCQ-Multiple,2020,P2,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'CD', 'FIITJEE': 'CD', 'Resonance': 'CD', 'Aakash': 'CD', 'Motion Education': 'CD', 'Allen Kota': 'CD'}"
+16,llava-hf/llava-v1.6-mistral-7b-hf,2020_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page14,Chemistry,MCQ-Multiple,2020,P2,English,True,BC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'BC', 'FIITJEE': 'BC', 'Resonance': 'BC', 'Aakash': 'BC', 'Motion Education': 'BC', 'Allen Kota': 'BC'}"
+17,llava-hf/llava-v1.6-mistral-7b-hf,2021_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,Chemistry,MCQ-Single,2021,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'B', 'FIITJEE': 'B', 'Motion Education': 'B', 'Allen Kota': 'B', 'Resonance': 'B', 'Aakash': 'B'}"
+18,llava-hf/llava-v1.6-mistral-7b-hf,2021_P1_English_Chemistry_MCQ-Single_q2_MCQ-Single_page12,Chemistry,MCQ-Single,2021,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'B', 'FIITJEE': 'B', 'Motion Education': 'B', 'Allen Kota': 'B', 'Resonance': 'B', 'Aakash': 'B'}"
+19,llava-hf/llava-v1.6-mistral-7b-hf,2021_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page13,Chemistry,MCQ-Single,2021,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'B', 'FIITJEE': 'B', 'Motion Education': 'B', 'Allen Kota': 'B', 'Resonance': 'B', 'Aakash': 'B'}"
+20,llava-hf/llava-v1.6-mistral-7b-hf,2021_P1_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page18,Chemistry,MCQ-Multiple,2021,P1,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,"{'Official Key': 'CD', 'FIITJEE': 'CD', 'Motion Education': 'CD', 'Allen Kota': 'CD', 'Resonance': 'CD', 'Aakash': 'CD'}"
+21,llava-hf/llava-v1.6-mistral-7b-hf,2021_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page18,Chemistry,MCQ-Multiple,2021,P1,English,True,AD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'AD', 'FIITJEE': 'AD', 'Motion Education': 'AD', 'Allen Kota': 'AD', 'Resonance': 'AD', 'Aakash': 'AD'}"
+22,llava-hf/llava-v1.6-mistral-7b-hf,2021_P1_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,Chemistry,MCQ-Multiple,2021,P1,English,True,ABD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,"{'Official Key': 'ABD', 'FIITJEE': 'ABD', 'Motion Education': 'ABD', 'Allen Kota': 'ABD', 'Resonance': 'ABD', 'Aakash': 'ABD'}"
+23,llava-hf/llava-v1.6-mistral-7b-hf,2021_P2_English_Chemistry_MCQ-Single_q7_MCQ-Single_page16,Chemistry,MCQ-Single,2021,P2,English,True,A,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",True,"{'Official Key': 'A', 'FIITJEE': 'A', 'Motion Education': 'D', 'Allen Kota': 'A', 'Resonance': 'A', 'Aakash': 'A'}"
+24,llava-hf/llava-v1.6-mistral-7b-hf,2021_P2_English_Chemistry_MCQ-Single_q8_MCQ-Single_page16,Chemistry,MCQ-Single,2021,P2,English,True,D,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'C', 'FIITJEE': 'D', 'Motion Education': 'D', 'Allen Kota': 'D', 'Resonance': 'C', 'Aakash': 'D'}"
+25,llava-hf/llava-v1.6-mistral-7b-hf,2021_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page10,Chemistry,MCQ-Multiple,2021,P2,English,True,AB,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'AB', 'FIITJEE': 'AB', 'Motion Education': 'AB', 'Allen Kota': 'AB', 'Resonance': 'AB', 'Aakash': 'AB'}"
+26,llava-hf/llava-v1.6-mistral-7b-hf,2021_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page11,Chemistry,MCQ-Multiple,2021,P2,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'CD', 'FIITJEE': 'CD', 'Motion Education': 'CD', 'Allen Kota': 'CD', 'Resonance': 'AD', 'Aakash': 'CD'}"
+27,llava-hf/llava-v1.6-mistral-7b-hf,2022_P1_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page26,Chemistry,MCQ-Multiple,2022,P1,English,True,BCD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'BCD', 'FIITJEE': 'BCD', 'Motion Education': 'BCD', 'Allen Kota': 'BCD', 'Resonance': 'BCD', 'Aakash': 'BCD'}"
+28,llava-hf/llava-v1.6-mistral-7b-hf,2022_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page27,Chemistry,MCQ-Multiple,2022,P1,English,True,ABC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'ABC', 'FIITJEE': 'ABC', 'Motion Education': 'ABC', 'Allen Kota': 'ABC', 'Resonance': 'ABC', 'Aakash': 'ABC'}"
+29,llava-hf/llava-v1.6-mistral-7b-hf,2022_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page26,Chemistry,MCQ-Single,2022,P2,English,True,C,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'C', 'FIITJEE': 'C', 'Motion Education': 'C', 'Allen Kota': 'C', 'Resonance': 'C', 'Aakash': 'C'}"
+30,llava-hf/llava-v1.6-mistral-7b-hf,2022_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page24,Chemistry,MCQ-Multiple,2022,P2,English,True,AC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,"{'Official Key': 'AC', 'FIITJEE': 'AC', 'Motion Education': 'AC', 'Allen Kota': 'AC', 'Resonance': 'AC', 'Aakash': 'AC'}"
+31,llava-hf/llava-v1.6-mistral-7b-hf,2023_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page22,Chemistry,MCQ-Multiple,2023,P1,English,True,B,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'B', 'Motion Education': 'B', 'Allen Kota': 'B', 'Resonance': 'B', 'FIITJEE': 'B', 'Aakash': 'B'}"
+32,llava-hf/llava-v1.6-mistral-7b-hf,2023_P2_English_Chemistry_MCQ-Single_q1_MCQ-Single_page22,Chemistry,MCQ-Single,2023,P2,English,True,C,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'C', 'Motion Education': 'C', 'Allen Kota': 'C', 'Resonance': 'C', 'FIITJEE': 'C', 'Aakash': 'C'}"
+33,llava-hf/llava-v1.6-mistral-7b-hf,2023_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page23,Chemistry,MCQ-Single,2023,P2,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'Official Key': 'B', 'Motion Education': 'B', 'Allen Kota': 'B', 'Resonance': 'B', 'FIITJEE': 'B', 'Aakash': 'B'}"
+34,llava-hf/llava-v1.6-mistral-7b-hf,2023_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,Chemistry,MCQ-Single,2023,P2,English,True,A,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",True,"{'Official Key': 'A', 'Motion Education': 'A', 'Allen Kota': 'A', 'Resonance': 'A', 'FIITJEE': 'A', 'Aakash': 'A'}"
+35,llava-hf/llava-v1.6-mistral-7b-hf,2023_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,Chemistry,MCQ-Multiple,2023,P2,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'Official Key': 'CD', 'Motion Education': 'CD', 'Allen Kota': 'CD', 'Resonance': 'CD', 'FIITJEE': 'CD', 'Aakash': 'CD'}"
+36,llava-hf/llava-v1.6-mistral-7b-hf,2024_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page20,Chemistry,MCQ-Single,2024,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'FIITJEE': 'B', 'Aakash': 'B', 'Allen Kota': 'B', 'Resonance': 'B', 'Motion Education': 'B', 'Shiksha': 'B'}"
+37,llava-hf/llava-v1.6-mistral-7b-hf,2024_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,Chemistry,MCQ-Multiple,2024,P1,English,True,ABD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,"{'FIITJEE': 'ABD', 'Aakash': 'ABD', 'Allen Kota': 'ABD', 'Resonance': 'ABD', 'Motion Education': 'ABD', 'Shiksha': 'ABD'}"
+38,llava-hf/llava-v1.6-mistral-7b-hf,2024_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page19,Chemistry,MCQ-Single,2024,P2,English,True,D,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,"{'FIITJEE': 'D', 'Motion Education': 'D', 'Allen Kota': 'D', 'Resonance': 'D', 'Aakash': 'D', 'Shiksha': 'D'}"
+39,llava-hf/llava-v1.6-mistral-7b-hf,2024_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,Chemistry,MCQ-Multiple,2024,P2,English,True,CD,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] A ",False,"{'FIITJEE': 'CD', 'Motion Education': 'CD', 'Allen Kota': 'CD', 'Resonance': 'ACD', 'Aakash': 'ACD', 'Shiksha': 'CD'}"
+40,llava-hf/llava-v1.6-mistral-7b-hf,2025_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,Chemistry,MCQ-Single,2025,P1,English,True,B,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,{'Official Key': 'B'}
+41,llava-hf/llava-v1.6-mistral-7b-hf,2025_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,Chemistry,MCQ-Multiple,2025,P1,English,True,B,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,{'Official Key': 'B'}
+42,llava-hf/llava-v1.6-mistral-7b-hf,2025_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page17,Chemistry,MCQ-Single,2025,P2,English,True,D,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,{'Official Key': 'D'}
+43,llava-hf/llava-v1.6-mistral-7b-hf,2025_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page17,Chemistry,MCQ-Single,2025,P2,English,True,C,A,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",False,{'Official Key': 'C'}
+44,llava-hf/llava-v1.6-mistral-7b-hf,2025_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page19,Chemistry,MCQ-Multiple,2025,P2,English,True,AC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,{'Official Key': 'AC'}
+45,llava-hf/llava-v1.6-mistral-7b-hf,2025_P2_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,Chemistry,MCQ-Multiple,2025,P2,English,True,BC,ABCD,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+One or more options may be correct.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples:
+AC
+BD
+ABC
+
+Do not include explanation.
+Do not include extra options.
+ [/INST] B ",False,{'Official Key': 'BC'}

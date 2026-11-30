@@ -1,0 +1,24 @@
+id,ground_truth,predictions,majority_prediction,agreement_rate,entropy,correct
+validation_Chemistry_1,B,"['A', 'C', 'A', 'C', 'A']",A,0.6,0.9709505944546686,False
+validation_Chemistry_2,B,"['F', 'D', 'B', 'G', 'D']",D,0.4,1.9219280948873623,False
+validation_Chemistry_3,C,"['B', 'C', 'B', 'C', 'C']",C,0.6,0.9709505944546686,True
+validation_Chemistry_5,C,"['R', 'B', 'D', 'R', 'G']",R,0.4,1.9219280948873623,False
+validation_Chemistry_6,B,"['D', 'A', 'T', 'B', 'D']",D,0.4,1.9219280948873623,False
+validation_Chemistry_7,C,"['D', 'A', 'B', 'C', 'B']",B,0.4,1.9219280948873623,False
+validation_Chemistry_8,A,"['D', 'C', 'A', 'D', 'P']",D,0.4,1.9219280948873623,False
+validation_Chemistry_9,A,"['C', 'C', 'I', 'I', 'C']",C,0.6,0.9709505944546686,False
+validation_Chemistry_10,D,"['C', 'B', 'D', 'A', 'A']",A,0.4,1.9219280948873623,False
+validation_Chemistry_11,B,"['C', 'A', 'C', 'D', 'A']",C,0.4,1.5219280948873621,False
+validation_Chemistry_12,A,"['E', 'D', 'M', 'D', 'B']",D,0.4,1.9219280948873623,False
+validation_Chemistry_14,B,"['C', 'C', 'C', 'B', 'C']",C,0.8,0.7219280948873623,False
+validation_Chemistry_15,B,"['B', 'C', 'B', 'B', 'B']",B,0.8,0.7219280948873623,True
+validation_Chemistry_16,D,"['E', 'C', 'D', 'A', 'B']",E,0.2,2.321928094887362,False
+validation_Chemistry_17,B,"['C', 'A', 'B', 'D', 'D']",D,0.4,1.9219280948873623,False
+validation_Chemistry_18,D,"['B', 'C', 'C', 'D', 'C']",C,0.6,1.3709505944546687,False
+validation_Chemistry_21,B,"['C', 'A', 'T', 'D', 'C']",C,0.4,1.9219280948873623,False
+validation_Chemistry_22,B,"['B', 'R', 'C', 'Y', 'R']",R,0.4,1.9219280948873623,False
+validation_Chemistry_24,D,"['U', 'I', 'G', 'B', 'U']",U,0.4,1.9219280948873623,False
+validation_Chemistry_26,C,"['E', 'D', 'C', 'B', 'B']",B,0.4,1.9219280948873623,False
+validation_Chemistry_27,C,"['I', 'B', 'B', 'B', 'G']",B,0.6,1.3709505944546687,False
+validation_Chemistry_28,A,"['A', 'B', 'B', 'D', 'D']",B,0.4,1.5219280948873621,False
+validation_Chemistry_29,D,"['C', 'A', 'A', 'F', 'S']",A,0.4,1.9219280948873623,False

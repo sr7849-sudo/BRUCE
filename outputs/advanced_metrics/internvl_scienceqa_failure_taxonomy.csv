@@ -1,0 +1,61 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+InternVL2.5-8B,scienceqa,1,B,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of green particles and solvent volume, thus the same concentration.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of green particles and solvent volume, thus the same concentration.""
+}"
+InternVL2.5-8B,scienceqa,5,B,A,chemistry_concept_error,1.0,The model failed to recognize that equal numbers of particles in equal volumes means equal concentration.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that equal numbers of particles in equal volumes means equal concentration.""
+}"
+InternVL2.5-8B,scienceqa,13,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+InternVL2.5-8B,scienceqa,23,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+InternVL2.5-8B,scienceqa,28,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+InternVL2.5-8B,scienceqa,37,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+InternVL2.5-8B,scienceqa,42,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+InternVL2.5-8B,scienceqa,46,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+InternVL2.5-8B,scienceqa,57,B,C,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of yellow particles and solvent volume, thus the same concentration.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of yellow particles and solvent volume, thus the same concentration.""
+}"
+InternVL2.5-8B,scienceqa,58,B,A,ocr_or_visual_parsing,1.0,"The model failed to correctly count or compare the number of yellow particles in each solution, despite both having the same number and volume.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly count or compare the number of yellow particles in each solution, despite both having the same number and volume.""
+}"
+InternVL2.5-8B,scienceqa,68,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+InternVL2.5-8B,scienceqa,70,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"

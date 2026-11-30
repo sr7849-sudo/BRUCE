@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+LLaVA-NeXT-Mistral-7B,mathvista,lefttoright,0.8,lefttoright_0p8,540,209,0.387037037037037,38.7037037037037,0,2,16.136590806767344,1882.4047380071133,3.4620901505669788,14.76024341583252,15.154296875,19.083338401834713

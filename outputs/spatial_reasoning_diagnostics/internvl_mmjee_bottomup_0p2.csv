@@ -1,0 +1,290 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata
+0,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,C,A,False,5.938902892172337,111,18.690320757105077,"REASONING: The correct representation of the microscopic formation in the solution is when the molar conductivity (λm) increases with increasing concentration of sodium stearate until it reaches a critical micelle concentration (CMC). Beyond the CMC, the molar conductivity decreases as the micelles start to form and the ions are no longer free in the solution. This behavior is best represented by option (B), where the molar conductivity increases up to the CMC and then decreases.
+        
+FINAL_ANSWER: B",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,7.733376383781433,159,20.56023037149174,"REASONING: The acid strength of carboxylic acids is influenced by the stability of the conjugate base formed after the acid donates a proton. The more stable the conjugate base, the stronger the acid. In the given compounds, the conjugate base stability increases in the following order: III > II > IV. This is because the conjugate base of III (a methyl group attached to a benzene ring) is more stable due to resonance, followed by II (a hydroxyl group attached to a benzene ring), and then IV (a simple carboxylic acid). Therefore, the correct order of acid strength is III > II > IV.
+FINAL_ANSWER: (A) III > II > IV",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,AB,False,9.35900216922164,193,20.62185653025137,"REASONING: 
+To determine the correct answer, we need to analyze the given reactions and their products.
+
+1. The reaction of compound T with H₂ in the presence of Ni (catalyst) results in the major product U. This indicates that T undergoes hydrogenation to form U.
+
+2. The reaction of compound U with HBr in the presence of benzoyl peroxide (a radical initiator) results in the major product S. This suggests that U undergoes a halogenation reaction to form S.
+
+3. The reaction of compound S with MeMgBr in the presence of conc. HCl results in the major product T. This indicates that S undergoes a Grignard reaction to form T.
+
+Based on these observations, the correct sequence of reactions is:
+T → U → S → T
+
+Therefore, the correct answer is option (B).
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AC,ABC,False,7.444576051086187,153,20.55187547955492,"REASONING: To determine which reaction produces propene as a major product, we need to analyze the given reactions:
+
+(A) The reaction involves the conversion of a carboxylic acid to a carboxylate salt using NaOH and CaO. This does not produce propene.
+
+(B) The reaction involves the electrolysis of a carboxylate salt and water. This process typically results in the formation of alkenes, such as propene, through dehydration.
+
+(C) The reaction involves the conversion of a carboxylic acid to a carboxylate salt using Zn and dil. HCl. This does not produce propene.
+
+Therefore, the correct option is (B).
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AB,AB,True,10.598534194752574,220,20.757587413259834,"REASONING: 
+To determine the major product of the reaction, we need to consider the reagents and conditions provided in each option.
+
+(A) 
+- The reaction involves a bromoalkane (1-bromo-2-methylpropane) with sodium amide (NaNH₂) and heating in a red hot tube at 873 K.
+- Sodium amide is a strong base and can deprotonate the alkyl group adjacent to the bromine, leading to the formation of an alkene through an elimination reaction.
+- The major product would be an alkene with a double bond between the two carbon atoms that were adjacent to the bromine and the deprotonated site.
+
+(B) 
+- The reaction involves a cyclohexane derivative with sodium methoxide (NaOMe).
+- Sodium methoxide is a strong base and can deprotonate the methyl group, leading to the formation of a cyclohexene through an elimination reaction.
+- The major product would be a cyclohexene with a double",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,ABC,False,10.596125967800617,220,20.762305079095267,"REASONING: The reaction sequence involves several steps, starting with the oxidation of a methyl group to a carboxylic acid using hydrogen peroxide and a strong acid. This is followed by a reduction to a primary alcohol using sodium borohydride. The next step involves the formation of a sulfonyl chloride from the alcohol, which is then converted to a sulfonamide using hydrazine. Finally, the sulfonamide is reduced to a thioether using zinc and hydrochloric acid.
+
+Option (A) shows the correct sequence of transformations: oxidation to a carboxylic acid, reduction to a primary alcohol, formation of a sulfonyl chloride, and conversion to a sulfonamide. Option (B) shows an incorrect sequence, as it starts with a reduction to a primary alcohol before the oxidation to a carboxylic acid. Option (C) shows an incorrect sequence, as it starts with the formation of a sulfonyl chloride before the oxidation to a carboxylic acid.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,4.783518224954605,98,20.48701298737709,"REASONING: The graph shows a normal distribution curve for molecular speeds. In a normal distribution, the most probable speed (mode) is the peak of the curve, the average speed (mean) is the center of the curve, and the root mean square speed is the square root of the average of the squares of the speeds. Since the graph is symmetric, the most probable speed, average speed, and root mean square speed are all the same.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,C,A,False,5.604439102113247,115,20.519448584361875,"REASONING: The Newman projection shows the view down the bond between two carbon atoms. In the given projections, the carbon chain is the same in all four cases (P, Q, R, and S). The difference lies in the orientation of the substituents around the central carbon atom. In projection S, the methyl group (CH3) is oriented in the opposite direction compared to the other projections. This change in orientation affects the stereochemistry of the molecule, making S the only projection with a different stereochemical configuration.
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,D,A,False,7.624633211642504,157,20.591154438782368,"REASONING: The IUPAC name given is 3-ethyl-2-hydroxy-4-methyl-3-ene-5-nonic acid. This name indicates a molecule with a 5-carbon chain (nonic acid), a double bond (3-ene), an ethyl group at the 3rd position, a hydroxyl group at the 2nd position, and a methyl group at the 4th position. Option (D) matches this description, with a 5-carbon chain, a double bond, an ethyl group at the 3rd position, a hydroxyl group at the 2nd position, and a methyl group at the 4th position.
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,C,D,False,9.114704627543688,188,20.62601122935828,"REASONING: The Fischer projection of D-erythrose is given. The stereocenters in D-erythrose are numbered as follows: 2, 3, and 4. The configuration of these stereocenters determines the isomer's relationship to D-erythrose.
+
+- P has the configuration (2R, 3R, 4R), which is identical to D-erythrose.
+- Q has the configuration (2R, 3S, 4R), which is a diastereomer of D-erythrose.
+- R has the configuration (2S, 3R, 4R), which is an enantiomer of D-erythrose.
+
+Therefore, the correct relationship is:
+- P: Identical
+- Q: Diastereomer
+- R: Enantiomer
+
+FINAL_ANSWER: 2",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,ABC,AI,False,10.607049072161317,220,20.740924125391295,"REASONING: 
+To determine the correct statement(s) about the compounds, we need to analyze the structures and properties of each compound.
+
+- Compound I: This compound has a conjugate base that is stabilized by resonance. The conjugate base can delocalize the negative charge over multiple atoms, which increases its stability and thus the acidity of the compound. Therefore, statement (A) is correct.
+
+- Compound II: This compound has a conjugate base that is not stabilized by resonance. The negative charge is localized on a single atom, which decreases its stability and thus the acidity of the compound. Therefore, statement (A) is incorrect for this compound.
+
+- Compound III: This compound has a conjugate base that is stabilized by resonance. The conjugate base can delocalize the negative charge over multiple atoms, which increases its stability and thus the acidity of the compound. Therefore, statement (A) is correct for this compound.
+
+- Compound IV: This compound has a conjugate base that is not stabilized by resonance.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,BD,ABCD,False,9.695031262934208,200,20.629123782677713,"REASONING: The reaction scheme shows the conversion of compound P to products R, Q, and S. The correct structures of R, Q, and S are given in the options. By analyzing the reaction scheme, we can determine the correct structures of the products.
+
+In the reaction scheme, compound P undergoes a series of transformations to form R, Q, and S. The correct structures of R, Q, and S are given in the options. By comparing the structures of the products with the given options, we can identify the correct structures.
+
+Upon examining the reaction scheme and the given options, we can see that the correct structures of R, Q, and S are:
+
+- R: The structure in option (C)
+- Q: The structure in option (B)
+- S: The structure in option (D)
+
+Therefore, the correct answer is (B) Q is, (C) R is, and (D) S is.
+
+FINAL_ANSWER: BCD",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AC,AB,False,7.8241883516311646,161,20.57721424439318,"REASONING: The image shows a cubic unit cell structure of a compound with cation M and anion X. The cation M is located at the center of the cube, while the anion X is located at the corners of the cube. This arrangement indicates that there is one cation M per unit cell and eight anions X, one at each corner. Therefore, the empirical formula of the compound is MX, making option (A) correct. Additionally, the cation M is in the center of the cube, which suggests a coordination number of 8, while the anion X is at the corners, indicating a coordination number of 6. This confirms that they have different coordination geometries, making option (B) correct as well.
+FINAL_ANSWER: AB",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,ABC,ABI,False,6.19323542714119,127,20.50624451372156,"REASONING: The compound is a gas-liquid-solid mixture, and the presence of a magnetic field affects the behavior of the liquid and solid components. In the absence of a magnetic field, the compound is in equilibrium, as shown in figure I. When a magnetic field is applied, the liquid (X) is deflected upwards due to the magnetic force acting on it, as shown in figure II. The solid (N) remains unaffected by the magnetic field and stays in its original position. Therefore, the correct statements are that the liquid is deflected upwards and the solid remains unchanged.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,A,AB,False,6.759232055395842,139,20.564466327064093,"REASONING: The reaction given is a bimolecular nucleophilic substitution (SN2) reaction. In an SN2 reaction, the rate of reaction is directly proportional to the concentration of the substrate (P) and is independent of the concentration of the nucleophile (Q). This is because the rate-determining step involves the substrate and the nucleophile colliding simultaneously. Therefore, the initial rate of the reaction will be constant and not dependent on the concentration of Q.
+
+The correct plot for the initial rate of the reaction is one that shows a constant rate as the concentration of P increases, which is represented by option (B).
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,A,False,6.6632860116660595,137,20.560426156124898,"REASONING: The basicity of a compound is influenced by the availability of the lone pair of electrons on the nitrogen atom to accept a proton. In the given compounds, compound II has a lone pair of electrons on the nitrogen atom, making it more basic than the other compounds. Compound III has a lone pair of electrons on the nitrogen atom, but it is also part of a resonance structure, which reduces its basicity. Compound IV has a lone pair of electrons on the nitrogen atom, but it is also part of a resonance structure, which reduces its basicity. Therefore, the order of basicity is II > III > IV.
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,BC,AC,False,4.979599790647626,102,20.483573838919757,"REASONING: The compound P is first treated with NaH, which deprotonates the compound to form a carbanion. This carbanion then undergoes an elimination reaction with H₂O to form a double bond, resulting in the formation of Q. The correct structure of P must therefore have a double bond and a methyl group, as shown in option (C). The other options do not match the transformations described in the image.
+        
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,5.123832879588008,105,20.49247164525841,"REASONING: The reaction involves the reduction of a conjugated diene using sodium amide (NaNH2) in liquid ammonia (NH3). This type of reaction typically results in the formation of a cyclohexene derivative due to the addition of ammonia across the double bonds. The structure in option (C) is consistent with this transformation, where the original double bonds are replaced by single bonds, forming a cyclohexene ring.
+        
+FINAL_ANSWER: (C)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,4.885825851932168,100,20.467368881036478,"REASONING: The most stable conformation of meso-butane-2,3-diol is the one where the hydroxyl groups are as far apart as possible. This minimizes steric hindrance and maximizes the distance between the two hydroxyl groups. In the given options, option (A) shows the hydroxyl groups positioned in a way that maximizes their distance, making it the most stable conformation.
+        
+FINAL_ANSWER: (A)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,6.565800927579403,135,20.561086376063813,"REASONING: The given structure shows a close-packed arrangement of ions. The packing fraction is the ratio of the volume occupied by the ions to the total volume of the structure. In the image, the ions are arranged in a face-centered cubic (FCC) pattern. The packing efficiency of an FCC structure is approximately 74%. Therefore, the packing fraction is calculated as:
+
+\[ \text{Packing fraction} = \frac{\text{Packing efficiency}}{100} = \frac{74}{100} = 0.74 \]
+
+Thus, the correct answer is 0.74.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,ABCD,False,9.82828158698976,203,20.654678867638705,"REASONING: The given compound is D-glucose. When D-glucose reacts with HNO₃, it forms a product with a specific degree of rotation, αD = -52.7°. This indicates that the product is a D-form of a sugar. The correct option must also be a D-form of a sugar.
+
+Option (A) is D-glucose, which is the correct answer as it matches the given compound and will produce the specified degree of rotation.
+
+Option (B) is D-mannose, which is not the correct answer as it is not the same compound as D-glucose.
+
+Option (C) is D-galactose, which is not the correct answer as it is not the same compound as D-glucose.
+
+Option (D) is D-fructose, which is not the correct answer as it is not the same compound as D-glucose.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AD,AC,False,5.510715082287788,113,20.505505785119947,"REASONING: The question describes a reaction of Q with PhSnA that yields an organic compound giving a positive Carius test when treated with NaOH followed by BaCl2. This indicates the presence of a carboxylate group (COO-) in the product. The Carius test is used to detect the presence of carboxylate ions. Among the given options, only option (C) contains a carboxylate group (COO-) which would yield a positive Carius test.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,ABD,A,False,7.523569734767079,155,20.60192242038129,"REASONING: The problem describes an ideal gas undergoing two processes: an isothermal expansion (constant temperature) and an adiabatic expansion (no heat exchange with the surroundings). For an ideal gas, during an isothermal expansion, the pressure decreases while the volume increases, as shown in the first part of the process. During an adiabatic expansion, the temperature decreases, and since the gas is ideal, the pressure also decreases, but the volume increases more significantly. This is represented by the curve in the second part of the process. The correct plot should show a decrease in pressure and volume during the isothermal expansion and a further decrease in pressure and increase in volume during the adiabatic expansion.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,A,C,False,7.093950387090445,146,20.580916419388902,"REASONING: The image provides the Bond Dissociation Energy (BDE) values for various C-H bonds in different molecules. To find the correct match, we need to identify the molecule with the given BDE value in Column J and match it with the corresponding BDE value in Column K.
+
+Looking at the table, we see that the molecule with the BDE value of 132 kcal mol⁻¹ is H₂C=CH₂ (acetylene). This matches with option (i) in Column J.
+
+Therefore, the correct match is (i) 132 with H₂C=CH₂.
+
+FINAL_ANSWER: (i)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,D,G,False,10.595350155606866,219,20.669444311296235,"REASONING: The image provides bond dissociation energies (BDEs) for various bonds. To determine the enthalpy change (ΔH) for the reaction CH4(g) + Cl2(g) → CH3Cl(g) + HCl(g), we need to consider the BDEs of the bonds broken and formed in the reaction. The bonds broken are C-H and Cl-Cl, and the bonds formed are C-Cl and H-Cl. The ΔH for the reaction is the sum of the BDEs of the bonds broken minus the sum of the BDEs of the bonds formed. The BDE for C-H is 105 kcal mol⁻¹, the BDE for Cl-Cl is 58 kcal mol⁻¹, the BDE for C-Cl is 85 kcal mol⁻¹, and the BDE for H-Cl is 103 kcal mol⁻¹. Therefore, the ΔH for the reaction is (105 +",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AB,ABCD,False,10.605533760040998,219,20.64959717776179,"REASONING: To determine the correct reaction sequence that leads to σ-xylene as the major product, we need to analyze the given options:
+
+(A) This sequence involves nitration, reduction, and alkylation. Nitration introduces a nitro group, which is not suitable for σ-xylene.
+
+(B) This sequence involves a Friedel-Crafts alkylation, which is a suitable method for producing σ-xylene. The use of MgCO₃ and H₂SO₄ as a catalyst, followed by H₂ and Pd/BaSO₄, and then Zn/HCl, is consistent with the formation of σ-xylene.
+
+(C) This sequence involves a reduction and alkylation, but the initial reduction step is not specific to producing σ-xylene.
+
+(D) This sequence involves a reduction and oxidation, but the initial reduction step is not specific to producing σ-xylene.
+
+Therefore, the correct answer is (B).
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,AC,False,5.522053362801671,113,20.463402393248202,"REASONING: The sequence of reactions in the image involves the conversion of a starting material through several steps to form a final product. The key steps include the formation of an intermediate (P), followed by a reduction to form R, and then a reaction with CH3I to form a foul-smelling compound. The final step involves the reaction of R with NH3 to form U, which is identified as a primary amine. The correct options are those that correctly identify the sequence of reactions leading to the formation of U.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,BCD,AB,False,10.599316447973251,220,20.7560554569599,"REASONING: 
+To determine the correct statements, we need to analyze the reaction sequence and the structures of P and Q.
+
+1. **Statement (A):** P can be reduced to a primary alcohol using NaBH₄.
+   - NaBH₄ is a reducing agent that typically reduces aldehydes and ketones to primary and secondary alcohols, respectively. However, the structure of P shows a ketone group. Reducing a ketone with NaBH₄ would yield a secondary alcohol, not a primary alcohol. Therefore, this statement is incorrect.
+
+2. **Statement (B):** Treating P with conc. NH₂OH solution followed by acidification gives Q.
+   - P is a ketone. Treating a ketone with hydrazine (NH₂OH) in an alkaline medium forms a hydrazone. Upon acidification, the hydrazone can be hydrolyzed to form the corresponding carboxylic acid. The structure of Q is a carboxy",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,ABC,AC,False,9.302813226357102,192,20.63891807007561,"REASONING: The correct answer is (C). The sequence of reactions shown in the image involves the conversion of a nitrobenzene derivative to a phenol derivative. The first step involves the reduction of the nitro group to an amino group using hydrogen gas and palladium on carbon (Pd/C) in the presence of ethanol. The second step involves the reduction of the amino group to a hydroxyl group using hydrogen gas and tin (Sn) in hydrochloric acid (HCl). The final step involves the conversion of the hydroxyl group to a carboxyl group using hydrogen peroxide (H₂O₂) and potassium manganate (KMnO₄) in the presence of potassium hydroxide (KOH) and heat. Option (C) correctly identifies the reagents and conditions for each step of the reaction sequence.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,C,D,False,4.894516771659255,100,20.43102611866211,"REASONING: The question asks about the treatment of D-glucose with aqueous NaOH, which results in a mixture of monosaccharides. The correct answer is option (A), as it shows the structure of D-glucose, which is a monosaccharide. The other options (B), (C), and (D) show different structures that do not match the description of D-glucose.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AC,A,False,10.592446459457278,219,20.675110404213534,"REASONING: The image shows a reaction sequence involving a benzene ring, an acyl chloride, and various reagents. The acyl chloride (P) reacts with hydrogen gas in the presence of a catalyst to form a hydrocarbon (S). The hydrocarbon (S) then reacts with hydrogen chloride in the presence of a catalyst to form a compound (Q). Finally, compound Q reacts with sulfuric acid to form a compound (R). 
+
+The acyl chloride (P) is a derivative of a carboxylic acid, and the hydrocarbon (S) is a derivative of a benzene ring. The hydrocarbon (S) is converted to a carboxylic acid (Q) by reacting with hydrogen chloride. The carboxylic acid (Q) is then converted to a carboxylic acid derivative (R) by reacting with sulfuric acid. Therefore, compounds P and Q are carboxylic acids.
+ 
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,10.602909211069345,220,20.749022331561786,"REASONING: The reaction scheme involves the conversion of styrene to a product Q and a byproduct S. The key steps include the formation of an intermediate R, which is then converted to Q and S. The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+In the given reaction scheme, the major product Q is formed from the intermediate R, which is then converted to Q and S. The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by analyzing the structures formed in each step of the reaction.
+
+The correct major products are identified by",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,C,A,False,5.182228596881032,106,20.45452029341141,"REASONING: The correct molecular orbital diagram for the F₂ molecule in the ground state should show the correct distribution of electrons in the molecular orbitals. In the given options, option (A) correctly shows the distribution of electrons in the molecular orbitals, with the correct number of electrons in each orbital. Option (B) shows an incorrect distribution of electrons, with too many electrons in the 2s orbital and not enough in the 2p orbitals.
+FINAL_ANSWER: A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,10.607624655589461,220,20.739798696032828,"REASONING: 
+To determine the correct statement about P, Q, R, and S, we need to analyze the given reactions and identify the major products.
+
+1. For P:
+   - The starting compound is a chloroalkane.
+   - Reaction (i) with Mg in dry ether forms a Grignard reagent.
+   - Reaction (ii) with H₂O results in the formation of an alcohol (P).
+
+2. For Q:
+   - The starting compound is a chloroalkane.
+   - Reaction (i) with Mg in dry ether forms a Grignard reagent.
+   - Reaction (ii) with CO₂ in dry ether forms a carboxylate intermediate.
+   - Reaction (iii) with H₂O results in the formation of a carboxylic acid (Q).
+   - Reaction (iv) with NaOH results in the formation of a carboxylate salt.
+
+3. For R:
+   - The starting compound is a chloroalkane",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,A,A,True,5.370060479268432,110,20.483940623139016,"REASONING: The question states that the disaccharide cannot be oxidized by bromine water, which indicates that it does not have an aldehyde group. The acid hydrolysis of X leads to a laevorotatory solution, meaning the resulting sugar is D-glucose. Among the given options, only option (A) has a structure that can be hydrolyzed to D-glucose and does not contain an aldehyde group.
+FINAL_ANSWER: (A)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,A,False,10.605170650407672,220,20.744597824226716,"REASONING: 
+To determine the correct statements about P, Q, R, and S, we need to analyze the given reactions and their products.
+
+1. For P:
+   - The reaction involves the conversion of a benzene derivative with a methyl group and a methoxy group to a product P.
+   - The reaction conditions are KMnO₄, KOH, and Δ (heat).
+   - The product P is likely a diketone, as the reaction conditions suggest oxidation of the methoxy group to a ketone.
+
+2. For Q:
+   - The reaction involves the conversion of a benzene derivative with a methyl group and a methoxycarbonyl group to a product Q.
+   - The reaction conditions are NaOH and H₂O.
+   - The product Q is likely a carboxylic acid, as the reaction conditions suggest hydrolysis of the ester group.
+
+3. For R:
+   - The reaction involves the conversion of a benzene derivative with a cyano group and",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,10.609055059030652,220,20.737002379182805,"REASONING: The structure of aspartame is a dipeptide of phenylalanine and aspartic acid. The correct structure should have a peptide bond between the two amino acids, with the phenylalanine part on one side and the aspartic acid part on the other. Option (A) shows the correct arrangement of the phenylalanine and aspartic acid parts with a peptide bond between them, matching the given structure of aspartame.
+        
+        Option (B) shows a different arrangement with the phenylalanine part on the right and the aspartic acid part on the left, which does not match the given structure.
+        
+        Option (C) shows a different arrangement with the phenylalanine part on the left and the aspartic acid part on the right, which does not match the given structure.
+        
+        Option (D) shows a different arrangement with the phenylalanine part on the right and the aspartic acid part on the left, which does not match the given structure.
+        
+        Therefore,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,ABD,AB,False,9.210544239729643,190,20.628531284876285,"REASONING: The image shows a series of chemical reactions starting with isopropylbenzene reacting with oxygen to form phenol and a by-product. The by-product reacts with chlorine to form compound P, which then reacts with calcium hydroxide to form compound R and calcium salt S. The correct statements regarding P, R, and S are:
+
+(A) Reaction of P with R in the presence of KOH followed by acidification gives the product shown in the image.
+(B) Reaction of R with O₂ in the presence of light gives phosgene gas.
+
+Option (A) is correct because the reaction of P with R in the presence of KOH followed by acidification produces the compound shown in the image. Option (B) is correct because the reaction of R with O₂ in the presence of light produces phosgene gas.
+
+FINAL_ANSWER: AB",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,D,A,False,5.757327105849981,118,20.495621984045513,"REASONING: The reaction sequence involves the conversion of L-glucose to a product Q through a series of steps. The key step is the oxidation of the glucose molecule, which results in the formation of a product with a ketone group. The structure of the product Q must have a ketone group, which is a carbonyl group (C=O) bonded to two carbon atoms. Among the given options, only option (A) has a ketone group, making it the major product Q.
+        
+        FINAL_ANSWER: (A)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,CD,ABI,False,8.882437044754624,183,20.602453929923165,"REASONING: The conversion of compound P to Q involves several steps. First, the ester group (CO_2Et) needs to be hydrolyzed to a carboxylic acid (CO_2H). This can be achieved using a base like NaOH. Next, the cyano group (CN) needs to be reduced to an amine (NH_2). This can be done using a reducing agent like H_2 and a catalyst like Lindlar's catalyst. Finally, the amine can be oxidized to an aldehyde (CHO) using an oxidizing agent like H_2O_2. Therefore, the correct sequence of reagents is i) NaOH, ii) Lindlar's catalyst, H_2, iii) H_2O_2, iv) H_2O_2.
+
+        FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,A,False,6.18538030423224,127,20.532286416261655,"REASONING: The acidity of a hydrogen atom in a molecule is influenced by the stability of the conjugate base formed after the hydrogen is removed. The more stable the conjugate base, the more acidic the hydrogen. In the given hydrocarbons, the hydrogen in option (D) is attached to a carbon that is part of a conjugated system with a double bond, which can delocalize the negative charge over multiple atoms, making the conjugate base more stable. This increased stability makes the hydrogen in option (D) the most acidic.
+        
+        FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,B,ABC,False,10.611069137230515,220,20.733066306023513,"REASONING: 
+In the given reaction sequence, the intermediate P is formed through a Finkelstein reaction, which involves the substitution of a leaving group (Br) with a nucleophile (X). The final product Q is formed through a Swarts reaction, which involves the addition of a halogen (X) to an alkene (R).
+
+For option (A), the C-X bond length in P, Q, and R follows the order Q > P > R. This is because the C-X bond length decreases as the electronegativity of the halogen increases. Since Q has a halogen with higher electronegativity than P and R, the C-X bond length in Q is shorter than in P and R.
+
+For option (B), the C-X bond enthalpy in P, Q, and R follows the order R > Q > P. This is because the bond enthalpy increases as the bond length decreases. Since the C-X bond length in R is shorter than in Q and P, the bond enthalpy in R is higher",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,D,A,False,10.60662872903049,220,20.74174609297457,"REASONING: The image shows a series of chemical reactions leading to the formation of monocyclic compounds P, Q, R, and S. The correct answer is determined by identifying the correct sequence of reactions and their products.
+
+1. For compound P, the reaction involves the reduction of a ketone using (I) Br2/Red phosphorus in (ii) H2O, resulting in the formation of an alcohol.
+2. For compound Q, the reaction involves the aldol condensation of a ketone with formaldehyde, followed by hydrolysis and decarboxylation, resulting in the formation of a carboxylic acid.
+3. For compound R, the reaction involves the reduction of a ketone using (i) NaBH4, followed by oxidation using (ii) Hg2+ and H2O2, resulting in the formation of a ketone.
+4. For compound S, the reaction involves the oxidation of a ketone using (i) O3, followed by reduction using (ii) CH3",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,C,A,False,10.614502908661962,220,20.726359198645945,"REASONING: To produce a dicarboxylic acid as the major product, we need to identify the correct sequence of reactions that will lead to the formation of two carboxylic acid groups. 
+
+Option (A) involves the reduction of a carboxylic acid to a primary alcohol using NaCN, followed by hydrolysis to form a carboxylic acid. However, this sequence does not guarantee the formation of a dicarboxylic acid.
+
+Option (B) shows the conversion of a primary alcohol to a carboxylic acid using bromine and water. This reaction will produce a monocarboxylic acid, not a dicarboxylic acid.
+
+Option (C) involves the conversion of a brominated cyclohexane to a dicarboxylic acid. The first step is the conversion of the bromine to a carboxylic acid using KOH and EOH. The second step is the conversion of the carboxylic acid to a dicarboxylic acid using KMnO4",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,AC,AB,False,6.531770035624504,134,20.51511294322355,"REASONING: The reaction sequence involves the nitration of a benzene ring, followed by a reduction to form an alcohol (X), and then an alkylation to form an ether (Y). The final step involves the hydrolysis of the ether to form an aromatic compound and an alcohol (Z). 
+
+- Option (A) is correct because both X (alcohol) and Y (ether) contain oxygen.
+- Option (B) is incorrect because Y (ether) does not form an isocyanide upon heating with CH3I and KOH; it forms an alcohol (Z) instead.
+
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,InternVL2.5-8B,mmjee,bottomup,0.2,bottomup_0p2,BC,ABCD,False,10.605718521401286,220,20.743526198254447,"REASONING: 
+To determine the correct statements, we need to analyze the given reaction sequence and the properties of the compounds involved.
+
+(A) P is optically active: The compound P is a cyclohexene derivative with a chiral center. Chiral molecules are optically active, so this statement is correct.
+
+(B) S gives Bayer's test: Bayer's test is used to detect the presence of phenolic hydroxyl groups. The compound S does not have a phenolic hydroxyl group, so it will not give Bayer's test. This statement is incorrect.
+
+(C) The reaction sequence involves a series of transformations, including oxidation, reduction, and rearrangement. The final product R is a cyclohexene derivative, which is not optically active. This statement is incorrect.
+
+(D) The reaction sequence involves a series of transformations, including oxidation, reduction, and rearrangement. The final product R is a cyclohexene derivative, which is not optically active. This statement is incorrect.
+
+Therefore, the correct answer is (A).",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

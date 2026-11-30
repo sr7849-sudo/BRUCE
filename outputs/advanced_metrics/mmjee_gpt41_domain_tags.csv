@@ -1,0 +1,517 @@
+idx,question_id,subject,question_type,year,paper,answer,tags,primary_tag,needs_graph_or_diagram,reasoning_type,raw_output
+0,2019_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page12,Chemistry,MCQ-Single,2019,P1,C,graph_interpretation|symbolic_reasoning,graph_interpretation,True,conceptual,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+1,2019_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,Chemistry,MCQ-Single,2019,P1,B,symbolic_reasoning,symbolic_reasoning,False,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+2,2019_P1_English_Chemistry_MCQ-Multiple_q8_MCQ-Multiple_page17,Chemistry,MCQ-Multiple,2019,P1,CD,reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+3,2019_P1_English_Chemistry_Numerical_q6_Numerical_page19,Chemistry,Numerical,2019,P1,4,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+4,2019_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page15,Chemistry,MCQ-Multiple,2019,P2,AC,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+5,2019_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page16,Chemistry,MCQ-Multiple,2019,P2,AB,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+6,2019_P2_English_Chemistry_MCQ-Multiple_q7_MCQ-Multiple_page17,Chemistry,MCQ-Multiple,2019,P2,CD,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+7,2019_P2_English_Chemistry_Numerical_q5_Numerical_page19,Chemistry,Numerical,2019,P2,6,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+8,2019_P2_English_Chemistry_Matching_q3_Matching_page21,Chemistry,Matching,2019,P2,C,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+9,2019_P2_English_Chemistry_Matching_q4_Matching_page21,Chemistry,Matching,2019,P2,D,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+10,2020_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,Chemistry,MCQ-Single,2020,P1,B,graph_interpretation|symbolic_reasoning,graph_interpretation,True,conceptual,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+11,2020_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,Chemistry,MCQ-Single,2020,P1,C,stereochemistry,stereochemistry,True,visual,"{
+  ""tags"": [""stereochemistry""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""visual""
+}"
+12,2020_P1_English_Chemistry_MCQ-Single_q5_MCQ-Single_page13,Chemistry,MCQ-Single,2020,P1,D,symbolic_reasoning,symbolic_reasoning,True,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+13,2020_P1_English_Chemistry_MCQ-Single_q6_MCQ-Single_page14,Chemistry,MCQ-Single,2020,P1,C,stereochemistry,stereochemistry,True,conceptual,"{
+  ""tags"": [""stereochemistry""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+14,2020_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page15,Chemistry,MCQ-Multiple,2020,P1,ABC,symbolic_reasoning,symbolic_reasoning,True,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+15,2020_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page16,Chemistry,MCQ-Multiple,2020,P1,BD,reaction_mechanisms,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+16,2020_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page17,Chemistry,MCQ-Multiple,2020,P1,AC,molecular_geometry|symbolic_reasoning,molecular_geometry,True,conceptual,"{
+  ""tags"": [""molecular_geometry"", ""symbolic_reasoning""],
+  ""primary_tag"": ""molecular_geometry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+17,2020_P1_English_Chemistry_Numerical_q2_Numerical_page18,Chemistry,Numerical,2020,P1,0.25,graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+18,2020_P1_English_Chemistry_Numerical_q6_Numerical_page19,Chemistry,Numerical,2020,P1,18,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,mixed,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+19,2020_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page12,Chemistry,MCQ-Multiple,2020,P2,ABC,coulombic_reasoning,coulombic_reasoning,True,conceptual,"{
+  ""tags"": [""coulombic_reasoning""],
+  ""primary_tag"": ""coulombic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+20,2020_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page13,Chemistry,MCQ-Multiple,2020,P2,A,graph_interpretation|symbolic_reasoning,graph_interpretation,True,conceptual,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+21,2020_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page14,Chemistry,MCQ-Multiple,2020,P2,CD,symbolic_reasoning,symbolic_reasoning,False,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+22,2020_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page14,Chemistry,MCQ-Multiple,2020,P2,BC,reaction_mechanisms|stereochemistry,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""stereochemistry""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+23,2020_P2_English_Chemistry_Numerical_q2_Numerical_page10,Chemistry,Numerical,2020,P2,6,dipole_moments,dipole_moments,True,conceptual,"{
+  ""tags"": [""dipole_moments""],
+  ""primary_tag"": ""dipole_moments"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+24,2020_P2_English_Chemistry_Numerical_q5_Numerical_page11,Chemistry,Numerical,2020,P2,5,symbolic_reasoning,symbolic_reasoning,True,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+25,2020_P2_English_Chemistry_Numerical_q7_Numerical_page15,Chemistry,Numerical,2020,P2,3,titration_curves|graph_interpretation,titration_curves,True,mixed,"{
+  ""tags"": [""titration_curves"", ""graph_interpretation""],
+  ""primary_tag"": ""titration_curves"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+26,2020_P2_English_Chemistry_Numerical_q9_Numerical_page15,Chemistry,Numerical,2020,P2,[-2640.00 to -2620.00] or [-5280.00 to -5240.00],graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+27,2020_P2_English_Chemistry_Numerical_q10_Numerical_page16,Chemistry,Numerical,2020,P2,18.6,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,calculation,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+28,2021_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,Chemistry,MCQ-Single,2021,P1,B,reaction_mechanisms,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+29,2021_P1_English_Chemistry_MCQ-Single_q2_MCQ-Single_page12,Chemistry,MCQ-Single,2021,P1,B,stereochemistry,stereochemistry,True,visual,"{
+  ""tags"": [""stereochemistry""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""visual""
+}"
+30,2021_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page13,Chemistry,MCQ-Single,2021,P1,B,molecular_geometry,molecular_geometry,True,conceptual,"{
+  ""tags"": [""molecular_geometry""],
+  ""primary_tag"": ""molecular_geometry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+31,2021_P1_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page18,Chemistry,MCQ-Multiple,2021,P1,CD,stereochemistry,stereochemistry,True,conceptual,"{
+  ""tags"": [""stereochemistry""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+32,2021_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page18,Chemistry,MCQ-Multiple,2021,P1,AD,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+33,2021_P1_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,Chemistry,MCQ-Multiple,2021,P1,ABD,graph_interpretation|symbolic_reasoning,graph_interpretation,True,conceptual,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+34,2021_P1_English_Chemistry_Numerical_q1_Numerical_page14,Chemistry,Numerical,2021,P1,1.62,symbolic_reasoning,symbolic_reasoning,False,calculation,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+35,2021_P1_English_Chemistry_Numerical_q2_Numerical_page14,Chemistry,Numerical,2021,P1,3.2 OR 3.90,symbolic_reasoning,symbolic_reasoning,False,calculation,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+36,2021_P1_English_Chemistry_Numerical_q3_Numerical_page15,Chemistry,Numerical,2021,P1,166.28,graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+37,2021_P1_English_Chemistry_Numerical_q4_Numerical_page15,Chemistry,Numerical,2021,P1,141.34,graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+38,2021_P1_English_Chemistry_Numerical_q8_Numerical_page21,Chemistry,Numerical,2021,P1,12,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,mixed,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+39,2021_P2_English_Chemistry_MCQ-Single_q7_MCQ-Single_page16,Chemistry,MCQ-Single,2021,P2,A,symbolic_reasoning,symbolic_reasoning,False,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+40,2021_P2_English_Chemistry_MCQ-Single_q8_MCQ-Single_page16,Chemistry,MCQ-Single,2021,P2,D,symbolic_reasoning,symbolic_reasoning,False,calculation,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+41,2021_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page10,Chemistry,MCQ-Multiple,2021,P2,AB,reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+42,2021_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page11,Chemistry,MCQ-Multiple,2021,P2,CD,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+43,2021_P2_English_Chemistry_Numerical_q7_Numerical_page19,Chemistry,Numerical,2021,P2,10,graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+44,2022_P1_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page26,Chemistry,MCQ-Multiple,2022,P1,BCD,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+45,2022_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page27,Chemistry,MCQ-Multiple,2022,P1,ABC,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+46,2022_P1_English_Chemistry_Numerical_q6_Numerical_page24,Chemistry,Numerical,2022,P1,1.5,symbolic_reasoning,symbolic_reasoning,False,calculation,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+47,2022_P1_English_Chemistry_Numerical_q7_Numerical_page24,Chemistry,Numerical,2022,P1,1.31,symbolic_reasoning|reaction_mechanisms,reaction_mechanisms,False,mixed,"{
+  ""tags"": [""symbolic_reasoning"", ""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""mixed""
+}"
+48,2022_P1_English_Chemistry_Numerical_q8_Numerical_page24,Chemistry,Numerical,2022,P1,136,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,calculation,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+49,2022_P1_English_Chemistry_Matching_q1_Matching_page29,Chemistry,Matching,2022,P1,A,reaction_mechanisms|graph_interpretation,reaction_mechanisms,True,mixed,"{
+  ""tags"": [""reaction_mechanisms"", ""graph_interpretation""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+50,2022_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page26,Chemistry,MCQ-Single,2022,P2,C,stereochemistry|symbolic_reasoning,stereochemistry,True,conceptual,"{
+  ""tags"": [""stereochemistry"", ""symbolic_reasoning""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+51,2022_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page24,Chemistry,MCQ-Multiple,2022,P2,AC,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+52,2022_P2_English_Chemistry_Numerical_q3_Numerical_page20,Chemistry,Numerical,2022,P2,7,symbolic_reasoning|graph_interpretation,symbolic_reasoning,True,mixed,"{
+  ""tags"": [""symbolic_reasoning"", ""graph_interpretation""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+53,2022_P2_English_Chemistry_Numerical_q6_Numerical_page21,Chemistry,Numerical,2022,P2,2,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+54,2022_P2_English_Chemistry_Numerical_q7_Numerical_page21,Chemistry,Numerical,2022,P2,0,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+55,2022_P2_English_Chemistry_Numerical_q8_Numerical_page21,Chemistry,Numerical,2022,P2,2,stereochemistry|reaction_mechanisms,stereochemistry,True,conceptual,"{
+  ""tags"": [""stereochemistry"", ""reaction_mechanisms""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+56,2023_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page22,Chemistry,MCQ-Multiple,2023,P1,B,reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+57,2023_P1_English_Chemistry_Numerical_q3_Numerical_page26,Chemistry,Numerical,2023,P1,5,graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+58,2023_P1_English_Chemistry_Numerical_q4_Numerical_page26,Chemistry,Numerical,2023,P1,7,phase_diagrams|graph_interpretation|symbolic_reasoning,phase_diagrams,True,mixed,"{
+  ""tags"": [""phase_diagrams"", ""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""phase_diagrams"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+59,2023_P1_English_Chemistry_Numerical_q5_Numerical_page27,Chemistry,Numerical,2023,P1,8,graph_interpretation|symbolic_reasoning,graph_interpretation,True,mixed,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+60,2023_P1_English_Chemistry_Numerical_q6_Numerical_page27,Chemistry,Numerical,2023,P1,28,symbolic_reasoning|reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""symbolic_reasoning"", ""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+61,2023_P1_English_Chemistry_Matching_q3_Matching_page29,Chemistry,Matching,2023,P1,B,stereochemistry|reaction_mechanisms,stereochemistry,False,conceptual,"{
+  ""tags"": [""stereochemistry"", ""reaction_mechanisms""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+62,2023_P2_English_Chemistry_MCQ-Single_q1_MCQ-Single_page22,Chemistry,MCQ-Single,2023,P2,C,molecular_geometry,molecular_geometry,True,visual,"{
+  ""tags"": [""molecular_geometry""],
+  ""primary_tag"": ""molecular_geometry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""visual""
+}"
+63,2023_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page23,Chemistry,MCQ-Single,2023,P2,B,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+64,2023_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,Chemistry,MCQ-Single,2023,P2,A,symbolic_reasoning|molecular_geometry,symbolic_reasoning,True,conceptual,"{
+  ""tags"": [""symbolic_reasoning"", ""molecular_geometry""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+65,2023_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,Chemistry,MCQ-Multiple,2023,P2,CD,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+66,2023_P2_English_Chemistry_Numerical_q7_Numerical_page29,Chemistry,Numerical,2023,P2,0.31,phase_diagrams|graph_interpretation,phase_diagrams,True,mixed,"{
+  ""tags"": [""phase_diagrams"", ""graph_interpretation""],
+  ""primary_tag"": ""phase_diagrams"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+67,2023_P2_English_Chemistry_Numerical_q8_Numerical_page30,Chemistry,Numerical,2023,P2,300,phase_diagrams|graph_interpretation,phase_diagrams,True,mixed,"{
+  ""tags"": [""phase_diagrams"", ""graph_interpretation""],
+  ""primary_tag"": ""phase_diagrams"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+68,2024_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page20,Chemistry,MCQ-Single,2024,P1,B,stereochemistry|symbolic_reasoning,stereochemistry,True,visual,"{
+  ""tags"": [""stereochemistry"", ""symbolic_reasoning""],
+  ""primary_tag"": ""stereochemistry"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""visual""
+}"
+69,2024_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,Chemistry,MCQ-Multiple,2024,P1,ABD,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+70,2024_P1_English_Chemistry_Numerical_q1_Numerical_page23,Chemistry,Numerical,2024,P1,8120,graph_interpretation|symbolic_reasoning,graph_interpretation,True,calculation,"{
+  ""tags"": [""graph_interpretation"", ""symbolic_reasoning""],
+  ""primary_tag"": ""graph_interpretation"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""calculation""
+}"
+71,2024_P1_English_Chemistry_Numerical_q5_Numerical_page25,Chemistry,Numerical,2024,P1,909,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,mixed,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""mixed""
+}"
+72,2024_P1_English_Chemistry_Matching_q1_Matching_page27,Chemistry,Matching,2024,P1,C,titration_curves|graph_interpretation,titration_curves,True,mixed,"{
+  ""tags"": [""titration_curves"", ""graph_interpretation""],
+  ""primary_tag"": ""titration_curves"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""mixed""
+}"
+73,2024_P1_English_Chemistry_Matching_q3_Matching_page29,Chemistry,Matching,2024,P1,A,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+74,2024_P1_English_Chemistry_Matching_q4_Matching_page30,Chemistry,Matching,2024,P1,C,reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+75,2024_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page19,Chemistry,MCQ-Single,2024,P2,D,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,True,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+76,2024_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,Chemistry,MCQ-Multiple,2024,P2,CD,reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+77,2024_P2_English_Chemistry_Numerical_q3_Numerical_page23,Chemistry,Numerical,2024,P2,41,symbolic_reasoning,symbolic_reasoning,False,calculation,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+78,2025_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,Chemistry,MCQ-Single,2025,P1,B,symbolic_reasoning,symbolic_reasoning,True,conceptual,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": true,
+  ""reasoning_type"": ""conceptual""
+}"
+79,2025_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,Chemistry,MCQ-Multiple,2025,P1,B,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+80,2025_P1_English_Chemistry_Numerical_q6_Numerical_page28,Chemistry,Numerical,2025,P1,175,symbolic_reasoning,symbolic_reasoning,False,calculation,"{
+  ""tags"": [""symbolic_reasoning""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""calculation""
+}"
+81,2025_P1_English_Chemistry_Matching_q3_Matching_page31,Chemistry,Matching,2025,P1,B,symbolic_reasoning|reaction_mechanisms,symbolic_reasoning,False,conceptual,"{
+  ""tags"": [""symbolic_reasoning"", ""reaction_mechanisms""],
+  ""primary_tag"": ""symbolic_reasoning"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+82,2025_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page17,Chemistry,MCQ-Single,2025,P2,D,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+83,2025_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page17,Chemistry,MCQ-Single,2025,P2,C,reaction_mechanisms,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+84,2025_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page19,Chemistry,MCQ-Multiple,2025,P2,AC,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"
+85,2025_P2_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,Chemistry,MCQ-Multiple,2025,P2,BC,reaction_mechanisms|symbolic_reasoning,reaction_mechanisms,False,conceptual,"{
+  ""tags"": [""reaction_mechanisms"", ""symbolic_reasoning""],
+  ""primary_tag"": ""reaction_mechanisms"",
+  ""needs_graph_or_diagram"": false,
+  ""reasoning_type"": ""conceptual""
+}"

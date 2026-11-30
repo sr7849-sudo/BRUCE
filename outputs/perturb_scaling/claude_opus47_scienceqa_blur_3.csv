@@ -1,0 +1,253 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,6.975708155892789,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+1,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.38162776385434,"I need to count the green particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left flask): I can",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+2,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.324556691106409,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+3,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,B,B,True,4.284363670973107,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+4,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.619564244989306,"I need to count the pink particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 3 pink particles in 5",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+5,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.214478865033016,"I need to count the green particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left flask): Contains",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+6,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.730315611930564,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+7,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.564445323077962,"I need to count the green particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 5 green particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+8,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,5.466904831118882,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+9,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,5.13516248180531,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+10,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,4.930765755940229,"I need to count the blue particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left): Contains 3",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+11,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.2467156779021025,"I need to count the green particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 6 green particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+12,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,UNKNOWN,UNKNOWN,False,5.032518293010071,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+13,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,UNKNOWN,UNKNOWN,False,5.92500891094096,"Looking at the diagram, I can see:
+
+- Top image: Left side has 3 pink dots (solute particles), right side has 5",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+14,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.17286149202846,"I need to count the blue particles in each solution and compare their concentrations.
+
+Solution A (left flask): I can see 6 blue particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+15,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.214478689944372,"I need to count the purple particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 8 purple particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+16,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,6.132223560940474,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 2 yellow particles in 10",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+17,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.908257293049246,"I need to count the pink particles in each solution and consider the volumes to determine concentration.
+
+Solution A: I can see 9 pink particles in a",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+18,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,6.085597050841898,"I need to count the green particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left flask): Contains",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+19,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,UNKNOWN,UNKNOWN,False,5.304477157071233,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+20,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,UNKNOWN,UNKNOWN,False,5.048263122094795,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+21,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.694873403990641,"I need to count the blue particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 8 blue particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+22,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.214461100054905,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Solution A (left): I can see 6 yellow particles in the",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+23,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.949074299074709,"Looking at the diagram, I can see:
+
+Top image: 3 particles on the left side, 4 particles on the right side
+Bottom",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+24,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.45577431214042,"I need to count the blue particles in each solution and compare their concentrations.
+
+Solution A (left flask): I can see 5 blue particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+25,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.101729890098795,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+26,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.527978210011497,"I need to count the pink particles in each solution and compare their concentrations.
+
+Solution A (left flask): I can see 9 pink particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+27,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,5.215272739995271,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+28,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,7.328276152024046,"Looking at the diagram, I can see:
+
+Top image: 
+- Left side has 3 yellow particles
+- Right side has 5",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+29,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,6.111153119010851,"I need to count the green particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 3 green particles in 50",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+30,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,C,C,True,4.077750192955136,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+31,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.224697689991444,"I need to analyze the image to determine whether ethane is an elementary substance or a compound.
+
+The image shows a molecular model of ethane. I can",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+32,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.475184289040044,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+33,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,B,B,True,3.9194942738395184,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+34,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.334284754935652,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+35,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.1527735099662095,"Looking at the diagram, I can see:
+
+Top image: 4 particles on the left side, 2 particles on the right side
+Bottom",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+36,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,6.05219930713065,"I need to count the purple particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left): Contains 9",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+37,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.871674177004024,"Looking at the diagram, I can see two states:
+
+Top: The left side has 2 particles and the right side has 5 particles (",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+38,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.000635999022052,"I need to count the blue particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left flask): I can",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+39,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.2558280560187995,"I need to count the blue particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 2 blue particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+40,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.584896357031539,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+41,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,B,B,True,3.8186172449495643,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+42,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,7.790468959137797,"Looking at the diagram, I can see:
+
+Top image: The left side has 2 yellow dots (solute particles) and the right side has",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+43,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.4978585878852755,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Chemical reactions', 'grade': 'grade7'}"
+44,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.96675861813128,"Looking at the image, I can see a molecular model showing two identical purple spheres labeled ""I"" connected by a black line/bond. This represents an",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+45,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.71955531812273,"I need to count the green particles in each solution and compare their concentrations.
+
+In Solution A (left): I can see 9 green particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+46,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.222148463129997,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Looking at Solution A (left flask): I can count approximately 12",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+47,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.473419632064179,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+48,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.40535506606102,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+49,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.1731363099534065,"I need to count the pink particles in each solution and compare their concentrations.
+
+Solution A (left flask): I can see 2 pink particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+50,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.760720015969127,"I need to analyze the image to determine whether potassium bromide is an elementary substance or a compound.
+
+The image shows a crystal structure model with two",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+51,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.652611202094704,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+52,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.633525382028893,"I need to count the purple particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 2 purple particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+53,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,8.348882589954883,"Looking at the diagram, I can see:
+
+Top image: 
+- Left side has 5 yellow dots (solute particles)
+- Right",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+54,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.490764565998688,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Solution A (left flask): I can see 2 yellow particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+55,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,6.063752913149074,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 9 yellow particles in 40",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+56,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.371716446010396,"I need to count the purple particles in each solution and compare their concentrations.
+
+Solution A (left flask): I can see 2 purple particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+57,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.9359468498732895,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Solution A (left): I can count 9 yellow particles in a",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+58,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.368770716944709,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left): Contains 6",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+59,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,5.097170538967475,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+60,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.587343011051416,"I need to count the yellow particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 3 yellow particles in 30",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+61,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,3.7475907870102674,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+62,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.620131845120341,"I need to count the green particles in each solution and compare their concentrations.
+
+Solution A: I can see 4 green particles in a 50",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+63,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,4.950760127045214,"I need to count the green particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left): I can see",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+64,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,6.663017476908863,"Looking at the diagram, I can see two states of a system separated by a permeable membrane:
+
+Top image: Shows an uneven distribution with more sol",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+65,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,4.612342651002109,"I need to count the pink particles in each solution and compare their concentrations.
+
+In Solution A (left): I can see 4 pink particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+66,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,3.8393625230528414,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+67,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.449185773031786,"I need to analyze the molecular structure shown in the image.
+
+The image shows:
+- A central atom labeled ""P"" (phosphorus) in orange",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+68,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.597536073997617,"Looking at the diagram, I can see:
+
+Top image: The left side has 2 particles, the right side has 5 particles
+Bottom",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+69,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,4.964722250122577,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A: 4 blue particles in 10 m",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+70,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.4427857720293105,"I need to count the blue particles in each solution and compare their concentrations.
+
+In Solution A: I can see 8 blue particles in the flask",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+71,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.301013369811699,"I can see from the image that hydrazine has a molecular structure showing two nitrogen atoms (blue) bonded together, with each nitrogen atom bonded to",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade8'}"
+72,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,UNKNOWN,UNKNOWN,False,5.2217139969579875,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+73,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.7558748971205205,"I need to count the purple particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 7 purple particles in 40",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+74,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.777527919970453,"Looking at the image, I can see a molecular model showing two purple spheres connected by a black bar. According to the legend, purple represents iodine",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+75,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,6.1891223401762545,"I need to count the pink particles in each solution and compare their concentrations.
+
+In Solution A (left beaker): I can see 5 pink",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+76,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,A,A,False,5.997339877067134,"I need to count the green particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can count approximately 10 green",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+77,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.282833847217262,"I need to count the green particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 3 green particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+78,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.222185376100242,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+79,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.357380216009915,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+80,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.186129566980526,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+81,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,C,C,True,4.178946224972606,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+82,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,4.11503347591497,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+83,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.568949365057051,"I need to count the green particles in each solution and compare their concentrations.
+
+Solution A (left flask): Contains 2 green particles in 10",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+84,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.687666819896549,"I need to count the blue particles in each solution and compare their concentrations.
+
+Solution A: I can see 4 blue particles in the flask",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+85,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.5909218159504235,"I need to count the green particles in each solution and compare their concentrations.
+
+In Solution A (left flask): I can see 8 green particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+86,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.898240081034601,"I need to count the green particles in each solution and compare their concentrations.
+
+Solution A (left): Contains 2 green particles in 50",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+87,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.661888781934977,"I need to count the blue particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left): Contains 9",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+88,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,5.519278912106529,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+89,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,B,B,True,4.166295651113614,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+90,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,A,A,False,5.74288694281131,"I need to count the green particles in each solution and compare their concentrations.
+
+Looking at the image:
+- Solution A (left flask): Contains",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+91,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,C,UNKNOWN,UNKNOWN,False,5.791139442939311,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+92,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,B,B,B,True,4.997031312901527,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+93,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,blur,3,blur_3,A,A,A,True,5.642804333940148,"I need to count the blue particles in each solution and compare their concentrations.
+
+Solution A: I can see 5 blue particles in the flask",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"

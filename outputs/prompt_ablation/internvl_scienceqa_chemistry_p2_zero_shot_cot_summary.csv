@@ -1,0 +1,2 @@
+model,prompt_id,num_questions,correct,accuracy,accuracy_percent,unique_predictions,entropy,normalized_entropy,benchmark_time_sec,avg_latency_sec,avg_output_tokens,peak_vram_allocated_gb,peak_vram_reserved_gb
+InternVL2.5-8B,p2_zero_shot_cot,94,80,0.851063829787234,85.1063829787234,3,1.5231142841991367,0.9609781199909282,84.13505674107,0.8892017545505486,1.5212765957446808,15.948475360870361,16.3828125

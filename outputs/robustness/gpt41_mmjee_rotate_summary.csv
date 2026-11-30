@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_input_tokens,avg_output_tokens,avg_total_tokens
+GPT-4.1,MMJEE-Chemistry-MCQ,rotate,46,10,0.21739130434782608,21.73913043478261,77.57182402163744,1.6375961931341367,API,API,824.304347826087,3.4130434782608696,827.7173913043479

@@ -1,0 +1,477 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,C,A,A,False,10.99709500791505,"REASONING: The question asks about molar conductivity (Λm) vs concentration plots for electrolytes. The visible graphs show Λm on the y-axis decreasing as concentration increases (moving right on x-axis), which is characteristic of strong electrolytes that follow the Debye-Hückel-Onsager equation, showing a linear decrease at low concentrations.
+
+FINAL_ANSWER: A","The question asks about molar conductivity (Λm) vs concentration plots for electrolytes. The visible graphs show Λm on the y-axis decreasing as concentration increases (moving right on x-axis), which is characteristic of strong electrolytes that follow the Debye-Hückel-Onsager equation, showing a linear decrease at low concentrations.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,B,B,True,9.419700451893732,"REASONING: The image shows three alkynes labeled I, II, and III. Structure I is a terminal alkyne (H-C≡C-R), II is an internal alkyne (R-C≡C-R), and III is also an internal alkyne with bulkier substituents. Terminal alkynes are more acidic than internal alkynes due to the greater s-character of the sp-hybridized carbon bonded to hydrogen.
+
+FINAL_ANSWER: B","The image shows three alkynes labeled I, II, and III. Structure I is a terminal alkyne (H-C≡C-R), II is an internal alkyne (R-C≡C-R), and III is also an internal alkyne with bulkier substituents. Terminal alkynes are more acidic than internal alkynes due to the greater s-character of the sp-hybridized carbon bonded to hydrogen.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,ABCDI,ABCDI,False,13.07086620805785,"I need to analyze the chemical structures shown in the image to determine which are correct.
+
+Looking at the image, I can see:
+- A benzene ring (C₆H₅) at the top
+- A compound labeled ""T (major)""
+- Four options labeled (A), (B), (C), and (D) showing different chemical structures
+
+The structures appear to be showing different possible products or intermediates in a chemical reaction involving the benzene ring.
+
+From what I can see:
+- Option (A) shows a chlorinated compound
+- Option (B) appears to show another structure (partially visible)
+- Option (C) shows a structure with H₃C (methyl group)
+- Option (D) shows another structure","I need to analyze the chemical structures shown in the image to determine which are correct.
+
+Looking at the image, I can see:
+- A benzene ring (C₆H₅) at the top
+- A compound labeled ""T (major)""
+- Four options labeled (A), (B), (C), and (D) showing different chemical structures
+
+The structures appear to be showing different possible products or intermediates in a chemical reaction involving the benzene ring.
+
+From what I can see:
+- Option (A) shows a chlorinated compound
+- Option (B) appears to show another structure (partially visible)
+- Option (C) shows a structure with H₃C (methyl group)
+- Option (D) shows another structure",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AC,ADI,ADI,False,14.676895322976634,"I can see this appears to be a chemistry question (Q.5) with four options labeled (A) through (D), each showing ""H₃"" (which appears to be incomplete chemical formulas or notation). However, the image is cut off and doesn't show the complete question or the full chemical formulas/structures for each option. Without being able to see the complete question and the full content of each option, I cannot determine which options are correct.
+
+REASONING: The image is incomplete and only shows partial chemical notation ""H₃"" for each option without the full question or complete chemical formulas.
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and only shows partial chemical notation ""H₃"" for each option without the full question or complete chemical formulas.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AB,ABCDI,ABCDI,False,12.329205269925296,"I can see this appears to be a chemistry question labeled Q.6 asking to ""Choose th..."" (text appears cut off), with options (A), (B), (C), and (D) listed vertically. However, the actual question content and what needs to be chosen is not visible in the image - only the option letters are shown.
+
+REASONING: The image only shows option letters (A), (B), (C), (D) without any question content, chemical structures, or other information needed to determine which options are correct.
+
+FINAL_ANSWER: Unable to determine without question content","The image only shows option letters (A), (B), (C), (D) without any question content, chemical structures, or other information needed to determine which options are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,ABCDI,ABCDI,False,18.377505774144083,"I can see this is a chemistry question (Q.7) asking to ""Choose the correct"" option(s). The image shows a benzene ring with a methoxy group (MeO-) attached, which appears to be anisole (methoxybenzene).
+
+Below this are four options (A), (B), (C), and (D), each showing different molecular structures with MeO groups. However, the structures in the options are partially cut off or unclear in the image, making it difficult to determine the complete molecular structures and identify which options are correct.
+
+REASONING: The image shows anisole (methoxybenzene) at the top, but the option structures are incomplete or unclear, preventing accurate identification of the correct answer(s","I can see this is a chemistry question (Q.7) asking to ""Choose the correct"" option(s). The image shows a benzene ring with a methoxy group (MeO-) attached, which appears to be anisole (methoxybenzene).
+
+Below this are four options (A), (B), (C), and (D), each showing different molecular structures with MeO groups. However, the structures in the options are partially cut off or unclear in the image, making it difficult to determine the complete molecular structures and identify which options are correct.
+
+REASONING: The image shows anisole (methoxybenzene) at the top, but the option structures are incomplete or unclear, preventing accurate identification of the correct answer(s",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,B,B,True,12.911518949083984,"I can see this is a chemistry question (Q.1) asking about the distribution of something, with ""most probable"" mentioned. The answer choices shown are:
+
+(A) 1 : 1 : 1
+(C) 1 : 1.128
+
+However, the image is cut off and I cannot see the complete question or all answer options. Without being able to read the full question about what distribution is being asked about, or see all the available answer choices (like option B and possibly D), I cannot determine the correct answer.
+
+REASONING: The image is incomplete and does not show the full question or all answer options, making it impossible to determine what is being asked or select the correct answer.
+
+FINAL_ANSWER: Unable","The image is incomplete and does not show the full question or all answer options, making it impossible to determine what is being asked or select the correct answer.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,C,I,I,False,12.23553063091822,"I can see this appears to be question Q.4 about ""Newmar"" but the image is cut off and I cannot see the complete question or any answer options. The visible text only shows:
+- ""Q.4 Newmar"" at the top
+- ""Which o"" at the bottom (appears to be the start of ""Which of"")
+- ""(A) P an"" and ""(C) Q an"" which seem to be partial answer options
+
+REASONING: The image is incomplete and does not show the full question or complete answer options, making it impossible to determine the correct answer.
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and does not show the full question or complete answer options, making it impossible to determine the correct answer.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,D,I,I,False,10.756117739947513,"I can see this is a chemistry question asking about 3-ethynyl compounds, but the image appears to be cut off or incomplete. I can only see ""Q.5 Which on 3-ethynyl-"" at the top, and options (A) and (C) are mentioned but their content is not visible in the image.
+
+REASONING: The image is incomplete and does not show the full question or the answer choices, making it impossible to determine the correct answer.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and does not show the full question or the answer choices, making it impossible to determine the correct answer.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,C,I,I,False,8.682942866813391,"I can see this is a question about Fischer projections and D-Erythrose, but the image appears to be cut off or incomplete. I cannot see the full question, the Fischer projections being compared, or the complete answer options. 
+
+REASONING: The image is too incomplete to determine which Fischer projections correctly represent D-Erythrose or to evaluate the relationship being asked about.
+
+FINAL_ANSWER: Unable to determine due to incomplete image",The image is too incomplete to determine which Fischer projections correctly represent D-Erythrose or to evaluate the relationship being asked about.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,ABC,ABCDI,ABCDI,False,10.64730078005232,"I can see this appears to be question Q.8 that starts with ""With respect to"" but the rest of the question text and the complete answer options are cut off in the image. I can only see the beginning of four options labeled (A), (B), (C), and (D), but the actual content of these options is not visible.
+
+REASONING: The image is incomplete and does not show the full question or the complete answer options, making it impossible to determine which options are correct.
+
+FINAL_ANSWER: Unable to answer due to incomplete image","The image is incomplete and does not show the full question or the complete answer options, making it impossible to determine which options are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,BD,ABCDI,ABCDI,False,13.374525174032897,"I can see this is a chemistry question (Q.9) that appears to be asking about a reaction involving H₃C groups, but the image is cut off and doesn't show the complete reaction, the full question text, or any answer options (A, B, C, D, etc.).
+
+REASONING: The image is incomplete and does not show the full reaction, question, or answer choices needed to solve this problem.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and does not show the full reaction, question, or answer choices needed to solve this problem.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AC,ABCDI,ABCDI,False,12.54035850497894,"I can see this appears to be question Q.12 about cubic units, but the image is cut off and I cannot see the complete question or any of the answer options (A), (B), (C), or (D). The visible text only shows:
+
+""Q.12 The cubic un compared to""
+
+And partial beginnings of options:
+""(A) The""
+""(B) The""
+""(C) The""
+""(D) The""
+
+REASONING: The image is incomplete and does not show the full question or complete answer options, making it impossible to determine the correct answer.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and does not show the full question or complete answer options, making it impossible to determine the correct answer.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,ABC,ABCDHI,ABCDHI,False,16.930622396059334,"I can see this is a question about an experiment involving a balance that gets deflected upward. The question asks to identify something about ""X"" based on this observation.
+
+The visible options are:
+(A) If X is H[...]
+(B) If X is K[...]
+(C) If X is O[...]
+(D) If X is C[...]
+
+However, the question is incomplete in the image - I cannot see the full experimental setup description or the complete answer options. Without knowing what substance X is replacing or reacting with, or what the complete experimental conditions are, I cannot determine which element(s) would cause an upward deflection of the balance.
+
+REASONING: The question text and answer options are incomplete in the image","I can see this is a question about an experiment involving a balance that gets deflected upward. The question asks to identify something about ""X"" based on this observation.
+
+The visible options are:
+(A) If X is H[...]
+(B) If X is K[...]
+(C) If X is O[...]
+(D) If X is C[...]
+
+However, the question is incomplete in the image - I cannot see the full experimental setup description or the complete answer options. Without knowing what substance X is replacing or reacting with, or what the complete experimental conditions are, I cannot determine which element(s) would cause an upward deflection of the balance.
+
+REASONING: The question text and answer options are incomplete in the image",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,A,ACI,ACI,False,11.452034635003656,"I can see this is a chemistry question (Q.8) that appears to be asking about [P]₀, but the image is cut off and I cannot see the complete question or any of the answer options. The image only shows ""(A)"" and ""(C)"" labels without any actual content for these options.
+
+REASONING: The image is incomplete and does not show the full question or any answer choices, making it impossible to determine the correct answer.
+
+FINAL_ANSWER: Unable to determine","The image is incomplete and does not show the full question or any answer choices, making it impossible to determine the correct answer.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,ADI,ADI,False,11.548763185041025,"I can see this appears to be question Q.11, but the image is cut off and I cannot see the complete question or the chemical structures/reactions that are being asked about. Only the beginning ""Consider th"" and the answer options (A) through (D) are partially visible, with incomplete text for each option.
+
+REASONING: The image is too truncated to see the actual chemistry content or complete answer choices needed to solve this problem.
+
+FINAL_ANSWER: Unable to determine due to incomplete image",The image is too truncated to see the actual chemistry content or complete answer choices needed to solve this problem.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,BC,ABCDI,ABCDI,False,12.660450764931738,"I can see this is a chemistry question (Q.12) that appears to be asking about optical isomers, but the image is partially cut off and I cannot see:
+1. The complete question statement after ""Consider th""
+2. The molecular structures or compounds being discussed
+3. The complete answer options (only partial text visible for options A and C mentioning ""P is"")
+4. Options B and D are not visible at all
+
+REASONING: Without being able to see the molecular structures or complete question and answer options, I cannot determine which statements about optical isomers are correct.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","Without being able to see the molecular structures or complete question and answer options, I cannot determine which statements about optical isomers are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,I,I,False,12.889930990990251,"I can see this appears to be the beginning of a chemistry question (Q.1), but the actual question content and answer options are not visible in the image. The image only shows:
+
+Q.1 The
+≡
+(A)
+(B)
+(C)
+(D)
+
+Without the complete question text and the content of options A, B, C, and D, I cannot determine what is being asked or provide an answer.
+
+REASONING: The image is incomplete and does not show the full question or answer choices needed to solve this problem.
+FINAL_ANSWER: Unable to determine",The image is incomplete and does not show the full question or answer choices needed to solve this problem.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,B,B,True,7.608601287007332,"REASONING: The question asks about the most stable conformation of a compound. Looking at the four conformations shown (A, B, C, D), I need to identify which one minimizes steric interactions. Option B shows a staggered conformation where the methyl groups are positioned to minimize steric hindrance between them, making it the most stable arrangement.
+
+FINAL_ANSWER: B","The question asks about the most stable conformation of a compound. Looking at the four conformations shown (A, B, C, D), I need to identify which one minimizes steric interactions. Option B shows a staggered conformation where the methyl groups are positioned to minimize steric hindrance between them, making it the most stable arrangement.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,I,I,False,14.089489738922566,"I can see this appears to be a chemistry question (Q.3) but the image is cut off and incomplete. I can only see:
+- ""Q.3 For the gi""
+- ""below (io""
+- ""approxim""
+- ""(A) 0.74""
+
+Without being able to see the complete question, the chemical reaction or system being discussed, or the other answer options (B, C, D), I cannot determine what is being asked or provide a meaningful answer.
+
+REASONING: The image is too incomplete to determine what chemistry concept is being tested or what the full question is asking.
+FINAL_ANSWER: Unable to determine due to incomplete image",The image is too incomplete to determine what chemistry concept is being tested or what the full question is asking.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,ACDI,ACDI,False,13.273938175057992,"I need to analyze the Fischer projection of D-Glucose shown and determine which compounds would have the same magnitude of optical rotation.
+
+Looking at the D-Glucose structure shown:
+- It has a CHO group at the top
+- Four chiral centers with OH groups
+- CH2OH at the bottom
+
+The magnitude of optical rotation depends on the molecular structure and stereochemistry. Compounds with the same magnitude of rotation would be:
+- The enantiomer (L-Glucose) - which would have the opposite sign but same magnitude
+- Certain derivatives that maintain the same chiral centers
+
+From the partial structures visible in options A and C, I can see they appear to be showing different sugar configurations. Without seeing the complete structures of all options,","I need to analyze the Fischer projection of D-Glucose shown and determine which compounds would have the same magnitude of optical rotation.
+
+Looking at the D-Glucose structure shown:
+- It has a CHO group at the top
+- Four chiral centers with OH groups
+- CH2OH at the bottom
+
+The magnitude of optical rotation depends on the molecular structure and stereochemistry. Compounds with the same magnitude of rotation would be:
+- The enantiomer (L-Glucose) - which would have the opposite sign but same magnitude
+- Certain derivatives that maintain the same chiral centers
+
+From the partial structures visible in options A and C, I can see they appear to be showing different sugar configurations. Without seeing the complete structures of all options,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AD,ABDI,ABDI,False,15.253308086190373,"I can see this is a chemistry question (Q.12) about a reaction that ""gives positive"" something, and asks for ""The correct"" answer. However, the image is partially cut off and I cannot see:
+
+1. The complete reaction being discussed
+2. The complete question text
+3. All the answer options (I can only see partial chemical formulas like O₂N, MeS, O₂N)
+4. Whether options B and D exist
+
+Without being able to see the complete reaction, the full question, and all answer options, I cannot determine which options are correct.
+
+REASONING: The image is too incomplete to identify the reaction type or determine which products give positive results for the unspecified test.
+FINAL_","I can see this is a chemistry question (Q.12) about a reaction that ""gives positive"" something, and asks for ""The correct"" answer. However, the image is partially cut off and I cannot see:
+
+1. The complete reaction being discussed
+2. The complete question text
+3. All the answer options (I can only see partial chemical formulas like O₂N, MeS, O₂N)
+4. Whether options B and D exist
+
+Without being able to see the complete reaction, the full question, and all answer options, I cannot determine which options are correct.
+
+REASONING: The image is too incomplete to identify the reaction type or determine which products give positive results for the unspecified test.
+FINAL_",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,ABD,AHI,AHI,False,12.186919544823468,"I need to analyze the thermodynamic plots for an ideal gas undergoing an isothermal process followed by an adiabatic process.
+
+For an isothermal process (constant temperature):
+- On a p-V diagram: p ∝ 1/V (hyperbolic curve)
+- On an H-T diagram: H remains constant with T (horizontal line)
+
+For an adiabatic process (no heat exchange):
+- On a p-V diagram: pVᵞ = constant (steeper hyperbolic curve than isothermal)
+- On an H-T diagram: H increases with T
+
+Looking at the plots:
+- Plot (A): Shows p vs V with a hyperbolic curve followe","I need to analyze the thermodynamic plots for an ideal gas undergoing an isothermal process followed by an adiabatic process.
+
+For an isothermal process (constant temperature):
+- On a p-V diagram: p ∝ 1/V (hyperbolic curve)
+- On an H-T diagram: H remains constant with T (horizontal line)
+
+For an adiabatic process (no heat exchange):
+- On a p-V diagram: pVᵞ = constant (steeper hyperbolic curve than isothermal)
+- On an H-T diagram: H increases with T
+
+Looking at the plots:
+- Plot (A): Shows p vs V with a hyperbolic curve followe",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,A,I,I,False,12.63899609609507,"I can see this is a question about matching bond dissociation energies (BDE) with different molecules. The image shows:
+
+Column I lists molecules:
+- H₃C-H(g)
+- Cl-Cl(g)
+- H₃C-Cl(g)
+- H-Cl(g)
+
+Column II appears to show BDE values (though the specific values are not clearly visible in the image).
+
+The question asks to match the molecules in Column I with their corresponding bond dissociation energies in Column II.
+
+Without being able to see the specific BDE values in Column II clearly, I cannot determine the correct matching. The image quality doesn't allow me to read the numerical values that would be neede","I can see this is a question about matching bond dissociation energies (BDE) with different molecules. The image shows:
+
+Column I lists molecules:
+- H₃C-H(g)
+- Cl-Cl(g)
+- H₃C-Cl(g)
+- H-Cl(g)
+
+Column II appears to show BDE values (though the specific values are not clearly visible in the image).
+
+The question asks to match the molecules in Column I with their corresponding bond dissociation energies in Column II.
+
+Without being able to see the specific BDE values in Column II clearly, I cannot determine the correct matching. The image quality doesn't allow me to read the numerical values that would be neede",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,D,I,I,False,11.563083636807278,"I can see this is a chemistry question about bond dissociation energies (BDE) and calculating the enthalpy of formation. The question shows several bond dissociation reactions with their energies:
+
+- H₃C-H(g) → H₃C•(g) + H•(g)
+- Cl-Cl(g) → 2Cl•(g)  
+- H₃C-Cl(g) → H₃C•(g) + Cl•(g)
+- H-Cl(g) → H•(g) + Cl•(g)
+
+The question asks about calculating the enthalpy of formation for CH₄(g).
+
+However,","I can see this is a chemistry question about bond dissociation energies (BDE) and calculating the enthalpy of formation. The question shows several bond dissociation reactions with their energies:
+
+- H₃C-H(g) → H₃C•(g) + H•(g)
+- Cl-Cl(g) → 2Cl•(g)  
+- H₃C-Cl(g) → H₃C•(g) + Cl•(g)
+- H-Cl(g) → H•(g) + Cl•(g)
+
+The question asks about calculating the enthalpy of formation for CH₄(g).
+
+However,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AB,ACI,ACI,False,11.319857325172052,"I can see this appears to be a chemistry question (Q.1) about a reaction, but the image is cut off and I cannot see the complete question, reaction, or all the answer options. I can only see partial labels ""(A)"" and ""(C)"" with some incomplete molecular structures below them.
+
+REASONING: The image is too incomplete to determine what reaction is being asked about or what the full answer options are, making it impossible to select the correct answer(s).
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is too incomplete to determine what reaction is being asked about or what the full answer options are, making it impossible to select the correct answer(s).",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,ABCDI,ABCDI,False,18.914925494929776,"I can see this is a chemistry question (Q.2) that appears to be asking about correct options. The visible text shows:
+
+- ""Q.2 Correct""
+- Some chemical formulas including ""KMnC"", ""KOH"", and ""H₃O⁺""
+- Answer options (A) Q = and (C) Q =
+
+However, the image is partially cut off and I cannot see:
+- The complete question statement
+- All answer options (B and D are not visible)
+- What Q represents or what we're solving for
+
+REASONING: Without the complete question and all answer options visible, I cannot determine which options are correct.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","Without the complete question and all answer options visible, I cannot determine which options are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,BCD,ABCDI,ABCDI,False,21.904991370858625,"I can see this is a chemistry question (Q.13) about a compound P with the structure H₃C-CO (which appears to be an acetyl group or fragment).
+
+However, the image is cut off and I cannot see the complete question or the full answer options. The visible portions show:
+- ""(A) P can be""
+- ""(B) Treating""
+- ""(C) Treating"" 
+- ""(D) P is""
+
+Without being able to see the complete question and full answer choices, I cannot determine which options are correct.
+
+REASONING: The image is incomplete and does not show the full question or complete answer options, making it impossible to determine the correct answers.
+FINAL_ANSWER: Unable to determine due","The image is incomplete and does not show the full question or complete answer options, making it impossible to determine the correct answers.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,ABC,ABCDI,ABCDI,False,15.127627201145515,"I can see a partial chemistry question (Q.14) that shows a benzene ring with a CH₃ (methyl) group attached, which represents toluene. However, the image is cut off and I cannot see the complete question or what P, S, and Q represent in the answer choices. The visible options show:
+
+(A) P = [cut off]
+(B) P = [cut off]
+(C) S = [cut off]
+(D) Q = [cut off]
+
+REASONING: The image is incomplete and does not show the full question or complete answer choices, making it impossible to determine which options are correct.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and does not show the full question or complete answer choices, making it impossible to determine which options are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,C,I,I,False,14.782537511084229,"I can see this is a chemistry question (Q.18) about ""Treatment c"" with four answer options (A), (B), (C), and (D). Each option shows a molecular structure with OH (hydroxyl) groups and H (hydrogen) atoms arranged differently.
+
+However, the image is incomplete - I cannot see the actual question statement that would tell me what ""Treatment c"" refers to or what the question is asking about these molecular structures. Without the complete question context, I cannot determine which molecular structure is the correct answer.
+
+REASONING: The image shows only the answer options with different molecular structures but lacks the actual question text needed to determine which structure is correct.
+
+FINAL_ANSWER: Unable to determine without the complete question text.",The image shows only the answer options with different molecular structures but lacks the actual question text needed to determine which structure is correct.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AC,ADI,ADI,False,13.416226434987038,"I can see this appears to be the beginning of a chemistry question (Q.13) but the image is cut off and doesn't show the complete question or the chemical structures/compounds being asked about. I can only see:
+- ""Q.13 Considering""
+- A partial chemical structure showing what appears to be a benzene ring
+- Four answer options labeled (A) through (D) starting with ""Compo""
+
+REASONING: The image is incomplete and doesn't show the full question, chemical structures, or complete answer options needed to determine which compounds are correct.
+
+FINAL_ANSWER: Unable to determine due to incomplete image","The image is incomplete and doesn't show the full question, chemical structures, or complete answer options needed to determine which compounds are correct.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,ABCDI,ABCDI,False,13.615001854021102,"I can see this is a chemistry question about compounds R and S, with styrene mentioned. The image shows four chemical structures labeled A through D:
+
+(A) Shows a benzene ring with a CHCl2 group attached
+(B) Shows a benzene ring with a CCl3 group attached
+(C) Shows a benzene ring with a CH2CHO group attached (phenylacetaldehyde)
+(D) Shows a benzene ring with a CHO group attached (benzaldehyde)
+
+However, I cannot see the complete question text that would indicate what R and S are, or what relationship we need to identify between styrene and these compounds. The visible text mentions ""Consider the R and S"" and ""Styr","I can see this is a chemistry question about compounds R and S, with styrene mentioned. The image shows four chemical structures labeled A through D:
+
+(A) Shows a benzene ring with a CHCl2 group attached
+(B) Shows a benzene ring with a CCl3 group attached
+(C) Shows a benzene ring with a CH2CHO group attached (phenylacetaldehyde)
+(D) Shows a benzene ring with a CHO group attached (benzaldehyde)
+
+However, I cannot see the complete question text that would indicate what R and S are, or what relationship we need to identify between styrene and these compounds. The visible text mentions ""Consider the R and S"" and ""Styr",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,C,A,A,False,7.481851083924994,"REASONING: The image shows four energy level diagrams labeled A, B, C, and D. Each diagram shows vertical lines representing energy levels with arrows indicating ""Energy"" pointing upward. The diagrams appear to show different arrangements of energy levels, which would correspond to different electron configurations or orbital arrangements in atoms.
+
+FINAL_ANSWER: A","The image shows four energy level diagrams labeled A, B, C, and D. Each diagram shows vertical lines representing energy levels with arrows indicating ""Energy"" pointing upward. The diagrams appear to show different arrangements of energy levels, which would correspond to different electron configurations or orbital arrangements in atoms.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,I,I,False,13.544941931031644,"I can see this appears to be a chemistry question (Q.3) showing four similar molecular structures. Each structure appears to be a branched hydrocarbon with a methyl group (CH₃) attached to a carbon chain. However, the image is partially cut off and I cannot see the complete molecular structures or the full question text that would explain what property or characteristic I need to identify.
+
+Without being able to see:
+- The complete molecular structures
+- The full question asking what to identify about these compounds
+- Any distinguishing features between the four structures
+
+I cannot determine which option (P, Q, R, or S) is correct.
+
+REASONING: The image is too incomplete to identify the distinguishing features between the four molecular structures or understand what the question","I can see this appears to be a chemistry question (Q.3) showing four similar molecular structures. Each structure appears to be a branched hydrocarbon with a methyl group (CH₃) attached to a carbon chain. However, the image is partially cut off and I cannot see the complete molecular structures or the full question text that would explain what property or characteristic I need to identify.
+
+Without being able to see:
+- The complete molecular structures
+- The full question asking what to identify about these compounds
+- Any distinguishing features between the four structures
+
+I cannot determine which option (P, Q, R, or S) is correct.
+
+REASONING: The image is too incomplete to identify the distinguishing features between the four molecular structures or understand what the question",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,A,B,B,False,10.589142971206456,"REASONING: The question asks about a disaccharide that is laevorotatory (rotates plane-polarized light to the left). Looking at the structures, (B) shows HOH₂C at the top, which appears to be the beginning of a carbohydrate structure. The other options (A), (C), and (D) show different Fischer projections of monosaccharides with various OH and H arrangements, but (B) is the only one that appears to represent a disaccharide structure.
+
+FINAL_ANSWER: B","The question asks about a disaccharide that is laevorotatory (rotates plane-polarized light to the left). Looking at the structures, (B) shows HOH₂C at the top, which appears to be the beginning of a carbohydrate structure. The other options (A), (C), and (D) show different Fischer projections of monosaccharides with various OH and H arrangements, but (B) is the only one that appears to represent a disaccharide structure.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,AI,AI,False,14.956197984982282,"I can see a partial chemical structure in the image showing:
+- H₃CH₂C (likely an ethyl group)
+- MeOOC (methyl ester group)
+- A benzene ring
+- Some additional carbon atoms
+
+However, the image is incomplete and cut off. I cannot see:
+- The complete molecular structure
+- The full question text (only ""Q.7 In the follo..."" is visible)
+- The complete answer options (they are partially cut off)
+- What P, Q, and R refer to in the answer choices
+
+Without being able to see the complete question, the full molecular structure, and what the question is asking about, I cannot determine which options are correct.
+
+REASONING: The","I can see a partial chemical structure in the image showing:
+- H₃CH₂C (likely an ethyl group)
+- MeOOC (methyl ester group)
+- A benzene ring
+- Some additional carbon atoms
+
+However, the image is incomplete and cut off. I cannot see:
+- The complete molecular structure
+- The full question text (only ""Q.7 In the follo..."" is visible)
+- The complete answer options (they are partially cut off)
+- What P, Q, and R refer to in the answer choices
+
+Without being able to see the complete question, the full molecular structure, and what the question is asking about, I cannot determine which options are correct.
+
+REASONING: The",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,I,I,False,15.087453854968771,"I can see this is a question about aspartame, but the image appears to be cut off and I cannot see the complete question or all the answer options. The visible portion shows:
+
+- ""Q.3 Aspartame, a"" (question appears incomplete)
+- ""of aspartame"" (fragment)
+- Option (A) with ""HC"" visible
+- Partial text showing ""H₂N""
+- Option (C) with ""P"" visible
+- ""H₂"" at the bottom
+
+Without being able to see the complete question and all answer options, I cannot determine what is being asked about aspartame or evaluate the choices properly.
+
+REASONING: The image is incomplete and does not show the full question or all","I can see this is a question about aspartame, but the image appears to be cut off and I cannot see the complete question or all the answer options. The visible portion shows:
+
+- ""Q.3 Aspartame, a"" (question appears incomplete)
+- ""of aspartame"" (fragment)
+- Option (A) with ""HC"" visible
+- Partial text showing ""H₂N""
+- Option (C) with ""P"" visible
+- ""H₂"" at the bottom
+
+Without being able to see the complete question and all answer options, I cannot determine what is being asked about aspartame or evaluate the choices properly.
+
+REASONING: The image is incomplete and does not show the full question or all",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,ABD,ABCDI,ABCDI,False,16.458269430091605,"I can see this is a chemistry question about reactions involving Ca(OH)₂ (calcium hydroxide), but the image is partially cut off and I cannot see the complete question or all the answer options clearly. The visible parts show:
+
+- Q.6 asking about a reaction
+- Mention of ""by-product""
+- Ca(OH)₂ is involved
+- Options (A) through (D) are listed but most of the text is cut off
+- I can see ""HO"" and ""H₃C"" in option (A)
+- Options (B), (C), and (D) are mostly illegible
+
+REASONING: The image is too incomplete to determine which options are correct. I cannot see the full question","I can see this is a chemistry question about reactions involving Ca(OH)₂ (calcium hydroxide), but the image is partially cut off and I cannot see the complete question or all the answer options clearly. The visible parts show:
+
+- Q.6 asking about a reaction
+- Mention of ""by-product""
+- Ca(OH)₂ is involved
+- Options (A) through (D) are listed but most of the text is cut off
+- I can see ""HO"" and ""H₃C"" in option (A)
+- Options (B), (C), and (D) are mostly illegible
+
+REASONING: The image is too incomplete to determine which options are correct. I cannot see the full question",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,D,I,I,False,11.346436333144084,"I can see this appears to be a chemistry question labeled Q.3, but the image is incomplete. I can only see ""In the foll"" (likely ""In the following"") at the top, and options (A) and (C) are visible but empty. The actual question content, chemical structures or reactions, and the complete set of answer options are not visible in this image.
+
+REASONING: The image is incomplete and does not show the actual question content or answer choices, making it impossible to determine the correct answer.
+FINAL_ANSWER: Unable to determine","The image is incomplete and does not show the actual question content or answer choices, making it impossible to determine the correct answer.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,CD,A,A,False,9.304909600876272,"REASONING: The molecule shown is an anhydride (specifically acetic anhydride). Looking at the reagents: LiAlH4 is a strong reducing agent that would reduce the anhydride to alcohols. NaBH4 is a milder reducing agent that typically doesn't reduce anhydrides effectively. The options mentioning ""Lin"" appear to be incomplete or unclear in the image.
+
+FINAL_ANSWER: A","The molecule shown is an anhydride (specifically acetic anhydride). Looking at the reagents: LiAlH4 is a strong reducing agent that would reduce the anhydride to alcohols. NaBH4 is a milder reducing agent that typically doesn't reduce anhydrides effectively. The options mentioning ""Lin"" appear to be incomplete or unclear in the image.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,I,I,False,9.445797302993014,"REASONING: The image shows a question labeled Q.4 that begins with ""Consider the"" and ""(H) is"" but the complete question and molecular structures are cut off. Without being able to see the full question, the complete molecular structures, or what property is being asked about (H), I cannot determine which option is correct.
+
+FINAL_ANSWER: Unable to determine from incomplete image","The image shows a question labeled Q.4 that begins with ""Consider the"" and ""(H) is"" but the complete question and molecular structures are cut off. Without being able to see the full question, the complete molecular structures, or what property is being asked about (H), I cannot determine which option is correct.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,B,ACD,ACD,False,7.101239203941077,"REASONING: The image shows a reaction between cyclohexene and HBr. This is an electrophilic addition reaction where HBr adds across the double bond following Markovnikov's rule. The reaction follows a carbocation mechanism, and the rate depends on the stability of the carbocation intermediate formed.
+
+FINAL_ANSWER: ACD","The image shows a reaction between cyclohexene and HBr. This is an electrophilic addition reaction where HBr adds across the double bond following Markovnikov's rule. The reaction follows a carbocation mechanism, and the rate depends on the stability of the carbocation intermediate formed.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,D,A,A,False,10.545555311953649,"REASONING: The image shows four monocyclic compounds: propylbenzene, benzaldehyde, phenylacetylene, and benzofuran. The question asks about a product formed from these compounds under conditions (i) NaNH2 and (ii) H3O+, which are typical conditions for alkyne deprotonation followed by nucleophilic addition to a carbonyl group.
+
+FINAL_ANSWER: A","The image shows four monocyclic compounds: propylbenzene, benzaldehyde, phenylacetylene, and benzofuran. The question asks about a product formed from these compounds under conditions (i) NaNH2 and (ii) H3O+, which are typical conditions for alkyne deprotonation followed by nucleophilic addition to a carbonyl group.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,C,B,B,False,7.816398787079379,"REASONING: The image shows a table with chemical structures. Option A shows HO- (hydroxyl group), Option B shows CHO (aldehyde group) with additional CH2O notation, Option C shows a cyclohexane ring structure, and Option D shows a ketone structure with branching.
+
+FINAL_ANSWER: B","The image shows a table with chemical structures. Option A shows HO- (hydroxyl group), Option B shows CHO (aldehyde group) with additional CH2O notation, Option C shows a cyclohexane ring structure, and Option D shows a ketone structure with branching.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,AC,ADI,ADI,False,12.986835054121912,"I need to analyze the reaction shown in the image. The image shows a bicyclic compound (tetralin/1,2,3,4-tetrahydronaphthalene) undergoing some reaction.
+
+Looking at the structure, this appears to be tetralin, which has a benzene ring fused to a cyclohexane ring. The question seems to be asking about stereochemical outcomes (Y and Z products) of a reaction involving this compound.
+
+However, I cannot see the complete reaction conditions, products Y and Z, or the full text of options A-D in the image provided. The image is cut off and doesn't show the actual reaction arrow, reagents, or the structures of products Y and Z that are being compared.","I need to analyze the reaction shown in the image. The image shows a bicyclic compound (tetralin/1,2,3,4-tetrahydronaphthalene) undergoing some reaction.
+
+Looking at the structure, this appears to be tetralin, which has a benzene ring fused to a cyclohexane ring. The question seems to be asking about stereochemical outcomes (Y and Z products) of a reaction involving this compound.
+
+However, I cannot see the complete reaction conditions, products Y and Z, or the full text of options A-D in the image provided. The image is cut off and doesn't show the actual reaction arrow, reagents, or the structures of products Y and Z that are being compared.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,righttoleft,0.8,righttoleft_0p8,BC,I,I,False,8.908508769003674,"REASONING: The image shows a cyclohexanone ring with a phenyl (Ph) group attached. The question appears to be asking about different products (P, Q, R, S) from reactions of this compound, but the complete reaction conditions and product structures are not fully visible in the provided image portion.
+
+FINAL_ANSWER: Insufficient information visible in image","The image shows a cyclohexanone ring with a phenyl (Ph) group attached. The question appears to be asking about different products (P, Q, R, S) from reactions of this compound, but the complete reaction conditions and product structures are not fully visible in the provided image portion.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

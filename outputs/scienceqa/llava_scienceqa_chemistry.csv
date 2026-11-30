@@ -1,0 +1,1350 @@
+question,ground_truth,prediction,raw_output,correct
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. carbon tetrachloride
+B. acetaldehyde
+C. bromine
+
+Output only the correct option letter.
+ [/INST] A ",False
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Hydrogen is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+"Complete the statement.
+Ethane is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethane is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of pink particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Beryllium is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Beryllium is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of green particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. acetaldehyde
+B. hydrazine
+C. ozone
+
+Output only the correct option letter.
+ [/INST] B ",False
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. cyclopropane
+B. chloroform
+C. nitrogen
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of blue particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of green particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Look at the models of molecules below. Select the elementary substance.,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. fluoromethanol
+B. tetraphosphorus
+C. methane
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of blue particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of purple particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of yellow particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of pink particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Look at the models of molecules below. Select the elementary substance.,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. carbon tetrachloride
+B. nitrogen
+C. fluoromethanol
+
+Output only the correct option letter.
+ [/INST] B ",False
+Look at the models of molecules below. Select the elementary substance.,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. silane
+B. nitrogen
+C. ethane
+
+Output only the correct option letter.
+ [/INST] A ",False
+Which solution has a higher concentration of blue particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",True
+Which solution has a higher concentration of yellow particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of blue particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Silicon carbide is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Silicon carbide is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of pink particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. propane
+B. hydrazine
+C. iodine
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of green particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",True
+Select the chemical formula for this molecule.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. He2O2
+B. HO3
+C. H2O2
+D. CH2O2
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Ethane is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethane is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+Look at the models of molecules below. Select the elementary substance.,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. oxygen
+B. fluoromethane
+C. carbon tetrachloride
+
+Output only the correct option letter.
+ [/INST] C ",True
+"Complete the statement.
+Ethanol is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethanol is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+Select the chemical formula for this molecule.,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. BF3
+B. BFe3
+C. HB3F
+D. B2F3
+
+Output only the correct option letter.
+ [/INST] C ",True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of purple particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of blue particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of blue particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] B ",False
+"Complete the statement.
+Nickel is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Nickel is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+"Complete the statement.
+Hydrogen fluoride is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen fluoride is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which of the following statements is true?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which of the following statements is true?
+
+Options:
+A. A flavorant might be both found in nature and made in a chemical factory.
+B. A substance's chemical structure depends only on the number and types of atoms in each molecule of the substance.
+
+Output only the correct option letter.
+ [/INST] A ",True
+"Complete the statement.
+Iodine is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Iodine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of yellow particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",True
+Look at the models of molecules below. Select the elementary substance.,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. tetraphosphorus
+B. fluoromethane
+C. chloromethane
+
+Output only the correct option letter.
+ [/INST] C ",True
+Look at the models of molecules below. Select the elementary substance.,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. bromine
+B. hydrazine
+C. trichlorofluoromethane
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of pink particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Potassium bromide is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Potassium bromide is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+"Complete the statement.
+Chloroform is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Chloroform is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of purple particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of yellow particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of yellow particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of purple particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of yellow particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of yellow particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. bromomethane
+B. trichlorofluoromethane
+C. tetraphosphorus
+
+Output only the correct option letter.
+ [/INST] A ",False
+Which solution has a higher concentration of yellow particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",True
+"Complete the statement.
+Phosphine is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Phosphine is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of pink particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+"Complete the statement.
+Hydrogen peroxide is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen peroxide is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+ [/INST] A ",True
+Select the chemical formula for this molecule.,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. PCl5N
+B. PCl5
+C. P2Cl6
+D. Cl6
+
+Output only the correct option letter.
+ [/INST] A ",False
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of blue particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of blue particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Hydrazine is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrazine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+Look at the models of molecules below. Select the elementary substance.,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. oxygen
+B. bromomethane
+C. methane
+
+Output only the correct option letter.
+ [/INST] C ",True
+Which solution has a higher concentration of purple particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",True
+"Complete the statement.
+Iodine is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Iodine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of pink particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of green particles?,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",False
+Which solution has a higher concentration of green particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",True
+"Complete the statement.
+Oxygen is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Oxygen is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+"Complete the statement.
+Gold is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Gold is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+"Complete the statement.
+Silver is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Silver is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+Select the chemical formula for this molecule.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. H3S2
+B. He2S2
+C. H2S
+D. H2SN
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Magnesium is ().",A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Magnesium is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] A ",True
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of blue particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of green particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",True
+Which solution has a higher concentration of green particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+ [/INST] B ",True
+Which solution has a higher concentration of blue particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",True
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. acetaldehyde
+B. chloroform
+C. oxygen
+
+Output only the correct option letter.
+ [/INST] C ",False
+"Complete the statement.
+Carbon tetrachloride is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Carbon tetrachloride is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of green particles?,B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+ [/INST] C ",False
+Look at the models of molecules below. Select the elementary substance.,C,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. fluoromethanol
+B. dichloromethane
+C. chlorine
+
+Output only the correct option letter.
+ [/INST] B ",False
+"Complete the statement.
+Calcium oxide is ().",B,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Calcium oxide is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+ [/INST] B ",False
+Which solution has a higher concentration of blue particles?,A,A,"[INST]  
+
+Answer the chemistry multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+ [/INST] C ",True

@@ -1,0 +1,2 @@
+model,num_questions,correct,accuracy,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+LLaVA-NeXT-Mistral-7B,46,2,0.043478260869565216,12.197825593873858,20.056209035217762,0.39841802535659593,14.85328722000122,15.349609375,26.510068316507663

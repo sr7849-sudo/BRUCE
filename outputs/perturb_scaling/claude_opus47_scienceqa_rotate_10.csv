@@ -1,0 +1,326 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,C,C,True,6.182791934115812,"Looking at the molecular models:
+
+- Acetaldehyde: Contains multiple elements (C, H, O)
+- Carbon tetrachloride:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+1,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,4.782029977068305,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 40 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+2,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,3.984077960019931,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+3,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.1580294710583985,"Looking at the image, I can see a molecular structure showing two carbon atoms (C) bonded together, with hydrogen atoms (H) attached to each carbon",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+4,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.1843304871581495,"I need to count the pink particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 25 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+5,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.296503769000992,"I need to analyze the concentration of green particles in both solutions.
+
+Looking at the image:
+- Solution A: Contains 3 green particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+6,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.96220240695402,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+7,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.510497863171622,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Contains 5 green particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+8,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,5.40585107402876,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the molecular models:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+9,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,5.282604595180601,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+10,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.314462976995856,"I need to analyze the concentration of blue particles in both solutions.
+
+Looking at the image:
+- Solution A: Contains 5 blue particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+11,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,4.756667791167274,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 40 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+12,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,UNKNOWN,UNKNOWN,False,5.271123529877514,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+13,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,UNKNOWN,UNKNOWN,False,6.7329510969575495,"Looking at the diagram, I can see:
+
+Top image: 
+- Left side has 2 purple dots
+- Right side has 5",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+14,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.447993437992409,"I need to count the blue particles in each solution and calculate their concentrations.
+
+Solution A:
+- Contains 6 blue particles
+- Sol",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+15,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,4.981637463904917,"I need to count the purple particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 45 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+16,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.955346846953034,"I need to count the yellow particles in each solution and consider their volumes to determine concentration.
+
+Solution A:
+- Volume: 25 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+17,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.6478593840729445,"I need to count the pink particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Pink particles: 8
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+18,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,4.877730207983404,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 45 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+19,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,UNKNOWN,UNKNOWN,False,6.165191079955548,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+20,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,UNKNOWN,UNKNOWN,False,5.044416378019378,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+21,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.308952618157491,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 40 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+22,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.325609942898154,"I need to count the yellow particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Contains 6 yellow particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+23,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.956038756063208,"Looking at the diagram, I can see:
+
+Top image: 
+- Left side has 3 green particles
+- Right side has 5",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+24,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.332624536007643,"I need to count the blue particles in each solution and compare their concentrations.
+
+Solution A:
+- Contains 5 blue particles
+- Volume:",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+25,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.233759287046269,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+26,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,4.924275547033176,"I need to count the pink particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 40 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+27,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,5.288447831058875,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+28,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.76462618005462,"Looking at the diagram, I can see two rectangular containers divided by a permeable membrane (shown as a dashed line in the middle).
+
+In the top",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+29,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,6.003719781991094,"I need to analyze the concentration of green particles in both solutions.
+
+Solution A:
+- Contains 3 green particles
+- Solvent volume:",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+30,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,5.221999973990023,"Looking at the molecular structure shown:
+- There are 2 hydrogen atoms (H) shown in gray
+- There are 2 oxygen atoms (",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+31,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,UNKNOWN,UNKNOWN,False,5.367670160951093,"Looking at the molecular model shown, I can see:
+- 2 dark gray spheres (representing carbon atoms)
+- 6 light gray",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+32,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.334390356903896,"Looking at the molecular models:
+
+- Oxygen: Shows two red atoms bonded together (O₂)
+- Fluoromethane: Shows",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+33,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.4035834348760545,"I need to analyze the molecular structure shown in the image to determine whether ethanol is an elementary substance or a compound.
+
+The image shows a ball-an",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+34,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,B,B,False,5.189612367190421,"Looking at the molecular structure in the image, I can see:
+- One central atom labeled ""B"" (Boron)
+- Three atoms labele",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+35,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.004554723855108,"Looking at the diagram, I can see two rectangular containers divided by a permeable membrane (shown as a dashed line in the middle).
+
+In the top",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+36,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.984697584994137,"I need to count the purple particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Purple particles: 9
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+37,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.295224572066218,"Looking at the diagram, I can see two rectangular containers divided by a permeable membrane (shown as a dashed line in the middle).
+
+In the top",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+38,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,4.890165591146797,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 50 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+39,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.230455482145771,"I need to compare the concentration of blue particles in both solutions.
+
+Solution A:
+- Volume: 30 mL
+- Number of blue particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+40,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.051387703977525,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+41,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,B,B,True,4.107566151069477,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+42,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.610499962931499,"Looking at the diagram, I can see:
+
+Top image: 
+- Left side has 2 yellow dots (solute particles)
+- Right",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+43,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.638128638966009,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Chemical reactions', 'grade': 'grade7'}"
+44,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.0654284548945725,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+45,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.104379405966029,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Green particles: 8
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+46,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.981347302906215,"I need to count the yellow particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 50 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+47,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,C,C,False,5.609963641036302,"Looking at the three molecular models:
+
+1. Chloromethane - contains carbon (C), hydrogen (H), and chlorine (Cl)",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+48,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.408401686931029,"Looking at the molecular models:
+
+- Bromine shows two identical red atoms bonded together (Br₂)
+- Trichlorof",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+49,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.846890269080177,"I need to compare the concentration of pink particles in both solutions.
+
+Solution A:
+- Contains 2 pink particles
+- Volume: 30",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+50,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,6.856997638009489,"Looking at the image, I can see a molecular structure showing potassium bromide (KBr). The legend indicates that K (potassium)",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+51,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.035968384006992,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+52,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.562656595138833,"I need to analyze the concentration of purple particles in both solutions.
+
+Looking at the image:
+- Solution A: Contains 2 purple particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+53,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.942487352993339,"Looking at the diagram, I can see:
+
+Top image: The left side has 5 yellow dots (solute particles) and the right side has",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+54,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,4.991912655998021,"I need to count the yellow particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 25 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+55,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.2928825239650905,"I need to count the yellow particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Contains 9 yellow particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+56,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.55426839296706,"I need to count the purple particles in each solution and compare their concentrations.
+
+Solution A: Contains 2 purple particles in 30 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+57,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,4.744213583180681,"I need to count the yellow particles in each solution and calculate their concentrations.
+
+Solution A:
+- Volume: 45 mL
+- Number",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+58,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.3313426580280066,"I need to count the yellow particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Contains 6 yellow particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+59,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,5.683487470028922,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+60,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.130924395052716,"I need to analyze the concentration of yellow particles in both solutions.
+
+Solution A:
+- Volume: 30 mL
+- Number of yellow particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+61,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.584923485992476,"Looking at the molecular model of phosphine, I can see it consists of one phosphorus atom (P, shown in orange) bonded to three hydrogen atoms",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+62,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.608111554989591,"I need to count the green particles in each solution and consider their volumes to determine concentration.
+
+Solution A:
+- Contains 5 green particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+63,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,6.502250259043649,"I need to analyze the concentration of green particles in both solutions.
+
+Looking at the image:
+- Solution A: Contains 2 green particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+64,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.240522550884634,"Looking at the diagram, I can see two rectangular containers divided by a permeable membrane (shown as a dashed line in the middle).
+
+In the top",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+65,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,6.4006698441226035,"I need to analyze the concentration of pink particles in both solutions.
+
+Solution A:
+- Contains 5 pink particles
+- Solvent volume:",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+66,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.087517716921866,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+67,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,UNKNOWN,UNKNOWN,False,5.2204423409421,"I need to analyze the molecular structure shown in the image.
+
+The image shows:
+- One central orange atom labeled ""P"" (phosphorus)",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+68,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.43761221296154,"Looking at the diagram, I can see two rectangular containers divided by a permeable membrane (shown as a dashed line in the middle).
+
+In the top",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+69,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.950647014891729,"I need to analyze the concentration of blue particles in both solutions.
+
+Looking at the image:
+- Solution A: Contains 4 blue particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+70,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.220527949044481,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Blue particles: 9
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+71,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,11.561770086875185,"I need to analyze the molecular structure shown in the image to determine if hydrazine is an elementary substance or a compound.
+
+Looking at the image, I",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade8'}"
+72,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,UNKNOWN,UNKNOWN,False,5.412396222818643,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+73,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.721913143992424,"I need to compare the concentration of purple particles in both solutions.
+
+Solution A:
+- Has 8 purple particles
+- Solvent volume:",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+74,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.038752167019993,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+75,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.081900459015742,"I need to analyze the concentration of pink particles in both solutions.
+
+Solution A:
+- Volume: 35 mL
+- Number of pink particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+76,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,A,A,False,5.799751652171835,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Green particles: 8
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+77,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.996230300050229,"I need to analyze the concentration of green particles in both solutions.
+
+Solution A:
+- Contains 3 green particles
+- Solvent volume:",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+78,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.24527487414889,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+79,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.556705578928813,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+80,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,4.912173063959926,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+81,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,6.783475130097941,"Looking at the molecule shown in the image:
+- There is one yellow sphere labeled ""S"" (sulfur atom)
+- There are two gray spher",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+82,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,7.727716794004664,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+83,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,6.431983776157722,"I need to analyze the concentration of green particles in both solutions.
+
+Looking at the image:
+- Solution A: Contains 2 green particles in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+84,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.44969498901628,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Contains 6 blue particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+85,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.037136981030926,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Green particles: 8
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+86,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.616449502063915,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Contains 3 green particles
+-",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+87,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.362172078108415,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Blue particles: 9
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+88,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,C,C,True,5.61105657601729,"Looking at the molecular models:
+
+- Acetaldehyde: Contains multiple elements (C, H, O) - this is a compound
+-",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+89,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,B,B,True,4.2459048519376665,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+90,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,A,A,False,5.01272652996704,"I need to count the green particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Volume: 35 mL",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+91,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,C,UNKNOWN,UNKNOWN,False,4.890989845152944,"I need to identify which molecule is an elementary substance. An elementary substance is made up of only one type of element.
+
+Looking at the three molecules:",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+92,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,B,B,B,True,4.634568772977218,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+93,anthropic/claude-opus-4,anthropic/claude-opus-4,scienceqa,rotate,10,rotate_10,A,A,A,True,5.573016860987991,"I need to count the blue particles in each solution and consider the volumes to determine concentration.
+
+Solution A:
+- Blue particles: 8
+- Volume",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"

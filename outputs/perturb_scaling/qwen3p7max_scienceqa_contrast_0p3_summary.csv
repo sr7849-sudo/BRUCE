@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,benchmark_time_sec,avg_latency_sec
+Qwen3.7-Max,qwen/qwen3.7-max,scienceqa,contrast,0.3,contrast_0p3,94,41,0.43617021276595747,43.61702127659575,3.2702725045382977,0.03292832230316832

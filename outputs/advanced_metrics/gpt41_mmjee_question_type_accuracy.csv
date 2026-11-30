@@ -1,0 +1,3 @@
+model,question_type,num_questions,correct,accuracy,accuracy_percent
+GPT-4.1,MCQ-Multiple,26,7,0.2692307692307692,26.923076923076923
+GPT-4.1,MCQ-Single,20,7,0.35,35.0

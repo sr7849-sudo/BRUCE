@@ -1,0 +1,48 @@
+#!/bin/bash
+#SBATCH --job-name=claude_trci
+#SBATCH --output=/scratch/%u/vlm_chem_eval/logs/claude_trci_%A_%a.out
+#SBATCH --error=/scratch/%u/vlm_chem_eval/logs/claude_trci_%A_%a.err
+#SBATCH --time=08:00:00
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8G
+#SBATCH --array=0-39%5
+
+source ~/.bashrc
+
+if command -v conda >/dev/null 2>&1; then
+    eval "$(conda shell.bash hook)"
+else
+    source ~/miniconda3/etc/profile.d/conda.sh
+fi
+
+conda activate molmo
+
+export OPENROUTER_API_KEY=$OPENROUTER_API_KEY
+
+BASE=/scratch/$USER/vlm_chem_eval
+
+DATASETS=("scienceqa" "mmjee")
+DIRECTIONS=("topdown" "bottomup" "lefttoright" "righttoleft")
+SEVERITIES=("0.0" "0.2" "0.4" "0.6" "0.8")
+
+DID=$((SLURM_ARRAY_TASK_ID / 20))
+REM=$((SLURM_ARRAY_TASK_ID % 20))
+DIRID=$((REM / 5))
+SEVID=$((REM % 5))
+
+DATASET=${DATASETS[$DID]}
+DIRECTION=${DIRECTIONS[$DIRID]}
+SEVERITY=${SEVERITIES[$SEVID]}
+
+echo "===================================="
+echo "DATASET=$DATASET"
+echo "DIRECTION=$DIRECTION"
+echo "SEVERITY=$SEVERITY"
+echo "===================================="
+
+python $BASE/scripts/analysis/run_claude_spatial_traversal.py \
+  --dataset "$DATASET" \
+  --perturb_type "$DIRECTION" \
+  --severity "$SEVERITY" \
+  --max_samples -1 \
+  --out_dir $BASE/outputs/spatial_reasoning_diagnostics

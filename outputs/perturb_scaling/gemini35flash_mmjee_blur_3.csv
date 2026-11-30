@@ -1,0 +1,61 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,C,A,A,False,3.7054239977151155,REASONING: Below the critical micelle,REASONING: Below the critical micelle,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,3.3066797833889723,C_6H_4-,C_6H_4-,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,A,A,False,3.8800345547497272,"H_{12}O$:
+$","H_{12}O$:
+$",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AC,H,H,False,3.3543805181980133,"group and replaces it with $H$,","group and replaces it with $H$,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AB,A,A,False,2.925577098503709,REASONING: Option A yields mes,REASONING: Option A yields mes,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,A,A,False,3.6041869428008795,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,3.2624387349933386,REASONING: The symmetric bell curve,REASONING: The symmetric bell curve,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,C,A,A,False,5.828543357551098,REASONING: By determining the,REASONING: By determining the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,D,A,A,False,3.418381802737713,"CH$).
+  - Carbon 4 has","CH$).
+  - Carbon 4 has",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,C,A,A,False,3.9138531535863876,"C2:
+- OH","C2:
+- OH",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,ABC,A,A,False,2.908991051837802,REASONING: Analyzing the acidity,REASONING: Analyzing the acidity,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,BD,C,C,False,3.17685230076313,_3C-C(,_3C-C(,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AC,A,A,False,3.386319948360324,REASONING: By analyzing the,REASONING: By analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,ABC,A,A,False,3.254247834905982,"II).
+- Figure III: Downward","II).
+- Figure III: Downward",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,A,A,A,True,2.9109986312687397,REASONING: The reaction of tert-,REASONING: The reaction of tert-,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,A,A,False,3.5001504998654127,REASONING: Analyzing the basicity,REASONING: Analyzing the basicity,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,BC,A,A,False,3.593003798276186,An analysis of the chemical transformations of compound **,An analysis of the chemical transformations of compound **,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,2.9134654849767685,REASONING: The reaction of a,REASONING: The reaction of a,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,3.7520564198493958,REASONING: The most stable conformation,REASONING: The most stable conformation,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,2.8153259214013815,X$ in the center of,X$ in the center of,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,H,H,False,3.705449340865016,text{H}-\text,text{H}-\text,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AD,A,A,False,3.9074966721236706,REASONING: The reaction,REASONING: The reaction,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,ABD,A,A,False,3.030008951202035,REASONING: By analyzing the,REASONING: By analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,A,A,A,True,3.222610494121909,"2
+- (ii) 1","2
+- (ii) 1",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,D,A,A,False,4.203642012551427,"$
+Wait, let's","$
+Wait, let's",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AB,A,A,False,2.9838509801775217,", \text{KOH",", \text{KOH",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,A,A,False,3.6236186902970076,"W = LiAlH_4$,","W = LiAlH_4$,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,BCD,A,A,False,3.3551258128136396,"Then, hydrolysis with $NaOH$ followed by","Then, hydrolysis with $NaOH$ followed by",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,ABC,A,A,False,3.0462154746055603,REASONING: Analyzing the reaction sequence starting,REASONING: Analyzing the reaction sequence starting,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,C,A,A,False,3.5089189913123846,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AC,A,A,False,3.703385228291154,H_5-CH_2-,H_5-CH_2-,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,3.8478897139430046,H_5-,H_5-,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,C,A,A,False,4.384435128420591,\pi_{2p_x}^,\pi_{2p_x}^,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,3.385942354798317,"."" This is incorrect because P","."" This is incorrect because P",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,A,A,A,True,4.26902468688786,REASONING: The disaccharide X is,REASONING: The disaccharide X is,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,A,A,False,3.2279575653374195,"Yes, a tert-butyl group on","Yes, a tert-butyl group on",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,3.468847768381238,REASONING: Aspartame is a,REASONING: Aspartame is a,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,ABD,A,A,False,3.6546095591038465,_3CCOCH_3,_3CCOCH_3,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,D,A,A,False,2.8090674560517073,\text{ atm}}$ **benzene**,\text{ atm}}$ **benzene**,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,CD,A,A,False,3.2243586611002684,CH_2-,CH_2-,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,2.9225724805146456,s look at the top of the ring in,s look at the top of the ring in,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,B,A,A,False,6.130392184481025,REASONING: By identifying P,REASONING: By identifying P,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,D,A,A,False,3.7261005267500877,"carbon atoms.
+- Carbonyl carbon of","carbon atoms.
+- Carbonyl carbon of",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,C,A,A,False,3.1395958866924047,} + \text{NaCN} \,} + \text{NaCN} \,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,AC,A,A,False,3.2057797480374575,REASONING: Analyzing the reaction sequence,REASONING: Analyzing the reaction sequence,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,3,blur_3,BC,A,A,False,3.0277869012206793,REASONING: Analyzing the,REASONING: Analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

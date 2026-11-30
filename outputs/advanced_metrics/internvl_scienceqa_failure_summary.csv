@@ -1,0 +1,4 @@
+model,failure_type,count,percentage
+internvl_scienceqa,chemistry_concept_error,1,8.333333333333332
+internvl_scienceqa,diagram_graph_interpretation,10,83.33333333333334
+internvl_scienceqa,ocr_or_visual_parsing,1,8.333333333333332

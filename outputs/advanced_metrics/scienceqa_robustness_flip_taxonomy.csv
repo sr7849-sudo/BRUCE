@@ -1,0 +1,161 @@
+dataset,model,perturbation,idx,ground_truth,clean_prediction,perturbed_prediction,failure_type,confidence,brief_reason,raw_output
+ScienceQA-Chemistry,GPT-4.1,blur,18,B,B,A,ocr_or_visual_parsing,0.95,"The blur perturbation likely made it difficult for the model to accurately count or distinguish the green particles, leading to a misreading of the visual details necessary to determine concentration.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately count or distinguish the green particles, leading to a misreading of the visual details necessary to determine concentration.""
+}"
+ScienceQA-Chemistry,GPT-4.1,blur,38,C,C,B,ocr_or_visual_parsing,0.95,"The blur perturbation likely made it difficult for the model to accurately count the blue particles in each solution, leading to an incorrect answer.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately count the blue particles in each solution, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,GPT-4.1,blur,45,B,B,A,ocr_or_visual_parsing,0.95,Blur likely made it difficult for the model to accurately count or distinguish the green particles in each solution.,"{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""Blur likely made it difficult for the model to accurately count or distinguish the green particles in each solution.""
+}"
+ScienceQA-Chemistry,GPT-4.1,blur,76,C,C,A,ocr_or_visual_parsing,0.95,"The blur perturbation likely made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a misreading of the visual details.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a misreading of the visual details.""
+}"
+ScienceQA-Chemistry,GPT-4.1,blur,93,A,A,C,ocr_or_visual_parsing,0.95,Blur likely made it difficult for the model to accurately count or distinguish the number of blue particles in each solution.,"{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""Blur likely made it difficult for the model to accurately count or distinguish the number of blue particles in each solution.""
+}"
+ScienceQA-Chemistry,GPT-4.1,low_contrast,76,C,C,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a failure to ground the visual evidence to the question.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a failure to ground the visual evidence to the question.""
+}"
+ScienceQA-Chemistry,GPT-4.1,crop,45,B,B,C,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed some green particles, causing the model to incorrectly judge the concentrations as equal.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed some green particles, causing the model to incorrectly judge the concentrations as equal.""
+}"
+ScienceQA-Chemistry,GPT-4.1,crop,69,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly connect the visual evidence (equal number of blue particles and solvent volume) to the question after cropping, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly connect the visual evidence (equal number of blue particles and solvent volume) to the question after cropping, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,GPT-4.1,crop,83,B,B,A,visual_grounding_failure,0.95,"The crop perturbation likely obscured or altered the visual evidence needed to correctly count the green particles in each solution, causing the model to misidentify which solution had the higher concentration.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or altered the visual evidence needed to correctly count the green particles in each solution, causing the model to misidentify which solution had the higher concentration.""
+}"
+ScienceQA-Chemistry,GPT-4.1,crop,87,A,A,C,visual_grounding_failure,0.95,"The model failed to correctly connect the visual evidence (equal number of blue particles and solvent volume) to the question after cropping, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly connect the visual evidence (equal number of blue particles and solvent volume) to the question after cropping, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,GPT-4.1,crop,93,A,A,B,visual_grounding_failure,0.95,"The crop perturbation likely obscured or altered the visible count of blue particles, causing the model to incorrectly connect the visual evidence to the question about concentration.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or altered the visible count of blue particles, causing the model to incorrectly connect the visual evidence to the question about concentration.""
+}"
+ScienceQA-Chemistry,GPT-4.1,rotate,22,B,B,C,visual_grounding_failure,0.95,"After rotation, the model failed to correctly associate the number of yellow particles in each solution with their respective labels, leading to an incorrect comparison of concentrations.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""After rotation, the model failed to correctly associate the number of yellow particles in each solution with their respective labels, leading to an incorrect comparison of concentrations.""
+}"
+ScienceQA-Chemistry,GPT-4.1,rotate,38,C,C,B,visual_grounding_failure,0.95,"After rotation, the model failed to correctly associate the number of blue particles in each solution with the correct label, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""After rotation, the model failed to correctly associate the number of blue particles in each solution with the correct label, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,GPT-4.1,rotate,45,B,B,A,visual_grounding_failure,0.95,"After rotation, the model failed to correctly associate the higher number of green particles in Solution B with the correct label, leading to a grounding error.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""After rotation, the model failed to correctly associate the higher number of green particles in Solution B with the correct label, leading to a grounding error.""
+}"
+ScienceQA-Chemistry,GPT-4.1,rotate,87,A,A,C,ocr_or_visual_parsing,0.95,"The rotation likely disrupted the model's ability to correctly parse or count the blue particles or read the solution labels, leading to an incorrect answer.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation likely disrupted the model's ability to correctly parse or count the blue particles or read the solution labels, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,blur,76,C,C,B,ocr_or_visual_parsing,0.95,"The blur perturbation likely made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a failure in extracting the correct visual details.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a failure in extracting the correct visual details.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,blur,87,A,A,B,ocr_or_visual_parsing,0.95,"The blur likely made it difficult for the model to accurately count or distinguish the blue particles in each solution, leading to an incorrect answer.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur likely made it difficult for the model to accurately count or distinguish the blue particles in each solution, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,blur,90,B,B,A,ocr_or_visual_parsing,0.95,"The blur perturbation likely made it difficult for the model to accurately count the green particles in each solution, leading to a failure in extracting the correct visual details.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately count the green particles in each solution, leading to a failure in extracting the correct visual details.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,low_contrast,36,C,C,A,visual_grounding_failure,0.95,"The low contrast perturbation made it difficult for the model to accurately count or distinguish the purple particles in each solution, leading to a failure to ground the visual evidence to the question.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation made it difficult for the model to accurately count or distinguish the purple particles in each solution, leading to a failure to ground the visual evidence to the question.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,low_contrast,76,C,C,B,visual_grounding_failure,0.95,"Low contrast made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a failure to ground the visual evidence to the question.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""Low contrast made it difficult for the model to accurately count or distinguish the green particles in each solution, leading to a failure to ground the visual evidence to the question.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,crop,25,A,A,B,ocr_or_visual_parsing,0.95,"The crop likely obscured or removed key visual/textual information (e.g., the legend or part of the structure), causing the model to misidentify silicon carbide as an elementary substance instead of a compound.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop likely obscured or removed key visual/textual information (e.g., the legend or part of the structure), causing the model to misidentify silicon carbide as an elementary substance instead of a compound.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,crop,60,A,A,C,visual_grounding_failure,0.95,The model failed to correctly connect the visual evidence (number of yellow particles in each solution) to the question after the crop perturbation.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly connect the visual evidence (number of yellow particles in each solution) to the question after the crop perturbation.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,crop,76,C,C,B,visual_grounding_failure,0.95,"The crop perturbation likely caused the model to misinterpret or miss the visual evidence needed to compare the concentration of green particles, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely caused the model to misinterpret or miss the visual evidence needed to compare the concentration of green particles, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,crop,87,A,A,C,visual_grounding_failure,0.95,"The model failed to correctly connect the visual evidence (equal number of blue particles and solvent volume) to the question after cropping, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly connect the visual evidence (equal number of blue particles and solvent volume) to the question after cropping, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,crop,90,B,B,A,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed some green particles, causing the model to incorrectly judge the concentration and fail to ground its answer in the correct visual evidence.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed some green particles, causing the model to incorrectly judge the concentration and fail to ground its answer in the correct visual evidence.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,10,B,B,A,ocr_or_visual_parsing,0.95,"The rotation likely disrupted the model's ability to correctly read or parse the number of blue particles in each solution, leading to an incorrect comparison.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation likely disrupted the model's ability to correctly read or parse the number of blue particles in each solution, leading to an incorrect comparison.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,36,C,C,A,visual_grounding_failure,0.95,"After rotation, the model failed to correctly associate the number of purple particles in each solution with the corresponding label, leading to an incorrect comparison of concentrations.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""After rotation, the model failed to correctly associate the number of purple particles in each solution with the corresponding label, leading to an incorrect comparison of concentrations.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,52,B,B,A,visual_grounding_failure,0.95,"After rotation, the model failed to correctly associate the visual evidence (equal number of purple particles and solvent volume) with the question, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""After rotation, the model failed to correctly associate the visual evidence (equal number of purple particles and solvent volume) with the question, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,69,C,C,B,visual_grounding_failure,0.95,"The model failed to correctly associate the number of blue particles and solvent volume with the correct solution after rotation, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the number of blue particles and solvent volume with the correct solution after rotation, leading to an incorrect comparison.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,76,C,C,A,visual_grounding_failure,0.95,The model failed to correctly associate the visual evidence (number of green particles in each solution) with the corresponding solution after the image was rotated.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence (number of green particles in each solution) with the corresponding solution after the image was rotated.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,87,A,A,B,ocr_or_visual_parsing,0.95,"Rotation likely disrupted the model's ability to correctly parse or count the blue particles in each solution, leading to an incorrect answer.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""Rotation likely disrupted the model's ability to correctly parse or count the blue particles in each solution, leading to an incorrect answer.""
+}"
+ScienceQA-Chemistry,InternVL2.5-8B,rotate,90,B,B,C,visual_grounding_failure,0.95,"After rotation, the model failed to correctly associate the number of green particles in each solution with the corresponding label, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""After rotation, the model failed to correctly associate the number of green particles in each solution with the corresponding label, leading to an incorrect answer.""
+}"

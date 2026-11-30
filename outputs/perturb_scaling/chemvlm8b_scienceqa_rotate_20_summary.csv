@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb
+ChemVLM-8B,/scratch/sr7849/models/ChemVLM-8B,scienceqa,rotate,20,rotate_20,94,61,0.648936170212766,64.8936170212766,0,0,10.780529579147696,40.811115477234125,0.4333181050705149,16.00806999206543,16.5

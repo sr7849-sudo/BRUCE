@@ -1,0 +1,125 @@
+idx,model,question,ground_truth,prediction,correct,raw_output,latency_sec,output_tokens_est,tokens_per_sec_est
+0,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,1.2588178613223135,1,0.79439610028218
+1,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,A,False,A,0.8751032240688801,1,1.1427223354867782
+2,InternVL2.5-8B,"Complete the statement.
+Hydrogen is ().",A,A,True,A,0.8715222920291126,1,1.147417580876515
+3,InternVL2.5-8B,"Complete the statement.
+Ethane is ().",B,B,True,B,0.869854792021215,1,1.1496171650401288
+4,InternVL2.5-8B,Which solution has a higher concentration of pink particles?,B,B,True,B,0.8713822942227125,1,1.147601926995793
+5,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,A,False,A,0.8722348567098379,1,1.1464802080624314
+6,InternVL2.5-8B,"Complete the statement.
+Beryllium is ().",A,A,True,A,0.8690628977492452,1,1.1506647017032532
+7,InternVL2.5-8B,Which solution has a higher concentration of green particles?,C,C,True,C,0.8732964140363038,1,1.1450865753336634
+8,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,0.87503802170977,1,1.1428074840063087
+9,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,0.8734259870834649,1,1.1449167013443118
+10,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,B,B,True,B,0.8738139141350985,1,1.144408419027981
+11,InternVL2.5-8B,Which solution has a higher concentration of green particles?,C,C,True,C,0.8719026641920209,1,1.1469170138695297
+12,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,B,B,True,B,0.8732697842642665,1,1.1451214939750884
+13,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,A,False,A,0.9373331177048385,1,1.0668565754388453
+14,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,B,B,True,B,0.8721967078745365,1,1.1465303537282414
+15,InternVL2.5-8B,Which solution has a higher concentration of purple particles?,B,B,True,B,0.8712062640115619,1,1.1478338038978206
+16,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,B,B,True,B,0.8712339540943503,1,1.1477973227518459
+17,InternVL2.5-8B,Which solution has a higher concentration of pink particles?,C,C,True,C,0.8719041249714792,1,1.1469150923362255
+18,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,B,True,B,0.8709043217822909,1,1.1482317574834362
+19,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,B,B,True,B,0.8728211428970098,1,1.1457101012480821
+20,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,B,B,True,B,0.8718634038232267,1,1.1469686600158682
+21,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,A,A,True,A,0.8713847510516644,1,1.1475986913853053
+22,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,B,B,True,B,0.8720683860592544,1,1.1466990616628694
+23,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,False,B,0.9347999338060617,1,1.0697476153303462
+24,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,B,B,True,B,0.8721576048992574,1,1.1465817581393556
+25,InternVL2.5-8B,"Complete the statement.
+Silicon carbide is ().",A,A,True,A,0.8691675271838903,1,1.1505261859471532
+26,InternVL2.5-8B,Which solution has a higher concentration of pink particles?,B,B,True,B,0.8725610896945,1,1.1460515622466259
+27,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,0.8735971977002919,1,1.1446923165876197
+28,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,False,B,0.9340118989348412,1,1.0706501717380823
+29,InternVL2.5-8B,Which solution has a higher concentration of green particles?,A,A,True,A,0.8719732668250799,1,1.14682414936994
+30,InternVL2.5-8B,Select the chemical formula for this molecule.,C,C,True,C,0.8747615828178823,1,1.1431686297638786
+31,InternVL2.5-8B,"Complete the statement.
+Ethane is ().",B,B,True,B,0.8698965287767351,1,1.149562007571428
+32,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,A,A,True,A,0.8731237589381635,1,1.1453130094823385
+33,InternVL2.5-8B,"Complete the statement.
+Ethanol is ().",B,B,True,B,0.8705785302445292,1,1.1486614535728543
+34,InternVL2.5-8B,Select the chemical formula for this molecule.,A,A,True,A,0.8721747631207108,1,1.1465592015319501
+35,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,True,A,0.9353198101744056,1,1.0691530203059996
+36,InternVL2.5-8B,Which solution has a higher concentration of purple particles?,C,A,False,A,0.8717865003272891,1,1.1470698383429618
+37,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,False,B,0.9341923608444631,1,1.070443349693044
+38,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,C,C,True,C,0.8718681558966637,1,1.146962408521
+39,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,B,B,True,B,0.8724748720414937,1,1.1461648146497467
+40,InternVL2.5-8B,"Complete the statement.
+Nickel is ().",A,A,True,A,0.8703459962271154,1,1.1489683463070146
+41,InternVL2.5-8B,"Complete the statement.
+Hydrogen fluoride is ().",B,B,True,B,0.8719118982553482,1,1.1469048673391768
+42,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,False,B,0.9342850302346051,1,1.0703371751005082
+43,InternVL2.5-8B,Which of the following statements is true?,A,A,True,A,0.8755169222131371,1,1.1421823777799678
+44,InternVL2.5-8B,"Complete the statement.
+Iodine is ().",A,A,True,A,0.8704277211800218,1,1.1488604690166804
+45,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,B,True,B,0.8715558280237019,1,1.1473734301881175
+46,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,A,B,False,B,0.872350406832993,1,1.1463283471494325
+47,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,A,A,True,A,0.8726386511698365,1,1.1459496994081413
+48,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,A,A,True,A,0.8728209878318012,1,1.1457103047947184
+49,InternVL2.5-8B,Which solution has a higher concentration of pink particles?,C,C,True,C,0.8726894981227815,1,1.1458829310437133
+50,InternVL2.5-8B,"Complete the statement.
+Potassium bromide is ().",B,B,True,B,0.8704672059975564,1,1.1488083561447888
+51,InternVL2.5-8B,"Complete the statement.
+Chloroform is ().",A,A,True,A,0.8707906738854945,1,1.1483816145365562
+52,InternVL2.5-8B,Which solution has a higher concentration of purple particles?,B,B,True,B,0.8714674497023225,1,1.147489789023769
+53,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,True,A,0.9351954581215978,1,1.0692951845687602
+54,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,C,C,True,C,0.8723572911694646,1,1.146319300729888
+55,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,A,A,True,A,0.8704013293609023,1,1.1488953041170749
+56,InternVL2.5-8B,Which solution has a higher concentration of purple particles?,B,B,True,B,0.8712448230944574,1,1.1477830036891747
+57,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,B,C,False,C,0.8715151329524815,1,1.1474270063587342
+58,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,B,A,False,A,0.8716918909922242,1,1.1471943359043135
+59,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,0.872462147846818,1,1.146181530588963
+60,InternVL2.5-8B,Which solution has a higher concentration of yellow particles?,A,A,True,A,0.872318655718118,1,1.1463700718136896
+61,InternVL2.5-8B,"Complete the statement.
+Phosphine is ().",A,A,True,A,0.8701242180541158,1,1.149261196563784
+62,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,B,True,B,0.8721798951737583,1,1.1465524549849628
+63,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,B,True,B,0.8714616312645376,1,1.1474974504028896
+64,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,B,True,B,0.9329424491152167,1,1.0718774785608471
+65,InternVL2.5-8B,Which solution has a higher concentration of pink particles?,B,B,True,B,0.8700659577734768,1,1.1493381519707173
+66,InternVL2.5-8B,"Complete the statement.
+Hydrogen peroxide is ().",A,A,True,A,0.8703263849020004,1,1.148994236354906
+67,InternVL2.5-8B,Select the chemical formula for this molecule.,B,B,True,B,0.8720861547626555,1,1.1466756977378654
+68,InternVL2.5-8B,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,False,B,0.9350309669971466,1,1.0694832955228226
+69,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,C,C,True,C,0.8709675259888172,1,1.148148432818653
+70,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,C,A,False,A,0.870306926779449,1,1.149019925304372
+71,InternVL2.5-8B,"Complete the statement.
+Hydrazine is ().",B,B,True,B,0.868666775058955,1,1.151189418902469
+72,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,A,A,True,A,0.871157213114202,1,1.1478984331946382
+73,InternVL2.5-8B,Which solution has a higher concentration of purple particles?,A,A,True,A,0.8728452920913696,1,1.1456784026456315
+74,InternVL2.5-8B,"Complete the statement.
+Iodine is ().",A,A,True,A,0.8705964549444616,1,1.1486378037960119
+75,InternVL2.5-8B,Which solution has a higher concentration of pink particles?,C,C,True,C,0.8709980240091681,1,1.148108230368929
+76,InternVL2.5-8B,Which solution has a higher concentration of green particles?,C,C,True,C,0.8710635653696954,1,1.1480218433606295
+77,InternVL2.5-8B,Which solution has a higher concentration of green particles?,A,A,True,A,0.8705446692183614,1,1.1487061323319263
+78,InternVL2.5-8B,"Complete the statement.
+Oxygen is ().",A,A,True,A,0.8696952681057155,1,1.14982803364919
+79,InternVL2.5-8B,"Complete the statement.
+Gold is ().",A,A,True,A,0.8693140428513288,1,1.1503322743067907
+80,InternVL2.5-8B,"Complete the statement.
+Silver is ().",A,A,True,A,0.8688059286214411,1,1.1510050369784288
+81,InternVL2.5-8B,Select the chemical formula for this molecule.,C,C,True,C,0.8721852628514171,1,1.1465453987731011
+82,InternVL2.5-8B,"Complete the statement.
+Magnesium is ().",A,A,True,A,0.8700687806122005,1,1.1493344230744342
+83,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,B,True,B,0.8718488737940788,1,1.1469877751269415
+84,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,B,B,True,B,0.8720472189597785,1,1.1467268953541874
+85,InternVL2.5-8B,Which solution has a higher concentration of green particles?,A,A,True,A,0.8713434017263353,1,1.147653150317964
+86,InternVL2.5-8B,Which solution has a higher concentration of green particles?,A,A,True,A,0.8718450549058616,1,1.1469927992055606
+87,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,A,B,False,B,0.8705415730364621,1,1.1487102178382878
+88,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,0.8713503568433225,1,1.1476439897525743
+89,InternVL2.5-8B,"Complete the statement.
+Carbon tetrachloride is ().",B,B,True,B,0.8716204948723316,1,1.147288304810309
+90,InternVL2.5-8B,Which solution has a higher concentration of green particles?,B,B,True,B,0.871475129853934,1,1.1474796764052322
+91,InternVL2.5-8B,Look at the models of molecules below. Select the elementary substance.,C,C,True,C,0.8724617953412235,1,1.1461819936870654
+92,InternVL2.5-8B,"Complete the statement.
+Calcium oxide is ().",B,B,True,B,0.8700001928955317,1,1.1494250325069508
+93,InternVL2.5-8B,Which solution has a higher concentration of blue particles?,A,A,True,A,0.8715023049153388,1,1.1474438958565278

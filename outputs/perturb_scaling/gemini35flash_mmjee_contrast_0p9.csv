@@ -1,0 +1,59 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,C,A,A,False,4.240239219740033,REASONING: Below the critical micelle,REASONING: Below the critical micelle,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,4.5460334867239,$ is around 4.,$ is around 4.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,3.4629305470734835,REASONING:,REASONING:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AC,A,A,False,3.7520306669175625,"$.
+So, (A) produces propane","$.
+So, (A) produces propane",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AB,A,A,False,3.3602281361818314,REASONING: Option A yields mesity,REASONING: Option A yields mesity,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,3.4664206840097904,}\text{CHO}$ group.,}\text{CHO}$ group.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,3.5671108663082123,REASONING: The symmetric distribution curve shown,REASONING: The symmetric distribution curve shown,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,C,A,A,False,3.3974211625754833,REASONING: By determining the IUP,REASONING: By determining the IUP,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,D,A,A,False,3.465680168941617,REASONING: The structure,REASONING: The structure,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,C,A,A,False,4.265979498624802,REASONING: By determining the absolute,REASONING: By determining the absolute,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,ABC,A,A,False,3.463937532156706,REASONING: Analyzing the statements,REASONING: Analyzing the statements,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,BD,A,A,False,2.945726027712226,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AC,A,A,False,2.918652692809701,$^+$ or M,$^+$ or M,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,ABC,A,A,False,4.706856891512871,X$ (Figure III):,X$ (Figure III):,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,A,A,A,True,6.144250484183431,"$:
+For a first-order reaction","$:
+For a first-order reaction",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,4.649620331823826,REASONING: Analyzing the steric inhibition of,REASONING: Analyzing the steric inhibition of,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,BC,A,A,False,2.867320230230689,- 12/2 =,- 12/2 =,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,3.6752717066556215,REASONING: The reaction of a,REASONING: The reaction of a,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,3.023803036659956,"(Wait, looking at the","(Wait, looking at the",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,3.5641096401959658,REASONING: The,REASONING: The,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,3.383040888234973,text{OH}$ (right),text{OH}$ (right),MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AD,A,A,False,5.2962330766022205,Cl}_2$) gives a white precipitate,Cl}_2$) gives a white precipitate,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,ABD,A,A,False,7.869528179988265,REASONING: Analyzing the,REASONING: Analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,A,A,A,True,3.3933572564274073,REASONING: Comparing the s,REASONING: Comparing the s,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,D,A,A,False,3.521450437605381,").
+
+2. **Propagation steps",").
+
+2. **Propagation steps",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AB,A,A,False,2.636354075744748,\text{KOH,\text{KOH,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,5.30119444988668,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,BCD,A,A,False,3.2289848178625107,"2$ reaction.
+   Sub","2$ reaction.
+   Sub",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,ABC,A,A,False,3.211890956386924,REASONING: Analyzing the reaction sequence,REASONING: Analyzing the reaction sequence,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,C,A,A,False,3.4105352479964495,C6: CH2OH,C6: CH2OH,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AC,A,A,False,3.3731326330453157,2-CH_2-COOH$,2-CH_2-COOH$,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,3.8570631314069033,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,C,A,A,False,3.5179526768624783,REASONING: For the $\text{,REASONING: For the $\text{,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,2.816200179979205,$(CH_3)_2CH,$(CH_3)_2CH,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,A,A,A,True,6.022502180188894,"92.4^\circ$), resulting","92.4^\circ$), resulting",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,3.3169126603752375,An analysis of the reactions shown in,An analysis of the reactions shown in,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,3.676401063799858,- Aspartame is L-,- Aspartame is L-,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,ABD,A,A,False,3.05297533236444,}\text{CH}_3\,}\text{CH}_3\,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,D,A,A,False,3.1711963303387165,\text{ atm}}$ **benzene,\text{ atm}}$ **benzene,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,CD,A,A,False,3.684224819764495,REASONING: Analyzing the reaction,REASONING: Analyzing the reaction,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,4.831991637125611,REASONING: Depro,REASONING: Depro,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,B,A,A,False,2.7585255168378353,REASONING: By identifying,REASONING: By identifying,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,D,A,A,False,2.808747446164489,REASONING: By analyzing the,REASONING: By analyzing the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,C,A,A,False,4.4949452560395,An analysis of each reaction sequence,An analysis of each reaction sequence,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,AC,A,A,False,2.773800067603588,"NH}_3$.
+     - But","NH}_3$.
+     - But",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,contrast,0.9,contrast_0p9,BC,A,A,False,4.158728061243892,REASONING: Analyzing the reaction sequence,REASONING: Analyzing the reaction sequence,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

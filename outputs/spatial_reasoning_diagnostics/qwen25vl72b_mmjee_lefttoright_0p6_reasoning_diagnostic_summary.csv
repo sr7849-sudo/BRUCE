@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,benchmark_time_sec,avg_latency_sec
+Qwen2.5-VL-72B-Instruct,qwen/qwen2.5-vl-72b-instruct,mmjee,lefttoright,0.6,lefttoright_0p6,46,6,0.13043478260869565,13.043478260869565,0,0,52.923939879983664,1.1495742137827303

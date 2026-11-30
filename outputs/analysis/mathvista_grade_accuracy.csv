@@ -1,0 +1,9 @@
+model,grade,accuracy
+GPT-4.1,college,89.0909090909091
+GPT-4.1,daily life,69.375
+GPT-4.1,elementary school,56.00000000000001
+GPT-4.1,high school,54.18181818181819
+InternVL2.5-8B,daily life,83.125
+InternVL2.5-8B,high school,76.72727272727272
+InternVL2.5-8B,college,69.0909090909091
+InternVL2.5-8B,elementary school,34.0

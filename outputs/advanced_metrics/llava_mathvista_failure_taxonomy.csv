@@ -1,0 +1,501 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+LLaVA-NeXT-Mistral-7B,mathvista,0,C,A,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the angle formed by the intersection of the angle bisectors, which is a geometric property.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the angle formed by the intersection of the angle bisectors, which is a geometric property.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,3,B,E,visual_grounding_failure,1.0,"The model misread the clock image, incorrectly interpreting the time as 'quarter past eight' instead of 'quarter after eight.'","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, incorrectly interpreting the time as 'quarter past eight' instead of 'quarter after eight.'""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,5,D,A,geometric_reasoning_failure,1.0,"The model failed to apply the Pythagorean theorem to relate the areas of the squares on the sides of a right triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the Pythagorean theorem to relate the areas of the squares on the sides of a right triangle, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,9,B,A,visual_grounding_failure,1.0,"The model failed to correctly interpret the food web diagram, missing that the common water flea directly depends on algae, while tilapia has alternative food sources.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the food web diagram, missing that the common water flea directly depends on algae, while tilapia has alternative food sources.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,11,B,A,logical_reasoning_failure,1.0,"The model incorrectly inferred that the experiment compared thin vs. thick wax layers, when it actually compared waxed vs. unwaxed boards, indicating a failure in logical interpretation of the experiment's setup.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly inferred that the experiment compared thin vs. thick wax layers, when it actually compared waxed vs. unwaxed boards, indicating a failure in logical interpretation of the experiment's setup.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,12,B,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret and compare the values from the bar chart to answer the question about the sum of the smallest two bars versus the largest bar.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret and compare the values from the bar chart to answer the question about the sum of the smallest two bars versus the largest bar.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,13,B,A,visual_grounding_failure,0.98,"The model failed to correctly interpret the slopes at x=2 and x=5 from the function plot, which are equal for this absolute value function.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly interpret the slopes at x=2 and x=5 from the function plot, which are equal for this absolute value function.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,14,B,A,statistical_reasoning_failure,1.0,"The model incorrectly identified Periwinkle as the maximum value in the bar chart, failing to accurately interpret and compare the bar heights.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified Periwinkle as the maximum value in the bar chart, failing to accurately interpret and compare the bar heights.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,15,B,A,statistical_reasoning_failure,1.0,"The model incorrectly identified Medium Periwinkle as the smoothest, failing to interpret the scatter plot's data variability and smoothness among the categories.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified Medium Periwinkle as the smoothest, failing to interpret the scatter plot's data variability and smoothness among the categories.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,16,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the bar chart data, failing to compare the lengths of the 'Black' and 'Deep Sky Blue' bars accurately.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the bar chart data, failing to compare the lengths of the 'Black' and 'Deep Sky Blue' bars accurately.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,17,C,A,geometric_reasoning_failure,1.0,"The model failed to apply the geometric property that triangle ABC is a right triangle with AB as the hypotenuse (diameter), leading to an incorrect calculation of the radius.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the geometric property that triangle ABC is a right triangle with AB as the hypotenuse (diameter), leading to an incorrect calculation of the radius.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,18,B,A,geometric_reasoning_failure,1.0,The model made an error in reasoning about the relationships between the angles formed by intersecting chords in the circle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the relationships between the angles formed by intersecting chords in the circle.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,19,B,A,visual_grounding_failure,1.0,"The model failed to correctly identify and count the relevant objects (big red rubber double buses and big green things) in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects (big red rubber double buses and big green things) in the image, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,20,D,A,geometric_reasoning_failure,1.0,The model failed to correctly reason about the geometric properties and angle relationships in the given diagram.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric properties and angle relationships in the given diagram.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,21,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly relate the arc length of the sector to the circumference of the cone's base, which is a geometric reasoning step.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly relate the arc length of the sector to the circumference of the cone's base, which is a geometric reasoning step.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,22,B,A,visual_grounding_failure,1.0,"The model failed to recognize from the plot that the function has jump discontinuities at each integer, as indicated by the open and closed circles, and incorrectly judged the function as continuous everywhere.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize from the plot that the function has jump discontinuities at each integer, as indicated by the open and closed circles, and incorrectly judged the function as continuous everywhere.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,23,B,A,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the geometric relationships and angle properties in the circle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the geometric relationships and angle properties in the circle, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,25,C,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the bar heights in the precipitation chart, failing to identify May as the wettest month.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the bar heights in the precipitation chart, failing to identify May as the wettest month.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,26,C,A,logical_reasoning_failure,1.0,"The model failed to logically infer that if all spider eggs are eaten, no new adults can form, so the adult population would decrease.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to logically infer that if all spider eggs are eaten, no new adults can form, so the adult population would decrease.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,27,B,A,geometric_reasoning_failure,1.0,"The model incorrectly reasoned about the geometric relationships and angle measures in the diagram, leading to the selection of the wrong answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly reasoned about the geometric relationships and angle measures in the diagram, leading to the selection of the wrong answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,28,D,A,logical_reasoning_failure,1.0,"The model incorrectly inferred that a decrease in large roach would directly decrease steelhead population, rather than recognizing that fewer large roach would reduce predation on predatory insects, causing their population to increase.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly inferred that a decrease in large roach would directly decrease steelhead population, rather than recognizing that fewer large roach would reduce predation on predatory insects, causing their population to increase.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,30,B,E,algebraic_reasoning_failure,1.0,"The model failed to correctly set up or solve the proportion equation relating AB and AC, leading to the wrong answer.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the proportion equation relating AB and AC, leading to the wrong answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,31,C,A,geometric_reasoning_failure,1.0,"The model incorrectly reasoned about the angle relationships in the geometric configuration, leading to the selection of 60° instead of the correct 30°.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly reasoned about the angle relationships in the geometric configuration, leading to the selection of 60° instead of the correct 30°.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,33,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply circle angle theorems to relate the given angle ∠ADC to ∠CAB, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply circle angle theorems to relate the given angle ∠ADC to ∠CAB, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,34,B,A,statistical_reasoning_failure,1.0,"The model failed to correctly interpret the scatter plot data to determine which group (Coral or Purple) is the roughest, indicating an error in statistical or data interpretation.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the scatter plot data to determine which group (Coral or Purple) is the roughest, indicating an error in statistical or data interpretation.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,36,B,A,visual_grounding_failure,1.0,The model failed to use the visual information (particle mass and speed) to correctly compare the average kinetic energies and temperatures of the samples.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to use the visual information (particle mass and speed) to correctly compare the average kinetic energies and temperatures of the samples.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,38,A,E,logical_reasoning_failure,1.0,"The model failed to identify the logical pattern in the arrangement and rotation of the colored segments across the grid, leading to an incorrect answer selection.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the logical pattern in the arrangement and rotation of the colored segments across the grid, leading to an incorrect answer selection.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,39,B,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply the Pythagorean theorem to determine the new length of each half of the elastic after the midpoint was lifted, leading to an incorrect calculation of the total elongation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the Pythagorean theorem to determine the new length of each half of the elastic after the midpoint was lifted, leading to an incorrect calculation of the total elongation.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,40,D,E,logical_reasoning_failure,0.95,"The model failed to correctly infer the logical pattern governing the arrangement and transformation of shapes in the matrix, leading to the selection of an incorrect option.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern governing the arrangement and transformation of shapes in the matrix, leading to the selection of an incorrect option.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,41,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the pie chart data, failing to compare the sizes of the Sky Blue and Web Maroon segments accurately.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the pie chart data, failing to compare the sizes of the Sky Blue and Web Maroon segments accurately.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,43,C,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of circles and angles to relate ∠ABC to ∠CDE.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of circles and angles to relate ∠ABC to ∠CDE.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,45,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly relate the area of the circle to the side length of the inscribed square, which is a geometric relationship.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly relate the area of the circle to the side length of the inscribed square, which is a geometric relationship.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,47,G,E,visual_grounding_failure,1.0,"The model failed to correctly identify which line corresponds to 'RFT U13B' at Pretrain Loss 1.80, leading to the wrong answer. This indicates a misreading or misinterpretation of the chart's visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which line corresponds to 'RFT U13B' at Pretrain Loss 1.80, leading to the wrong answer. This indicates a misreading or misinterpretation of the chart's visual information.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,48,B,A,statistical_reasoning_failure,1.0,"The model failed to correctly interpret the table data to determine that at $790, supply exceeds demand, indicating a surplus.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the table data to determine that at $790, supply exceeds demand, indicating a surplus.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,49,B,A,visual_grounding_failure,1.0,"The model failed to correctly identify and count the brown SUVs and brown rubber school buses in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the brown SUVs and brown rubber school buses in the image, leading to an incorrect comparison.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,50,B,A,geometric_reasoning_failure,1.0,"The model failed to recognize that the window is an octagon, which is not a common geometric shape for house windows, indicating an error in geometric shape identification.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the window is an octagon, which is not a common geometric shape for house windows, indicating an error in geometric shape identification.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,51,C,A,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the geometric relationships and angle bisector properties in the triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the geometric relationships and angle bisector properties in the triangle, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,52,D,A,geometric_reasoning_failure,1.0,The model failed to correctly reason about the angle relationships and the angle bisector in the geometric configuration.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the angle relationships and the angle bisector in the geometric configuration.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,53,D,E,visual_grounding_failure,0.95,The model failed to correctly identify which cat in the image was 'white one' and thus selected the wrong option.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify which cat in the image was 'white one' and thus selected the wrong option.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,54,C,A,visual_grounding_failure,1.0,"The model failed to correctly identify 'Linear' as the most erect shape from the visual options, instead choosing 'Lanceolate', indicating a misreading or misinterpretation of the image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify 'Linear' as the most erect shape from the visual options, instead choosing 'Lanceolate', indicating a misreading or misinterpretation of the image.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,56,B,E,visual_grounding_failure,1.0,"The model misread the clock image, confusing 'quarter past six' with 'quarter past' when the correct answer is 'quarter' past six, indicating a failure to correctly interpret the visual time shown.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, confusing 'quarter past six' with 'quarter past' when the correct answer is 'quarter' past six, indicating a failure to correctly interpret the visual time shown.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,57,B,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret and compare the values represented by the bars in the chart.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret and compare the values represented by the bars in the chart.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,58,B,A,visual_grounding_failure,1.0,The model failed to correctly count or identify the big cyan airliners and gray shiny utility bikes in the image.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly count or identify the big cyan airliners and gray shiny utility bikes in the image.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,59,B,A,geometric_reasoning_failure,1.0,The model failed to correctly apply the tangent-secant theorem or Pythagorean theorem to solve for x in the geometric configuration.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the tangent-secant theorem or Pythagorean theorem to solve for x in the geometric configuration.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,62,D,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties relating central angles and the angle at point P outside the circle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties relating central angles and the angle at point P outside the circle.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,63,B,A,visual_grounding_failure,0.95,"The model failed to correctly identify and count the yellow regular buses and small yellow metallic school buses in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the yellow regular buses and small yellow metallic school buses in the image, leading to an incorrect comparison.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,64,D,E,geometric_reasoning_failure,1.0,"The model failed to correctly apply the spatial rotation pattern to predict the next 3D shape, indicating an error in geometric reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the spatial rotation pattern to predict the next 3D shape, indicating an error in geometric reasoning.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,66,B,A,logical_reasoning_failure,1.0,"The model incorrectly inferred that a decrease in caterpillars would cause plants to decrease, rather than increase, failing to apply the correct logic of reduced herbivory leading to more plants.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly inferred that a decrease in caterpillars would cause plants to decrease, rather than increase, failing to apply the correct logic of reduced herbivory leading to more plants.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,67,C,A,geometric_reasoning_failure,0.98,"The model failed to correctly reason about the geometric relationships and perpendicularity in the grid, leading to an incorrect calculation of AD's length.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships and perpendicularity in the grid, leading to an incorrect calculation of AD's length.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,68,C,A,logical_reasoning_failure,1.0,"The model incorrectly inferred that measuring the distance between the road and the concert area could determine the percentage of the park shaded by trees, which is a logical error.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly inferred that measuring the distance between the road and the concert area could determine the percentage of the park shaded by trees, which is a logical error.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,70,B,A,algebraic_reasoning_failure,1.0,"The model failed to recognize that the function f(x) = x^2 is not injective because different x values can yield the same y value, as shown by the horizontal lines intersecting the graph at multiple points.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the function f(x) = x^2 is not injective because different x values can yield the same y value, as shown by the horizontal lines intersecting the graph at multiple points.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,72,B,A,statistical_reasoning_failure,1.0,The model incorrectly interpreted the line plot and failed to identify that Indigo does not have the lowest value; Hot Pink has the lowest value.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the line plot and failed to identify that Indigo does not have the lowest value; Hot Pink has the lowest value.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,74,C,A,geometric_reasoning_failure,0.95,"The model failed to correctly apply geometric relationships between the ladder, wall, and ground to solve for the ladder's length.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships between the ladder, wall, and ground to solve for the ladder's length.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,75,B,A,visual_grounding_failure,1.0,"The model incorrectly identified the pizza as being split in half, failing to accurately interpret the visual evidence that it is cut into multiple slices, not two halves.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified the pizza as being split in half, failing to accurately interpret the visual evidence that it is cut into multiple slices, not two halves.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,76,D,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of parallelograms and angle bisectors to relate DE and AB.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of parallelograms and angle bisectors to relate DE and AB.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,77,B,A,visual_grounding_failure,1.0,"The model failed to use the visual information that both samples have the same average particle speed but different particle masses, which affects kinetic energy and thus temperature.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to use the visual information that both samples have the same average particle speed but different particle masses, which affects kinetic energy and thus temperature.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,78,D,A,visual_grounding_failure,1.0,"The model failed to correctly interpret the visual information in the diagram, misidentifying which leaf base had the smallest base.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, misidentifying which leaf base had the smallest base.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,82,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationships between the parallel lines and the angles in the triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships between the parallel lines and the angles in the triangle, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,83,D,A,logical_reasoning_failure,0.98,"The model incorrectly inferred that the sun would be impacted by an increase in owls, failing to apply logical reasoning about food chain relationships where an increase in owls would most directly impact mice.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model incorrectly inferred that the sun would be impacted by an increase in owls, failing to apply logical reasoning about food chain relationships where an increase in owls would most directly impact mice.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,84,B,A,algebraic_reasoning_failure,1.0,"The model incorrectly identified g(x) = 0.5^x as an odd function, which is an error in understanding the algebraic property of oddness (f(-x) ≠ -f(x)).","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified g(x) = 0.5^x as an odd function, which is an error in understanding the algebraic property of oddness (f(-x) ≠ -f(x)).""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,86,C,A,geometric_reasoning_failure,1.0,The model failed to correctly apply the Pythagorean theorem to solve for the missing side in the right triangle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the Pythagorean theorem to solve for the missing side in the right triangle.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,87,B,A,geometric_reasoning_failure,0.99,"The model incorrectly reasoned about the relationships between the angles in the parallelogram, leading to the wrong answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model incorrectly reasoned about the relationships between the angles in the parallelogram, leading to the wrong answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,88,B,E,visual_grounding_failure,0.95,"The model selected option E, which does not match the missing shape's orientation and structure. The correct answer is B, indicating the model failed to correctly match the visual pattern from the image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected option E, which does not match the missing shape's orientation and structure. The correct answer is B, indicating the model failed to correctly match the visual pattern from the image.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,90,C,A,visual_grounding_failure,1.0,The model failed to correctly interpret the function plot and misread the relative values of f(-1) and f(0).,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the function plot and misread the relative values of f(-1) and f(0).""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,91,B,A,visual_grounding_failure,1.0,"The model incorrectly determined the relative bar lengths for Light Seafoam and Dark Salmon, indicating a failure to accurately interpret the chart.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly determined the relative bar lengths for Light Seafoam and Dark Salmon, indicating a failure to accurately interpret the chart.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,92,B,A,visual_grounding_failure,1.0,"The model failed to correctly identify and count the relevant objects (small rubber bus and SUVs) in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects (small rubber bus and SUVs) in the image, leading to an incorrect comparison.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,94,C,A,geometric_reasoning_failure,0.0,The model failed to correctly set up and solve the equations for the sides of the equilateral triangle based on the diagram.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.0,
+  ""brief_reason"": ""The model failed to correctly set up and solve the equations for the sides of the equilateral triangle based on the diagram.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,96,C,A,geometric_reasoning_failure,1.0,The model failed to correctly reason about the angle bisectors and relationships between the angles in the geometric configuration.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the angle bisectors and relationships between the angles in the geometric configuration.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,97,D,A,geometric_reasoning_failure,1.0,The model failed to apply properties of the parallelogram and triangle to relate the given side and perimeter information to the total perimeter.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply properties of the parallelogram and triangle to relate the given side and perimeter information to the total perimeter.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,98,C,A,logical_reasoning_failure,0.95,"The model failed to correctly infer the logical pattern governing the arrangement of shapes and symbols in the matrix, leading to an incorrect answer selection.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern governing the arrangement of shapes and symbols in the matrix, leading to an incorrect answer selection.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,99,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the scatter plot data, failing to recognize that the Web Green values are consistently lower than the Yellow values.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the scatter plot data, failing to recognize that the Web Green values are consistently lower than the Yellow values.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,100,B,A,statistical_reasoning_failure,1.0,"The model failed to correctly reason about the effect of the intensity mapping on the probability density functions, which is a statistical transformation problem.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the effect of the intensity mapping on the probability density functions, which is a statistical transformation problem.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,102,C,A,geometric_reasoning_failure,1.0,"The model incorrectly reasoned about the geometric relationships and angle properties in the circle, leading to the wrong answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly reasoned about the geometric relationships and angle properties in the circle, leading to the wrong answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,103,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationships and angle properties in the circle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships and angle properties in the circle, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,104,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the area relationships between the triangle and its medial triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the area relationships between the triangle and its medial triangle, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,105,B,A,logical_reasoning_failure,1.0,"The model failed to identify the logical pattern relating the numbers in each triangle, leading to an incorrect answer selection.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the logical pattern relating the numbers in each triangle, leading to an incorrect answer selection.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,108,D,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationship and scale factor between Q and Q', which is determined by the ratio of distances from C (15/5 = 3), but the correct answer is 5/1 = 5, matching the ground truth.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationship and scale factor between Q and Q', which is determined by the ratio of distances from C (15/5 = 3), but the correct answer is 5/1 = 5, matching the ground truth.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,111,D,A,geometric_reasoning_failure,1.0,"The model incorrectly reasoned about the relationships between angles in the circle, leading to the wrong answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly reasoned about the relationships between angles in the circle, leading to the wrong answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,113,B,A,algebraic_reasoning_failure,1.0,"The model failed to recognize that the exponential function g(x) = 0.5^x is not periodic, which is an algebraic property.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the exponential function g(x) = 0.5^x is not periodic, which is an algebraic property.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,114,B,E,visual_grounding_failure,1.0,"The model misread the time shown on the clock (3:15) and selected 'quarter past' instead of the correct answer 'quarter', indicating it failed to correctly interpret the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the time shown on the clock (3:15) and selected 'quarter past' instead of the correct answer 'quarter', indicating it failed to correctly interpret the visual information.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,119,B,A,visual_grounding_failure,1.0,"The model failed to correctly interpret the number of pink particles in each solution from the diagram, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the number of pink particles in each solution from the diagram, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,120,C,E,geometric_reasoning_failure,1.0,"The model failed to recognize that the triangle is equilateral (two 60° angles shown), so all sides are equal and AB = AC = 6.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the triangle is equilateral (two 60° angles shown), so all sides are equal and AB = AC = 6.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,122,C,A,algebraic_reasoning_failure,0.95,The model likely failed to correctly set up or solve the equation relating the triangle's side lengths and the variable z.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model likely failed to correctly set up or solve the equation relating the triangle's side lengths and the variable z.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,123,C,A,logical_reasoning_failure,0.95,"The model incorrectly inferred that the deer tick population would increase when its hosts (red squirrel and deer mouse) decrease, which is a logical error in understanding food web dependencies.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly inferred that the deer tick population would increase when its hosts (red squirrel and deer mouse) decrease, which is a logical error in understanding food web dependencies.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,124,B,A,geometric_reasoning_failure,0.95,"The model failed to correctly apply geometric properties or similarity of triangles to solve for PT, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties or similarity of triangles to solve for PT, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,126,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the angle relationships in the quadrilateral, leading to an incorrect calculation of angle A.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the angle relationships in the quadrilateral, leading to an incorrect calculation of angle A.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,127,B,A,statistical_reasoning_failure,1.0,"The model incorrectly identified Aqua as having the minimum area under the curve, failing to correctly interpret and compare the areas represented by the plotted lines.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly identified Aqua as having the minimum area under the curve, failing to correctly interpret and compare the areas represented by the plotted lines.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,128,B,A,visual_grounding_failure,0.95,"The model failed to correctly identify and count the green matte choppers and large yellow shiny motorbikes in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the green matte choppers and large yellow shiny motorbikes in the image, leading to an incorrect comparison.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,129,C,A,algebraic_reasoning_failure,0.98,"The model likely failed to correctly set up or solve the equation relating the area of the semicircle to the given value, leading to an incorrect value for x.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model likely failed to correctly set up or solve the equation relating the area of the semicircle to the given value, leading to an incorrect value for x.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,131,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric symmetries and angle relationships in the diagram, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric symmetries and angle relationships in the diagram, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,132,D,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties and relationships (angle bisector, perpendicular, area calculation) to solve for the area of triangle ADC.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties and relationships (angle bisector, perpendicular, area calculation) to solve for the area of triangle ADC.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,136,C,A,visual_grounding_failure,1.0,"The model failed to correctly interpret the visual comparison between 'serrate' and 'serrulate' leaf margins shown in the image, leading to the selection of an unrelated option.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual comparison between 'serrate' and 'serrulate' leaf margins shown in the image, leading to the selection of an unrelated option.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,137,B,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric relationships involving angles of elevation and depression to solve for the building's height.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships involving angles of elevation and depression to solve for the building's height.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,138,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties of circles and angles, leading to an incorrect calculation of the central angle.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of circles and angles, leading to an incorrect calculation of the central angle.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,139,C,A,geometric_reasoning_failure,0.95,The model failed to correctly apply geometric properties of parallel lines and transversals to set up the correct equations for solving y.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of parallel lines and transversals to set up the correct equations for solving y.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,140,C,E,visual_grounding_failure,0.99,"The model misread the clock image, incorrectly identifying the time as 11:30 instead of the correct 4:30.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model misread the clock image, incorrectly identifying the time as 11:30 instead of the correct 4:30.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,141,C,A,algebraic_reasoning_failure,1.0,The model failed to correctly set up or solve the equation relating the diagonals and area of the rhombus.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the equation relating the diagonals and area of the rhombus.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,142,D,A,geometric_reasoning_failure,1.0,"The model failed to apply the geometric property that tangents from a common external point to a circle are equal, leading to an incorrect setup and answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the geometric property that tangents from a common external point to a circle are equal, leading to an incorrect setup and answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,143,D,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric relationships involving right triangles and perpendiculars to solve for CD.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships involving right triangles and perpendiculars to solve for CD.""
+}"
+LLaVA-NeXT-Mistral-7B,mathvista,144,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties relating the radius, chord length, and perpendicular distance from the center to the chord.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties relating the radius, chord length, and perpendicular distance from the center to the chord.""
+}"

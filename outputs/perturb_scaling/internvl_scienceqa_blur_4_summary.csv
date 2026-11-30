@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+InternVL2.5-8B,scienceqa,blur,4,blur_4,94,76,0.8085106382978723,80.85106382978722,13.832831365056336,11.126055596163496,0.10876593911435772,15.938045978546143,16.32421875,9.425128040257798

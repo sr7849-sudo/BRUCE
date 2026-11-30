@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,benchmark_time_sec,avg_latency_sec
+Gemini 3.5 Flash,google/gemini-3.5-flash,mathvista,topdown,0.4,topdown_0p4,50,11,0.22,22.0,0,25,163.07567032799125,3.2609034022688865

@@ -1,0 +1,19 @@
+model,dataset,mean_traversal_accuracy,min_traversal_accuracy,max_traversal_accuracy,num_conditions,mean_T_RCI,max_T_RCI,model_label,dataset_label
+chemvlm8b,mmjee,6.52,0.0,13.04,16,0.3946491282869436,0.68,ChemVLM-8B,MMJEE-Chemistry-MCQ
+chemvlm8b,scienceqa,42.49,32.98,47.87,16,0.26909390117429133,0.5038222155924601,ChemVLM-8B,ScienceQA-Chemistry
+claude_opus47,mmjee,13.59,4.35,23.91,16,0.32432264785767456,0.561375557888154,Claude Opus 4.7,MMJEE-Chemistry-MCQ
+claude_opus47,scienceqa,68.68,55.32,85.11,16,0.2458507472137791,0.3840830800405268,Claude Opus 4.7,ScienceQA-Chemistry
+gemini35flash,mathvista,11.38,6.0,22.0,16,0.3204703363095662,0.470189773159889,Gemini 3.5 Flash,MathVista-MCQ
+gemini35flash,mmjee,1.22,0.0,4.35,16,0.424264390735801,0.77,Gemini 3.5 Flash,MMJEE-Chemistry-MCQ
+gemini35flash,scienceqa,18.38,8.0,28.0,16,0.42730817991565256,0.745,Gemini 3.5 Flash,ScienceQA-Chemistry
+gpt41,mmjee,12.91,4.35,23.91,16,0.5007309415266024,0.7072902734756529,GPT-4.1,MMJEE-Chemistry-MCQ
+gpt41,scienceqa,69.95,53.19,93.62,16,0.24156385839867253,0.402045328570749,GPT-4.1,ScienceQA-Chemistry
+internvl,mmjee,7.86,4.35,15.22,16,0.31132661793162375,0.3662990925136972,InternVL2.5-8B,MMJEE-Chemistry-MCQ
+internvl,scienceqa,42.75,39.36,51.06,16,0.3726158473572273,0.5498566142460685,InternVL2.5-8B,ScienceQA-Chemistry
+llava,mathvista,38.84,36.11,40.56,16,0.2493865564624408,0.3103330552829154,LLaVA-NeXT-Mistral-7B,MathVista-MCQ
+llava,mmjee,18.61,4.35,26.09,16,0.32290911835748787,0.6702415458937198,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ
+llava,scienceqa,46.88,37.23,60.64,16,0.2591162165148449,0.3564666414860121,LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry
+qwen25vl72b,mathvista,63.5,57.96,69.26,16,0.21064439633228543,0.3047578927782539,Qwen2.5-VL-72B-Instruct,MathVista-MCQ
+qwen25vl72b,mmjee,14.4,6.52,28.26,16,0.34193544621771726,0.5629923761989718,Qwen2.5-VL-72B-Instruct,MMJEE-Chemistry-MCQ
+qwen25vl72b,scienceqa,71.28,54.26,86.17,16,0.2267266576445921,0.4117856161438019,Qwen2.5-VL-72B-Instruct,ScienceQA-Chemistry
+gpt41,mathvista,59.69,50.93,69.07,16,0.194,0.304,GPT-4.1,MathVista-MCQ

@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,avg_latency_sec
+GPT-4.1,MathVista-MCQ,crop,540,323,0.5981481481481481,59.81481481481481,1.5058079050577902

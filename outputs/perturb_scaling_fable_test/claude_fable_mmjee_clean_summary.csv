@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,benchmark_time_sec,avg_latency_sec
+anthropic/claude-fable-4-5,anthropic/claude-fable-4-5,mmjee,clean,0,clean,10,0,0.0,0.0,10,0,2.206237236969173,0.22026827863883228

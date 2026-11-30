@@ -1,0 +1,4 @@
+model,failure_type,count,percentage
+gpt41_mmjee,chemistry_concept_error,25,78.125
+gpt41_mmjee,distractor_confusion,4,12.5
+gpt41_mmjee,molecular_structure_reasoning,3,9.375

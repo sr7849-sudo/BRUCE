@@ -1,0 +1,4 @@
+model,mmmu_chemistry_accuracy,scienceqa_chemistry_accuracy,gap
+InternVL2.5-8B,30.43,87.23,56.800000000000004
+GPT-4.1,40.0,81.91,41.91
+LLaVA-NeXT-Mistral-7B,26.09,39.36,13.27

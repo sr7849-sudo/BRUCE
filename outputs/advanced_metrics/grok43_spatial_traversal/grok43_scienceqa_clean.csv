@@ -1,0 +1,123 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,4.873258795589209,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+1,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,A,A,False,9.92518794350326,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+2,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.8412707410752773,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+3,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.081483442336321,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+4,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.8984911628067493,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+5,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,12.552282087504864,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+6,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.295277453958988,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+7,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,3.462379517033696,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+8,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,3.170162372291088,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+9,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,3.392536960542202,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+10,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,5.408595839515328,"FINAL_ANSWER: B
+
+The two solutions have identical solvent volumes (25 mL). Solution A contains five solute particles while Solution B contains only three. Because",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+11,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,5.00086921826005,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+12,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.8210665471851826,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+13,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,4.824720369651914,"FINAL_ANSWER: B
+
+The diagram shows an initial state (top) with a higher concentration of solute particles on the right side of the permeable membrane than on",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+14,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.5833267774432898,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+15,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.697154175490141,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+16,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,4.372028959915042,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+17,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,4.9546482264995575,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+18,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,10.27178848348558,"FINAL_ANSWER: B
+
+The two solutions have identical solvent volumes (45 mL). Concentration is therefore determined solely by the number of green solute particles. Direct",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+19,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.8144067730754614,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+20,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.704263284802437,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+21,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,4.4865661058574915,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+22,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,5.07658015191555,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+23,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,15.024223826825619,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+24,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.8209266494959593,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+25,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.4322586320340633,"FINAL_ANSWER: A
+
+The image depicts a crystal lattice containing two distinct atom types (C in dark gray and Si in light orange) bonded in an alternating",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+26,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,4.6823200192302465,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+27,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.7784349266439676,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+28,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,27.113428657874465,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+29,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.3636777102947235,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+30,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.6141866892576218,"FINAL_ANSWER: C
+
+The image depicts a ball-and-stick model of a molecule consisting of two hydrogen atoms (gray spheres) and two oxygen atoms (red",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+31,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.0422103870660067,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+32,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.0158434361219406,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+33,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.324915112927556,"FINAL_ANSWER: B
+
+The image depicts a ball-and-stick model of an ethanol (C₂H₅OH) molecule, containing atoms of three distinct elements",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+34,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.07412763312459,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+35,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,5.918008575215936,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+36,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,A,A,False,8.784816483035684,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+37,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,8.91618804819882,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+38,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,6.36032154597342,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+39,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.8278710152953863,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+40,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.8915774282068014,"FINAL_ANSWER: A
+
+The image depicts a uniform lattice of identical spheres, each labeled Ni (the chemical symbol for nickel). Nickel is a chemical element on",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+41,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.2909593544900417,"FINAL_ANSWER: B
+
+The image depicts a diatomic molecule consisting of one hydrogen atom bonded to one fluorine atom (HF). An elementary substance consists of only",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+42,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,7.264316579326987,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+43,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,4.868705058470368,"FINAL_ANSWER: A
+
+The image depicts flavored syrups being added to shaved ice, providing visual context for flavorants (which may be natural or synthetic).",MCQ,"{'topic': 'chemistry', 'category': 'Chemical reactions', 'grade': 'grade7'}"
+44,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,1.6399180609732866,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+45,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,9.34184523485601,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+46,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,11.90537147037685,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+47,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.1121653392910957,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+48,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.1000390611588955,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+49,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.2676542680710554,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+50,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.3317611813545227,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+51,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.17059637978673,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+52,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.9748723600059748,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+53,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,8.289509965106845,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+54,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.0837187226861715,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+55,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.24963965266943,"FINAL_ANSWER: A 
+
+The image shows two solutions with identical solvent volumes (40 mL each). Solution A contains visibly more yellow particles (approximately 10",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+56,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.98780051805079,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+57,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,11.09916913881898,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+58,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,A,A,False,7.604740848764777,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+59,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.80925103276968,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+60,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.531847234815359,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+61,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,1.9946268256753683,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+62,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.1018231622874737,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+63,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,10.817208144813776,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+64,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,10.10823062621057,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+65,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.5931943003088236,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+66,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.797031616792083,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+67,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.2797137200832367,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+68,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,10.49787875264883,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+69,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,A,A,False,8.960314152762294,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+70,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,15.3247323743999,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+71,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,1.761203572154045,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade8'}"
+72,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.1502841878682375,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+73,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,4.287996619939804,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+74,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.0206293053925037,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+75,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,B,B,False,6.731005541980267,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+76,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,14.479444544762373,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+77,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.293226968497038,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+78,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,3.776883827522397,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+79,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.145325753837824,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+80,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.269258139654994,"FINAL_ANSWER: A
+
+The image depicts a lattice of identical spheres, each labeled Ag (the chemical symbol for silver). This represents a pure elemental solid composed",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+81,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.8219860587269068,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+82,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,2.395476996898651,"FINAL_ANSWER: A
+
+The image depicts a uniform lattice of identical green spheres, each explicitly labeled as Mg (magnesium) in the legend. This representation",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+83,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.3485798612236977,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+84,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,2.8305038791149855,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+85,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,9.016428662464023,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+86,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,4.3637599758803844,"FINAL_ANSWER: A
+
+The image shows two beakers with identical solvent volumes (30 mL each). Solution A contains 2 green solute particles while Solution",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+87,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,B,B,False,9.21969429217279,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+88,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.4145863726735115,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+89,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,1.7729453761130571,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+90,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,7.3231941144913435,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+91,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,C,C,C,True,2.9573108851909637,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+92,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,B,B,B,True,3.0340755973011255,"FINAL_ANSWER: B
+
+The image depicts a crystal lattice containing two distinct atom types (red spheres labeled O and green spheres labeled Ca). Calcium oxide (Ca",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+93,Grok-4.3,x-ai/grok-4.3,scienceqa,clean,0,clean,A,A,A,True,5.080397056415677,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"

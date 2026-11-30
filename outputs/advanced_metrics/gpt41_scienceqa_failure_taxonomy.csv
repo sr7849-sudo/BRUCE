@@ -1,0 +1,86 @@
+idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+1,B,C,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of green particles and the same solvent volume, thus the same concentration.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of green particles and the same solvent volume, thus the same concentration.""
+}"
+13,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of net solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of net solute movement as shown in the diagram.""
+}"
+17,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+21,A,C,diagram_graph_interpretation,1.0,The model failed to correctly interpret the diagram showing the number of blue particles in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the diagram showing the number of blue particles in each solution.""
+}"
+23,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of net solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of net solute movement as shown in the diagram.""
+}"
+28,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+36,C,B,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual information in the diagram, specifically the number of purple particles in each solution.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, specifically the number of purple particles in each solution.""
+}"
+37,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+42,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+57,B,C,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of yellow particles and solvent volume, so their concentrations are equal.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of yellow particles and solvent volume, so their concentrations are equal.""
+}"
+58,B,C,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of yellow particles and solvent volume, thus the same concentration.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of yellow particles and solvent volume, thus the same concentration.""
+}"
+68,A,B,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of net solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of net solute movement as shown in the diagram.""
+}"
+70,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+75,C,B,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of pink particles and solvent volume, so their concentrations are equal.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of pink particles and solvent volume, so their concentrations are equal.""
+}"
+77,A,C,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in the diagram.""
+}"
+85,A,C,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+90,B,C,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual diagram showing the number of green particles in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual diagram showing the number of green particles in each solution.""
+}"

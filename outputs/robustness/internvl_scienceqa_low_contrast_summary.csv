@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+InternVL2.5-8B,ScienceQA-Chemistry,low_contrast,94,81,0.8617021276595744,86.17021276595744,17.193766745971516,13.385457220952958,0.134654190743025,15.938045978546143,16.32421875,7.641137597512079

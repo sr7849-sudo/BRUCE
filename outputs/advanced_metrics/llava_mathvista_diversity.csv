@@ -1,0 +1,2 @@
+model,num_samples,unique_predictions,entropy,normalized_entropy
+LLaVA-NeXT-Mistral-7B,540,2,0.5250873464312362,0.5250873464312362

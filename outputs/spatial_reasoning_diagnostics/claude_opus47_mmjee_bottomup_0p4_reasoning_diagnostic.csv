@@ -1,0 +1,227 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,C,A,A,False,9.596408478915691,"REASONING: For surfactants like sodium stearate, molar conductivity decreases with increasing concentration until the CMC is reached. At the CMC, micelle formation begins, causing a sharp change in the slope of the conductivity curve, resulting in a more gradual decrease afterward. Option A shows this characteristic behavior with a sharp break at the CMC.
+
+FINAL_ANSWER: A","For surfactants like sodium stearate, molar conductivity decreases with increasing concentration until the CMC is reached. At the CMC, micelle formation begins, causing a sharp change in the slope of the conductivity curve, resulting in a more gradual decrease afterward. Option A shows this characteristic behavior with a sharp break at the CMC.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,B,B,True,12.031211249530315,"REASONING: The acid strength depends on the stability of the conjugate base. Structure I (propynoic acid) has an sp-hybridized carbon adjacent to the carboxyl group, making it the strongest acid. Structure II (acrylic acid) has an sp²-hybridized carbon with conjugation. Structure III (p-methoxybenzoic acid) has an electron-donating methoxy group that decreases acidity. Structure IV (propanoic acid) is a simple aliphatic acid with no special effects.
+
+FINAL_ANSWER: B","The acid strength depends on the stability of the conjugate base. Structure I (propynoic acid) has an sp-hybridized carbon adjacent to the carboxyl group, making it the strongest acid. Structure II (acrylic acid) has an sp²-hybridized carbon with conjugation. Structure III (p-methoxybenzoic acid) has an electron-donating methoxy group that decreases acidity. Structure IV (propanoic acid) is a simple aliphatic acid with no special effects.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,B,B,False,11.586134225130081,"REASONING: Starting with C₆H₁₀O (likely cyclohexanone), Grignard reagent adds to form tertiary alcohol Q. Conc. HCl causes dehydration to alkene S. H₃PO₄ at 360K causes rearrangement to form T (likely methylcyclopentene). H₂/Ni reduces to R (methylcyclopentane), then Br₂/hv gives radical bromination at tertiary position to form U.
+
+FINAL_ANSWER: B","Starting with C₆H₁₀O (likely cyclohexanone), Grignard reagent adds to form tertiary alcohol Q. Conc. HCl causes dehydration to alkene S. H₃PO₄ at 360K causes rearrangement to form T (likely methylcyclopentene). H₂/Ni reduces to R (methylcyclopentane), then Br₂/hv gives radical bromination at tertiary position to form U.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AC,A,A,False,8.60324151813984,"REASONING: Option A shows decarboxylation of sodium butanoate using NaOH/CaO with heat, which produces propane. Option B shows Kolbe electrolysis of sodium butanoate, which would produce hexane (C6H14) as the major product through radical coupling, not propane.
+
+FINAL_ANSWER: A","Option A shows decarboxylation of sodium butanoate using NaOH/CaO with heat, which produces propane. Option B shows Kolbe electrolysis of sodium butanoate, which would produce hexane (C6H14) as the major product through radical coupling, not propane.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AB,A,A,False,12.034368604421616,"REASONING: Option A shows a vicinal dibromide undergoing dehydrohalogenation with alcoholic KOH followed by reaction with NaNH2 to form an alkyne, which then undergoes cyclization at high temperature (873 K) in a red hot iron tube to form benzene. Option B shows cyclopentadiene reacting with NaOMe, which would not produce an aromatic compound as the major product.
+
+FINAL_ANSWER: A","Option A shows a vicinal dibromide undergoing dehydrohalogenation with alcoholic KOH followed by reaction with NaNH2 to form an alkyne, which then undergoes cyclization at high temperature (873 K) in a red hot iron tube to form benzene. Option B shows cyclopentadiene reacting with NaOMe, which would not produce an aromatic compound as the major product.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,ACHI,ACHI,False,16.299460377544165,"REASONING: The reaction sequence involves: (i) Hg²⁺/H₂SO₄ hydration of the alkyne-aldehyde, (ii) AgNO₃/NH₄OH oxidation to carboxylic acid, (iii) Zn-Hg/HCl reduction of C=O to CH₂, giving Q as the hydroxy acid. Q then undergoes SOCl₂/pyridine conversion to acid chloride, followed by AlCl₃-catalyzed intramolecular Friedel-Crafts acylation to form a cyclic ketone R, which is finally reduced by Zn-Hg/H","REASONING: The reaction sequence involves: (i) Hg²⁺/H₂SO₄ hydration of the alkyne-aldehyde, (ii) AgNO₃/NH₄OH oxidation to carboxylic acid, (iii) Zn-Hg/HCl reduction of C=O to CH₂, giving Q as the hydroxy acid. Q then undergoes SOCl₂/pyridine conversion to acid chloride, followed by AlCl₃-catalyzed intramolecular Friedel-Crafts acylation to form a cyclic ketone R, which is finally reduced by Zn-Hg/H",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,A,A,False,9.221228078007698,"REASONING: The image shows a Maxwell-Boltzmann distribution curve for molecular speeds. In such distributions, the most probable speed (peak of curve) < average speed < root mean square speed, with the standard ratio being approximately 1:1.128:1.224, which simplifies to roughly 1:1.13:1.22.
+
+FINAL_ANSWER: A","The image shows a Maxwell-Boltzmann distribution curve for molecular speeds. In such distributions, the most probable speed (peak of curve) < average speed < root mean square speed, with the standard ratio being approximately 1:1.128:1.224, which simplifies to roughly 1:1.13:1.22.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,C,A,A,False,10.072360202670097,"REASONING: Looking at the Newman projections, P and Q show different conformations of the same molecule - both have OH, CH3, and C2H5 groups. P is in a staggered conformation while Q is in an eclipsed conformation. R and S appear to be different molecules altogether, with R showing a simple alkane and S showing a branched structure with CH(CH3)2 group.
+
+FINAL_ANSWER: A","Looking at the Newman projections, P and Q show different conformations of the same molecule - both have OH, CH3, and C2H5 groups. P is in a staggered conformation while Q is in an eclipsed conformation. R and S appear to be different molecules altogether, with R showing a simple alkane and S showing a branched structure with CH(CH3)2 group.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,D,B,B,False,11.00334645062685,"REASONING: The IUPAC name indicates a 6-carbon chain (hex) with a carboxylic acid (-oic acid), a triple bond at position 5 (-5-ynoic), a double bond at position 3 (-3-en), an ethyl group at position 3, a hydroxyl group at position 2, and a methyl group at position 4. Structure B matches this description with the correct positioning of all functional groups.
+
+FINAL_ANSWER: B","The IUPAC name indicates a 6-carbon chain (hex) with a carboxylic acid (-oic acid), a triple bond at position 5 (-5-ynoic), a double bond at position 3 (-3-en), an ethyl group at position 3, a hydroxyl group at position 2, and a methyl group at position 4. Structure B matches this description with the correct positioning of all functional groups.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,C,B,B,False,8.498198509216309,"REASONING: Looking at the Fischer projection of D-erythrose and comparing it with structures P and Q, I can see that P has the same configuration at both chiral centers (both OH groups on the right), making it identical to D-erythrose. Q has the opposite configuration at both chiral centers (both OH groups on the left), making it the enantiomer of D-erythrose.
+
+FINAL_ANSWER: B","Looking at the Fischer projection of D-erythrose and comparing it with structures P and Q, I can see that P has the same configuration at both chiral centers (both OH groups on the right), making it identical to D-erythrose. Q has the opposite configuration at both chiral centers (both OH groups on the left), making it the enantiomer of D-erythrose.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,ABC,BD,BD,False,14.008226092904806,"REASONING: Compound I is triphenylmethane (trityl system) where the central carbon is sp³ hybridized. Compound II is toluene with sp³ hybridized methyl carbon. Compound III is cyclopentadiene with sp³ hybridized CH₂. Compound IV is acetylene with sp hybridized carbons. Compound V is also acetylene. The acidity order is determined by the stability of the conjugate base - acetylene (sp) > cyclopentadiene (forms aromatic anion) > triphenylmethane (resonance stabilized) > toluene (least acidic).
+
+FINAL_ANSWER: BD",Compound I is triphenylmethane (trityl system) where the central carbon is sp³ hybridized. Compound II is toluene with sp³ hybridized methyl carbon. Compound III is cyclopentadiene with sp³ hybridized CH₂. Compound IV is acetylene with sp hybridized carbons. Compound V is also acetylene. The acidity order is determined by the stability of the conjugate base - acetylene (sp) > cyclopentadiene (forms aromatic anion) > triphenylmethane (resonance stabilized) > toluene (least acidic).,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,BD,AC,AC,False,11.936205316334963,"REASONING: The reaction scheme shows a Friedel-Crafts acylation of compound P with succinic anhydride/AlCl3 to form Q, followed by Clemmensen reduction (Zn-Hg/HCl) and H3PO4 treatment to form R, then Grignard addition (CH3MgBr) and acid-catalyzed dehydration (H2SO4/Δ) to form S. The final product S should have two additional methyl groups from the Grignard reagent and a double bond from dehydration.
+
+FINAL_ANSWER: AC","The reaction scheme shows a Friedel-Crafts acylation of compound P with succinic anhydride/AlCl3 to form Q, followed by Clemmensen reduction (Zn-Hg/HCl) and H3PO4 treatment to form R, then Grignard addition (CH3MgBr) and acid-catalyzed dehydration (H2SO4/Δ) to form S. The final product S should have two additional methyl groups from the Grignard reagent and a double bond from dehydration.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AC,B,B,False,10.482605561614037,"REASONING: The image shows a cubic unit cell with black dots (M cations) at two corners and white circles (X anions) at four face centers. Since M has smaller ionic radius than X, and there are 2×(1/8) = 1/4 M atoms and 4×(1/2) = 2 X atoms per unit cell, the formula is MX₈ or simplified to MX₄.
+
+FINAL_ANSWER: B","The image shows a cubic unit cell with black dots (M cations) at two corners and white circles (X anions) at four face centers. Since M has smaller ionic radius than X, and there are 2×(1/8) = 1/4 M atoms and 4×(1/2) = 2 X atoms per unit cell, the formula is MX₈ or simplified to MX₄.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,ABC,BD,BD,False,9.765531122684479,"REASONING: The image shows three scenarios: (I) balanced without magnetic field, (II) upward deflection with magnetic field showing the sample being repelled, and (III) downward deflection with magnetic field showing the sample being attracted. Upward deflection indicates diamagnetic behavior (repelled by magnetic field), while downward deflection indicates paramagnetic or ferromagnetic behavior (attracted to magnetic field).
+
+FINAL_ANSWER: BD","The image shows three scenarios: (I) balanced without magnetic field, (II) upward deflection with magnetic field showing the sample being repelled, and (III) downward deflection with magnetic field showing the sample being attracted. Upward deflection indicates diamagnetic behavior (repelled by magnetic field), while downward deflection indicates paramagnetic or ferromagnetic behavior (attracted to magnetic field).",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,A,AB,AB,False,10.45566527172923,"REASONING: The reaction shows a tertiary alkyl bromide (P) reacting with NaOH to form a tertiary alcohol (Q). This is an SN1 reaction due to the tertiary carbon, which follows first-order kinetics. For a first-order reaction, the half-life (t₁/₂) is constant and independent of initial concentration, and the initial rate is directly proportional to the initial concentration [P]₀.
+
+FINAL_ANSWER: AB","The reaction shows a tertiary alkyl bromide (P) reacting with NaOH to form a tertiary alcohol (Q). This is an SN1 reaction due to the tertiary carbon, which follows first-order kinetics. For a first-order reaction, the half-life (t₁/₂) is constant and independent of initial concentration, and the initial rate is directly proportional to the initial concentration [P]₀.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,AB,AB,False,11.146535623818636,"REASONING: Compounds I and II have electron-donating groups (NH2 and N(CH3)2) on benzene rings, making them more reactive towards electrophilic substitution. Compounds III and IV have multiple electron-withdrawing NO2 groups on benzene rings with NH2 and N(CH3)2 groups respectively, where the electron-withdrawing effect of NO2 groups would significantly deactivate the ring despite the presence of activating groups.
+
+FINAL_ANSWER: AB","Compounds I and II have electron-donating groups (NH2 and N(CH3)2) on benzene rings, making them more reactive towards electrophilic substitution. Compounds III and IV have multiple electron-withdrawing NO2 groups on benzene rings with NH2 and N(CH3)2 groups respectively, where the electron-withdrawing effect of NO2 groups would significantly deactivate the ring despite the presence of activating groups.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,BC,A,A,False,14.94698365777731,"REASONING: The reaction scheme shows R (optically active) reacting with NaNH2 and C6H5COCH3 to form P (C9H12), which upon Pt/H2 reduction gives propylcyclohexane. This indicates P is phenylpropyne. The reaction with reagent X followed by KMnO4/H2SO4 gives Q (C8H12O6), an optically active acid. Since P is phenylpropyne and Q has 8 carbons (one less than P), X must be ozone (O3) which cleaves the triple bond, and subsequent oxidation gives a dicarboxylic acid.
+
+FINAL_ANSWER","REASONING: The reaction scheme shows R (optically active) reacting with NaNH2 and C6H5COCH3 to form P (C9H12), which upon Pt/H2 reduction gives propylcyclohexane. This indicates P is phenylpropyne. The reaction with reagent X followed by KMnO4/H2SO4 gives Q (C8H12O6), an optically active acid. Since P is phenylpropyne and Q has 8 carbons (one less than P), X must be ozone (O3) which cleaves the triple bond, and subsequent oxidation gives a dicarboxylic acid.
+
+FINAL_ANSWER",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,A,A,False,9.869502816349268,"REASONING: The reaction shows a molecule with two terminal alkynes being treated with NaNH2 followed by Na in liquid NH3. This is a dissolving metal reduction (Birch reduction) that converts alkynes to trans-alkenes, resulting in a conjugated diene system as shown in option A.
+
+FINAL_ANSWER: A","The reaction shows a molecule with two terminal alkynes being treated with NaNH2 followed by Na in liquid NH3. This is a dissolving metal reduction (Birch reduction) that converts alkynes to trans-alkenes, resulting in a conjugated diene system as shown in option A.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,A,A,False,9.301693305373192,"REASONING: In meso-butane-2,3-diol, the most stable conformation minimizes steric interactions between bulky groups. In option (A), the two OH groups are anti to each other (on opposite sides), while in option (B), both OH groups are on the same side (gauche), creating more steric repulsion and making it less stable.
+
+FINAL_ANSWER: A","In meso-butane-2,3-diol, the most stable conformation minimizes steric interactions between bulky groups. In option (A), the two OH groups are anti to each other (on opposite sides), while in option (B), both OH groups are on the same side (gauche), creating more steric repulsion and making it less stable.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,C,C,False,9.342908833175898,"REASONING: The image shows a face-centered cubic (FCC) structure where larger Y anions form the FCC lattice and smaller X cations occupy tetrahedral holes. For an FCC structure with atoms in tetrahedral holes, the packing fraction is approximately 0.74 or 74%.
+
+FINAL_ANSWER: C","The image shows a face-centered cubic (FCC) structure where larger Y anions form the FCC lattice and smaller X cations occupy tetrahedral holes. For an FCC structure with atoms in tetrahedral holes, the packing fraction is approximately 0.74 or 74%.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,C,C,False,10.882192648947239,"REASONING: D-glucose reacts with HNO₃ to form glucaric acid (a dicarboxylic acid) with [α]D = +52.7°. To get a product with [α]D = -52.7° (opposite sign), we need the enantiomer of D-glucose, which is L-glucose. L-glucose has the opposite configuration at all chiral centers compared to D-glucose.
+
+FINAL_ANSWER: C","D-glucose reacts with HNO₃ to form glucaric acid (a dicarboxylic acid) with [α]D = +52.7°. To get a product with [α]D = -52.7° (opposite sign), we need the enantiomer of D-glucose, which is L-glucose. L-glucose has the opposite configuration at all chiral centers compared to D-glucose.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AD,AI,AI,False,15.609985325485468,"I need to analyze which compound Q, when reacted with PhSNa (sodium phenylthiolate), yields a product that gives a positive Carius test.
+
+Key information:
+- Q reacts with PhSNa to give a major product
+- This product gives a positive Carius test when treated with Na₂O₂ followed by BaCl₂
+- The Carius test detects sulfur - Na₂O₂ oxidizes sulfur to sulfate, which then precipitates with BaCl₂ as BaSO₄
+
+Since PhSNa is a nucleophile (PhS⁻), it will undergo nucleophilic aromatic substitution with activated aro","I need to analyze which compound Q, when reacted with PhSNa (sodium phenylthiolate), yields a product that gives a positive Carius test.
+
+Key information:
+- Q reacts with PhSNa to give a major product
+- This product gives a positive Carius test when treated with Na₂O₂ followed by BaCl₂
+- The Carius test detects sulfur - Na₂O₂ oxidizes sulfur to sulfate, which then precipitates with BaCl₂ as BaSO₄
+
+Since PhSNa is a nucleophile (PhS⁻), it will undergo nucleophilic aromatic substitution with activated aro",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,ABD,AB,AB,False,12.567334178835154,"REASONING: For a reversible isothermal expansion (I to II), pressure decreases as volume increases following PV=constant, and temperature remains constant. For a reversible adiabatic expansion (II to III), both pressure and temperature decrease further. Graph A shows the correct p-V relationship with a hyperbolic curve for isothermal followed by a steeper curve for adiabatic expansion. Graph B shows the correct p-T relationship with a vertical line for isothermal (constant T) followed by a curve showing decreasing pressure and temperature for adiabatic expansion.
+
+FINAL_ANSWER: AB","For a reversible isothermal expansion (I to II), pressure decreases as volume increases following PV=constant, and temperature remains constant. For a reversible adiabatic expansion (II to III), both pressure and temperature decrease further. Graph A shows the correct p-V relationship with a hyperbolic curve for isothermal followed by a steeper curve for adiabatic expansion. Graph B shows the correct p-T relationship with a vertical line for isothermal (constant T) followed by a curve showing decreasing pressure and temperature for adiabatic expansion.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,A,C,C,False,14.251936253160238,"I need to analyze the C-H bonds shown in Column J and match them with their Bond Dissociation Energies (BDE) in Column K.
+
+From the paragraph, I can see that:
+- H₃C-H has BDE = 105 kcal/mol
+- H-Cl has BDE = 103 kcal/mol
+
+The question asks about C-H bonds specifically. Looking at the given data, the C-H bond in H₃C-H (methyl C-H bond) has a BDE of 105 kcal/mol.
+
+Without seeing the actual columns J and K in the image, I cannot determine which option correctly matches the C-H bonds with their","I need to analyze the C-H bonds shown in Column J and match them with their Bond Dissociation Energies (BDE) in Column K.
+
+From the paragraph, I can see that:
+- H₃C-H has BDE = 105 kcal/mol
+- H-Cl has BDE = 103 kcal/mol
+
+The question asks about C-H bonds specifically. Looking at the given data, the C-H bond in H₃C-H (methyl C-H bond) has a BDE of 105 kcal/mol.
+
+Without seeing the actual columns J and K in the image, I cannot determine which option correctly matches the C-H bonds with their",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,D,I,I,False,12.083096735179424,"I need to analyze the bond dissociation energies (BDEs) given in the paragraph to answer question 14.
+
+From the paragraph, I can see the following BDEs:
+- H₃C-H: ΔH° = 105 kcal mol⁻¹
+- Cl-Cl: ΔH° = 58 kcal mol⁻¹
+- H₃C-Cl: ΔH° = 85 kcal mol⁻¹
+- H-Cl: ΔH° = 103 kcal mol⁻¹
+
+However, I notice that the actual question Q.14 appears","I need to analyze the bond dissociation energies (BDEs) given in the paragraph to answer question 14.
+
+From the paragraph, I can see the following BDEs:
+- H₃C-H: ΔH° = 105 kcal mol⁻¹
+- Cl-Cl: ΔH° = 58 kcal mol⁻¹
+- H₃C-Cl: ΔH° = 85 kcal mol⁻¹
+- H-Cl: ΔH° = 103 kcal mol⁻¹
+
+However, I notice that the actual question Q.14 appears",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AB,B,B,False,11.190666157752275,"REASONING: In sequence (A), the amino group is converted to a diazonium salt, then to a nitrile, reduced to an aldehyde, and finally removed via Wolff-Kishner reduction, yielding toluene, not o-xylene. In sequence (B), the Grignard reagent adds a methyl group ortho to the existing methyl (para to Br), followed by SOCl2 converting OH to Cl, then reduction removes the halogen, yielding o-xylene.
+
+FINAL_ANSWER: B","In sequence (A), the amino group is converted to a diazonium salt, then to a nitrile, reduced to an aldehyde, and finally removed via Wolff-Kishner reduction, yielding toluene, not o-xylene. In sequence (B), the Grignard reagent adds a methyl group ortho to the existing methyl (para to Br), followed by SOCl2 converting OH to Cl, then reduction removes the halogen, yielding o-xylene.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,AC,AC,False,13.431084744632244,"REASONING: The reaction sequence shows PhCH₃ undergoing bromination to form P, which then follows two pathways. The upper path shows P → Q → R → S (foul smelling), while the lower path shows PhCH₃ → T → U → W → R. The KMnO₄/heat oxidation of toluene gives benzoic acid (T), which with NH₃ forms benzamide (U). The foul smell of S suggests an isocyanide formed from R (likely PhCH₂NH₂) with CHCl₃/KOH.
+
+FINAL_ANSWER: AC","The reaction sequence shows PhCH₃ undergoing bromination to form P, which then follows two pathways. The upper path shows P → Q → R → S (foul smelling), while the lower path shows PhCH₃ → T → U → W → R. The KMnO₄/heat oxidation of toluene gives benzoic acid (T), which with NH₃ forms benzamide (U). The foul smell of S suggests an isocyanide formed from R (likely PhCH₂NH₂) with CHCl₃/KOH.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,BCD,BD,BD,False,10.86057211086154,"REASONING: The reaction sequence shows Hell-Volhard-Zelinsky reaction (HVZ) converting propanoic acid to α-bromopropanoic acid (P), followed by reaction with potassium phthalimide (Gabriel synthesis) and hydrolysis to form an amino acid (Q) and phthalic acid. This produces alanine (2-aminopropanoic acid) as product Q.
+
+FINAL_ANSWER: BD","The reaction sequence shows Hell-Volhard-Zelinsky reaction (HVZ) converting propanoic acid to α-bromopropanoic acid (P), followed by reaction with potassium phthalimide (Gabriel synthesis) and hydrolysis to form an amino acid (Q) and phthalic acid. This produces alanine (2-aminopropanoic acid) as product Q.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,ABC,A,A,False,14.66838501766324,"REASONING: The reaction sequence starts with p-nitrotoluene. P (H2/Pd, ethanol) reduces NO2 to NH2. R (NaNO2/HCl) converts NH2 to diazonium salt. S is the diazonium salt. H2O converts it to phenol (T). U (H3PO2 followed by KMnO4/KOH, heat) oxidizes the methyl group to COOH, giving benzoic acid.
+
+FINAL_ANSWER: A","The reaction sequence starts with p-nitrotoluene. P (H2/Pd, ethanol) reduces NO2 to NH2. R (NaNO2/HCl) converts NH2 to diazonium salt. S is the diazonium salt. H2O converts it to phenol (T). U (H3PO2 followed by KMnO4/KOH, heat) oxidizes the methyl group to COOH, giving benzoic acid.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,C,A,A,False,16.7989560700953,"I need to analyze what happens when D-glucose is treated with aqueous NaOH.
+
+When D-glucose is treated with aqueous NaOH, it undergoes the Lobry de Bruyn-van Ekenstein rearrangement. This is an epimerization reaction where:
+
+1. D-glucose can epimerize at C-2 to form D-mannose
+2. D-glucose can also isomerize to D-fructose (a ketose) through an enediol intermediate
+3. D-fructose can then epimerize to form D-glucose or D-mannose
+
+Looking at the options:
+- Option A shows three aldoses with the same configuration except at","I need to analyze what happens when D-glucose is treated with aqueous NaOH.
+
+When D-glucose is treated with aqueous NaOH, it undergoes the Lobry de Bruyn-van Ekenstein rearrangement. This is an epimerization reaction where:
+
+1. D-glucose can epimerize at C-2 to form D-mannose
+2. D-glucose can also isomerize to D-fructose (a ketose) through an enediol intermediate
+3. D-fructose can then epimerize to form D-glucose or D-mannose
+
+Looking at the options:
+- Option A shows three aldoses with the same configuration except at",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AC,ACD,ACD,False,11.672230001538992,"REASONING: The reaction sequence shows Friedel-Crafts acylation of benzene with succinic anhydride to form P (4-oxo-4-phenylbutanoic acid), followed by Clemmensen reduction to Q (4-phenylbutanoic acid), then conversion to acid chloride R with SOCl₂, and finally intramolecular Friedel-Crafts acylation to form S (α-tetralone) which is reduced to the hydrocarbon tetralin.
+
+FINAL_ANSWER: ACD","The reaction sequence shows Friedel-Crafts acylation of benzene with succinic anhydride to form P (4-oxo-4-phenylbutanoic acid), followed by Clemmensen reduction to Q (4-phenylbutanoic acid), then conversion to acid chloride R with SOCl₂, and finally intramolecular Friedel-Crafts acylation to form S (α-tetralone) which is reduced to the hydrocarbon tetralin.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,B,B,True,13.368321608752012,"REASONING: Starting from styrene, hydroboration-oxidation gives primary alcohol P. CrO3/H2SO4 oxidizes P to carboxylic acid, then Cl2/red phosphorus gives α-chlorination (Hell-Volhard-Zelinsky reaction), producing Q as α-chloro-phenylacetic acid. P converted to nitrile R via SOCl2/NaCN/hydrolysis gives phenylacetic acid. R with conc. H2SO4 undergoes intramolecular Friedel-Crafts acylation forming 5-membered ring indanone S.
+
+FINAL_ANSWER: B","Starting from styrene, hydroboration-oxidation gives primary alcohol P. CrO3/H2SO4 oxidizes P to carboxylic acid, then Cl2/red phosphorus gives α-chlorination (Hell-Volhard-Zelinsky reaction), producing Q as α-chloro-phenylacetic acid. P converted to nitrile R via SOCl2/NaCN/hydrolysis gives phenylacetic acid. R with conc. H2SO4 undergoes intramolecular Friedel-Crafts acylation forming 5-membered ring indanone S.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,C,A,A,False,13.23953977227211,"REASONING: For F₂ molecule, we need to fill 18 electrons (9 from each F atom) in the molecular orbitals. Following the aufbau principle and examining the diagrams, option (A) shows the correct filling pattern with all bonding orbitals (σ2s, σ2p) and antibonding orbitals (σ*2s, π*2p) properly filled, including the partially filled π*2p orbitals.
+
+FINAL_ANSWER: A","For F₂ molecule, we need to fill 18 electrons (9 from each F atom) in the molecular orbitals. Following the aufbau principle and examining the diagrams, option (A) shows the correct filling pattern with all bonding orbitals (σ2s, σ2p) and antibonding orbitals (σ*2s, π*2p) properly filled, including the partially filled π*2p orbitals.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,I,I,False,16.89584581181407,"I need to analyze the reactions shown in the image to determine the products P, Q, R, and S.
+
+For P: The starting material is isopropyl chloride. With (i) Mg in dry ether, it forms a Grignard reagent. Then (ii) H₂O hydrolyzes it to give isopropane (propane).
+
+For Q: Starting with isopropyl chloride, (i) Mg in dry ether forms Grignard reagent, (ii) CO₂ in dry ether adds to form a carboxylate, (iii) H₃O⁺ acidifies it, and (iv) NaOH neutralizes to give sodium","I need to analyze the reactions shown in the image to determine the products P, Q, R, and S.
+
+For P: The starting material is isopropyl chloride. With (i) Mg in dry ether, it forms a Grignard reagent. Then (ii) H₂O hydrolyzes it to give isopropane (propane).
+
+For Q: Starting with isopropyl chloride, (i) Mg in dry ether forms Grignard reagent, (ii) CO₂ in dry ether adds to form a carboxylate, (iii) H₃O⁺ acidifies it, and (iv) NaOH neutralizes to give sodium",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,A,A,A,True,12.18594802543521,"REASONING: The disaccharide cannot be oxidized by bromine water, indicating no free anomeric carbon (non-reducing sugar). Structure A shows a 1,1-glycosidic linkage between two glucose units, making both anomeric carbons involved in the glycosidic bond, while structure B has a 1,4-linkage leaving one anomeric carbon free (reducing sugar).
+
+FINAL_ANSWER: A","The disaccharide cannot be oxidized by bromine water, indicating no free anomeric carbon (non-reducing sugar). Structure A shows a 1,1-glycosidic linkage between two glucose units, making both anomeric carbons involved in the glycosidic bond, while structure B has a 1,4-linkage leaving one anomeric carbon free (reducing sugar).",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,ACD,ACD,False,12.255335729569197,"REASONING: The image shows four different organic chemistry reactions. For the first reaction, KMnO4/KOH oxidizes the alkyl group to a carboxylic acid. For the second reaction, NaOH hydrolyzes both the ester and acid chloride groups to carboxylic acids. For the third reaction, H3O+ hydrolyzes the nitrile to a carboxylic acid while the ester remains intact. For the fourth reaction, Mg in dry ether forms a Grignard reagent from the aryl bromide.
+
+FINAL_ANSWER: ACD","The image shows four different organic chemistry reactions. For the first reaction, KMnO4/KOH oxidizes the alkyl group to a carboxylic acid. For the second reaction, NaOH hydrolyzes both the ester and acid chloride groups to carboxylic acids. For the third reaction, H3O+ hydrolyzes the nitrile to a carboxylic acid while the ester remains intact. For the fourth reaction, Mg in dry ether forms a Grignard reagent from the aryl bromide.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,B,B,True,12.249049797654152,"REASONING: Aspartame is described as a dipeptide aspartyl phenylalanine methyl ester. This means aspartic acid's carboxyl group forms a peptide bond with phenylalanine's amino group, and phenylalanine's carboxyl group is methylated. Option B shows the correct structure with the aspartic acid residue (with free carboxyl group) connected via peptide bond to phenylalanine residue (with methylated carboxyl group as -COOMe).
+
+FINAL_ANSWER: B","Aspartame is described as a dipeptide aspartyl phenylalanine methyl ester. This means aspartic acid's carboxyl group forms a peptide bond with phenylalanine's amino group, and phenylalanine's carboxyl group is methylated. Option B shows the correct structure with the aspartic acid residue (with free carboxyl group) connected via peptide bond to phenylalanine residue (with methylated carboxyl group as -COOMe).",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,ABD,A,A,False,14.826296012848616,"REASONING: The reaction of isopropylbenzene (cumene) with O2 followed by H3O+ treatment is the cumene process, which produces phenol and acetone (P). Acetone reacting with 3 equivalents of Cl2 gives chloroform (CHCl3) as compound Q. Treatment of CHCl3 with Ca(OH)2 produces formate salt (calcium formate) as S and compound R. The haloform reaction between acetone (P) and CHCl3 (R) in presence of KOH followed by acidification would give chloroacetic acid derivatives, not the structure shown in option A.
+
+FINAL_ANSWER: None of the options","The reaction of isopropylbenzene (cumene) with O2 followed by H3O+ treatment is the cumene process, which produces phenol and acetone (P). Acetone reacting with 3 equivalents of Cl2 gives chloroform (CHCl3) as compound Q. Treatment of CHCl3 with Ca(OH)2 produces formate salt (calcium formate) as S and compound R. The haloform reaction between acetone (P) and CHCl3 (R) in presence of KOH followed by acidification would give chloroacetic acid derivatives, not the structure shown in option A.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,D,A,A,False,9.879128701984882,"REASONING: L-Glucose undergoes hydrogenation with HI to form n-hexane, which then undergoes catalytic reforming with Cr2O3 at high temperature to form benzene. Finally, benzene reacts with excess Cl2 under UV light to undergo complete chlorination, replacing all six hydrogen atoms with chlorine atoms to form hexachlorobenzene.
+
+FINAL_ANSWER: A","L-Glucose undergoes hydrogenation with HI to form n-hexane, which then undergoes catalytic reforming with Cr2O3 at high temperature to form benzene. Finally, benzene reacts with excess Cl2 under UV light to undergo complete chlorination, replacing all six hydrogen atoms with chlorine atoms to form hexachlorobenzene.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,CD,AC,AC,False,11.48409864678979,"REASONING: The conversion from P to Q involves: 1) Reduction of the anhydride to a diol, 2) Hydrolysis of the ester to carboxylic acid, and 3) Partial reduction of the nitrile to aldehyde. Options A and C both accomplish these transformations - A uses LiAlH4 followed by controlled oxidation, while C uses NaBH4 for selective reduction followed by DIBAL-H for nitrile to aldehyde conversion.
+
+FINAL_ANSWER: AC","The conversion from P to Q involves: 1) Reduction of the anhydride to a diol, 2) Hydrolysis of the ester to carboxylic acid, and 3) Partial reduction of the nitrile to aldehyde. Options A and C both accomplish these transformations - A uses LiAlH4 followed by controlled oxidation, while C uses NaBH4 for selective reduction followed by DIBAL-H for nitrile to aldehyde conversion.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,A,A,False,8.118417620658875,"REASONING: The hydrogen in structure (A) is attached to a carbon adjacent to two electron-withdrawing groups (the aromatic ring and the carbonyl-like system), making it more acidic. The hydrogen in structure (B) is on a simple alkyl group attached to the aromatic ring, which provides less stabilization for the conjugate base.
+
+FINAL_ANSWER: A","The hydrogen in structure (A) is attached to a carbon adjacent to two electron-withdrawing groups (the aromatic ring and the carbonyl-like system), making it more acidic. The hydrogen in structure (B) is on a simple alkyl group attached to the aromatic ring, which provides less stabilization for the conjugate base.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,B,ACD,ACD,False,11.564272310584784,"REASONING: The reaction starts with cyclohexene reacting with HBr to form P (cyclohexyl bromide). The Finkelstein reaction converts bromide to iodide using NaI, making Q cyclohexyl iodide. The Swarts reaction converts bromide to fluoride using AgF or other fluorinating agents, making R cyclohexyl fluoride. Therefore, X represents Br in P, I in Q, and F in R.
+
+FINAL_ANSWER: ACD","The reaction starts with cyclohexene reacting with HBr to form P (cyclohexyl bromide). The Finkelstein reaction converts bromide to iodide using NaI, making Q cyclohexyl iodide. The Swarts reaction converts bromide to fluoride using AgF or other fluorinating agents, making R cyclohexyl fluoride. Therefore, X represents Br in P, I in Q, and F in R.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,D,A,A,False,10.484099246561527,"REASONING: The first reaction shows Hell-Volhard-Zelinsky reaction where Br₂/Red phosphorus converts the α-hydrogen of carboxylic acid to Br, followed by hydrolysis to give α-hydroxy acid. The second reaction is aldol condensation between benzaldehyde and acetaldehyde under basic conditions. The third reaction involves nucleophilic substitution of terminal alkyne with allyl bromide, followed by hydration of the triple bond.
+
+FINAL_ANSWER: A","The first reaction shows Hell-Volhard-Zelinsky reaction where Br₂/Red phosphorus converts the α-hydrogen of carboxylic acid to Br, followed by hydrolysis to give α-hydroxy acid. The second reaction is aldol condensation between benzaldehyde and acetaldehyde under basic conditions. The third reaction involves nucleophilic substitution of terminal alkyne with allyl bromide, followed by hydration of the triple bond.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,C,B,B,False,11.707506887614727,"REASONING: Option A shows a reaction sequence where a chloroalcohol is converted to a nitrile with NaCN, then hydrolyzed to a carboxylic acid, which would produce a hydroxy acid, not a dicarboxylic acid. Option B shows a compound with both aldehyde and alcohol groups being oxidized with Br2/H2O, which would oxidize both functional groups to carboxylic acids, producing a dicarboxylic acid.
+
+FINAL_ANSWER: B","Option A shows a reaction sequence where a chloroalcohol is converted to a nitrile with NaCN, then hydrolyzed to a carboxylic acid, which would produce a hydroxy acid, not a dicarboxylic acid. Option B shows a compound with both aldehyde and alcohol groups being oxidized with Br2/H2O, which would oxidize both functional groups to carboxylic acids, producing a dicarboxylic acid.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,AC,ABCDH,ABCDH,False,15.437575682997704,"REASONING: The reaction sequence shows tetralin undergoing oxidation with KMnO4/H+ followed by NH3 treatment to form X (likely phthalimide), then strong heating with ethanolic KOH and R-Br to form Y (N-alkylphthalimide), and finally NaOH treatment which would cleave the phthalimide to give an aromatic compound (phthalic acid) and Z (primary amine R-NH2).
+
+FINAL_ANSWER: This appears to be an incomplete question as no answer options (A, B, C, D) are visible in the image provided.","The reaction sequence shows tetralin undergoing oxidation with KMnO4/H+ followed by NH3 treatment to form X (likely phthalimide), then strong heating with ethanolic KOH and R-Br to form Y (N-alkylphthalimide), and finally NaOH treatment which would cleave the phthalimide to give an aromatic compound (phthalic acid) and Z (primary amine R-NH2).",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Claude Opus 4.7,anthropic/claude-opus-4,mmjee,bottomup,0.4,bottomup_0p4,BC,AI,AI,False,12.15477854758501,"I need to analyze the reaction sequence step by step.
+
+Starting material: A lactone (cyclic ester) with a phenyl group at the 4-position.
+
+Step 1: LiAlH4 reduction
+- LiAlH4 reduces the lactone to a diol
+- Product P: 4-phenyl-1,4-butanediol
+
+Step 2: CrO3-H2SO4 oxidation
+- This is Jones oxidation, which oxidizes alcohols
+- Primary alcohol → carboxylic acid
+- Secondary alcohol → ketone
+- Product Q: 4-oxo-4-phenylbutanoic acid
+
+Step 3: H2SO4 at","I need to analyze the reaction sequence step by step.
+
+Starting material: A lactone (cyclic ester) with a phenyl group at the 4-position.
+
+Step 1: LiAlH4 reduction
+- LiAlH4 reduces the lactone to a diol
+- Product P: 4-phenyl-1,4-butanediol
+
+Step 2: CrO3-H2SO4 oxidation
+- This is Jones oxidation, which oxidizes alcohols
+- Primary alcohol → carboxylic acid
+- Secondary alcohol → ketone
+- Product Q: 4-oxo-4-phenylbutanoic acid
+
+Step 3: H2SO4 at",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

@@ -1,0 +1,12 @@
+secondary_category,num_questions,avg_model_accuracy
+carbohydrate_classification,1,0.0
+conformer_stability,1,0.0
+coulombic_reasoning,2,12.5
+dipole_moment,1,0.0
+enthalpy_estimation,1,0.0
+lewis_structure,1,25.0
+molecular_geometry,1,0.0
+newman_projection,1,25.0
+phase_diagram,2,0.0
+stereochemistry,2,12.5
+titration_curve,2,12.5

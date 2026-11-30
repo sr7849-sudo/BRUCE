@@ -1,0 +1,8 @@
+model,skill,num_questions,correct,accuracy,accuracy_percent
+LLaVA-NeXT-Mistral-7B,arithmetic reasoning,99,51,0.5151515151515151,51.515151515151516
+LLaVA-NeXT-Mistral-7B,statistical reasoning,106,49,0.46226415094339623,46.22641509433962
+LLaVA-NeXT-Mistral-7B,scientific reasoning,94,37,0.39361702127659576,39.361702127659576
+LLaVA-NeXT-Mistral-7B,numeric commonsense,39,13,0.3333333333333333,33.33333333333333
+LLaVA-NeXT-Mistral-7B,algebraic reasoning,239,48,0.200836820083682,20.0836820083682
+LLaVA-NeXT-Mistral-7B,geometry reasoning,212,37,0.17452830188679244,17.452830188679243
+LLaVA-NeXT-Mistral-7B,logical reasoning,24,4,0.16666666666666666,16.666666666666664

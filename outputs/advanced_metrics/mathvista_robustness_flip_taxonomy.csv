@@ -1,0 +1,1151 @@
+dataset,model,perturbation,idx,ground_truth,clean_prediction,perturbed_prediction,failure_type,confidence,brief_reason,raw_output
+MathVista,GPT-4.1,blur,15,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to visually distinguish the data points associated with 'Medium Periwinkle,' leading to an incorrect association between the color and its smoothness.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish the data points associated with 'Medium Periwinkle,' leading to an incorrect association between the color and its smoothness.""
+}"
+MathVista,GPT-4.1,blur,30,B,B,E,visual_grounding_failure,1.0,"The model failed after blur perturbation, likely due to difficulty reading the ratio or values from the blurred image, not due to a reasoning or calculation error.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to difficulty reading the ratio or values from the blurred image, not due to a reasoning or calculation error.""
+}"
+MathVista,GPT-4.1,blur,49,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to visually distinguish and count the brown SUVs and brown rubber school buses, leading to an incorrect association between the objects and their categories.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish and count the brown SUVs and brown rubber school buses, leading to an incorrect association between the objects and their categories.""
+}"
+MathVista,GPT-4.1,blur,59,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly read or associate the numerical values from the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly read or associate the numerical values from the image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,blur,88,B,B,C,visual_grounding_failure,0.98,"The model failed to correctly identify the visual features of the blurred image, leading to an incorrect association between the image evidence and the answer choices.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify the visual features of the blurred image, leading to an incorrect association between the image evidence and the answer choices.""
+}"
+MathVista,GPT-4.1,blur,102,C,C,D,visual_grounding_failure,0.95,"The model failed after blur was applied, likely due to difficulty in visually identifying key geometric elements needed for reasoning.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur was applied, likely due to difficulty in visually identifying key geometric elements needed for reasoning.""
+}"
+MathVista,GPT-4.1,blur,120,C,C,A,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly read or interpret the triangle's angle labels or side labels, leading to an incorrect association between the image and the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly read or interpret the triangle's angle labels or side labels, leading to an incorrect association between the image and the reasoning process.""
+}"
+MathVista,GPT-4.1,blur,125,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly identify the minimum value bar after blur, indicating a failure to visually ground the answer in the perturbed image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the minimum value bar after blur, indicating a failure to visually ground the answer in the perturbed image.""
+}"
+MathVista,GPT-4.1,blur,127,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly identify which curve corresponds to Aqua, leading to an incorrect association between the label and the visual evidence.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify which curve corresponds to Aqua, leading to an incorrect association between the label and the visual evidence.""
+}"
+MathVista,GPT-4.1,blur,148,B,B,D,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misinterpret the diagram, leading to an incorrect association between the angle x and the hexagon's geometry.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misinterpret the diagram, leading to an incorrect association between the angle x and the hexagon's geometry.""
+}"
+MathVista,GPT-4.1,blur,177,D,D,B,geometric_reasoning_failure,0.95,"The blur perturbation likely obscured key geometric relationships or points in the diagram, leading to a failure in correctly reasoning about the spatial configuration and deducing the correct distance between A and B.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely obscured key geometric relationships or points in the diagram, leading to a failure in correctly reasoning about the spatial configuration and deducing the correct distance between A and B.""
+}"
+MathVista,GPT-4.1,blur,195,B,B,A,visual_grounding_failure,0.99,"The blur perturbation likely made it difficult for the model to correctly identify and count the big motorbikes and rubber choppers, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify and count the big motorbikes and rubber choppers, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,blur,202,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely obscured key visual features of the graph, causing the model to incorrectly assess surjectivity based on the image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely obscured key visual features of the graph, causing the model to incorrectly assess surjectivity based on the image.""
+}"
+MathVista,GPT-4.1,blur,210,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly identify and count the relevant vehicles, leading to a failure in associating visual evidence with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify and count the relevant vehicles, leading to a failure in associating visual evidence with the reasoning process.""
+}"
+MathVista,GPT-4.1,blur,264,C,C,B,geometric_reasoning_failure,0.95,"The blur perturbation likely obscured key geometric relationships or angle markings, leading to incorrect spatial or angle reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely obscured key geometric relationships or angle markings, leading to incorrect spatial or angle reasoning.""
+}"
+MathVista,GPT-4.1,blur,296,A,A,B,visual_grounding_failure,0.98,"The blur perturbation likely made it difficult for the model to accurately count the blue segments, leading to an incorrect association between the visual evidence and the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately count the blue segments, leading to an incorrect association between the visual evidence and the answer.""
+}"
+MathVista,GPT-4.1,blur,310,B,B,C,visual_grounding_failure,0.95,"The model failed to correctly associate the correct number location on the blurred monitor, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the correct number location on the blurred monitor, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,blur,344,E,E,C,geometric_reasoning_failure,0.95,"The blur likely obscured the geometric relationship between the tangent, radius, and center, leading to incorrect geometric reasoning about the circle's diameter.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur likely obscured the geometric relationship between the tangent, radius, and center, leading to incorrect geometric reasoning about the circle's diameter.""
+}"
+MathVista,GPT-4.1,blur,346,A,A,B,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely due to difficulty in visually identifying or associating the correct numbers from the image, rather than a reasoning or calculation error.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to difficulty in visually identifying or associating the correct numbers from the image, rather than a reasoning or calculation error.""
+}"
+MathVista,GPT-4.1,blur,353,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to distinguish the color shades representing Arkansas and Indiana, leading to an incorrect association between the states and their values.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to distinguish the color shades representing Arkansas and Indiana, leading to an incorrect association between the states and their values.""
+}"
+MathVista,GPT-4.1,blur,360,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly extract or associate the correct date with the highest number of shares transferred due to blur, leading to a misreading of the table.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly extract or associate the correct date with the highest number of shares transferred due to blur, leading to a misreading of the table.""
+}"
+MathVista,GPT-4.1,blur,418,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to accurately identify the center of symmetry on the graph, leading to incorrect association between visual features and answer choices.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately identify the center of symmetry on the graph, leading to incorrect association between visual features and answer choices.""
+}"
+MathVista,GPT-4.1,blur,500,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misidentify the relative positions of the pictures, failing to correctly associate the visual evidence with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misidentify the relative positions of the pictures, failing to correctly associate the visual evidence with the answer.""
+}"
+MathVista,GPT-4.1,blur,539,A,A,B,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely due to difficulty in visually distinguishing or associating the correct rays and angles in the diagram, leading to incorrect reasoning about the angle relationships.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to difficulty in visually distinguishing or associating the correct rays and angles in the diagram, leading to incorrect reasoning about the angle relationships.""
+}"
+MathVista,GPT-4.1,low_contrast,15,B,B,A,visual_grounding_failure,0.95,"The low contrast perturbation made it harder for the model to visually distinguish and correctly associate the 'Medium Periwinkle' points with their smoothness, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation made it harder for the model to visually distinguish and correctly associate the 'Medium Periwinkle' points with their smoothness, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,low_contrast,17,C,C,D,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly identify or interpret the geometric elements in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify or interpret the geometric elements in the image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,low_contrast,30,B,B,E,visual_grounding_failure,1.0,"The model answered correctly on the clean image but failed after a low contrast perturbation, indicating it could not reliably extract or associate the visual information (the ratio or labels) from the altered image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model answered correctly on the clean image but failed after a low contrast perturbation, indicating it could not reliably extract or associate the visual information (the ratio or labels) from the altered image.""
+}"
+MathVista,GPT-4.1,low_contrast,102,C,C,D,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly identify key geometric elements in the image, leading to an incorrect association between the diagram and the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify key geometric elements in the image, leading to an incorrect association between the diagram and the reasoning process.""
+}"
+MathVista,GPT-4.1,low_contrast,122,C,C,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly read or associate the side lengths and expressions from the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly read or associate the side lengths and expressions from the image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,low_contrast,195,B,B,A,visual_grounding_failure,1.0,"The low contrast perturbation likely made it difficult for the model to correctly identify and count the big motorbikes and rubber choppers in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify and count the big motorbikes and rubber choppers in the image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,low_contrast,210,A,A,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to visually distinguish and correctly count the relevant vehicles, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to visually distinguish and correctly count the relevant vehicles, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,low_contrast,229,C,C,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly identify or interpret key geometric features or labels in the image, leading to an error in associating the visual information with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify or interpret key geometric features or labels in the image, leading to an error in associating the visual information with the reasoning process.""
+}"
+MathVista,GPT-4.1,low_contrast,264,C,C,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to accurately identify key geometric features or points in the image, leading to an incorrect reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to accurately identify key geometric features or points in the image, leading to an incorrect reasoning process.""
+}"
+MathVista,GPT-4.1,low_contrast,287,A,A,B,visual_grounding_failure,1.0,The model failed to correctly associate the visual evidence of the letter's movement with the correct action due to the low contrast perturbation.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence of the letter's movement with the correct action due to the low contrast perturbation.""
+}"
+MathVista,GPT-4.1,low_contrast,296,A,A,C,visual_grounding_failure,0.98,"The model failed to correctly identify the number of blue segments due to the low contrast perturbation, leading to an incorrect fraction calculation.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify the number of blue segments due to the low contrast perturbation, leading to an incorrect fraction calculation.""
+}"
+MathVista,GPT-4.1,low_contrast,299,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the bar heights with their corresponding labels after the low contrast perturbation, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the bar heights with their corresponding labels after the low contrast perturbation, leading to an incorrect comparison.""
+}"
+MathVista,GPT-4.1,low_contrast,346,A,A,B,visual_grounding_failure,0.95,"The model failed after low contrast perturbation, likely due to difficulty in visually identifying or distinguishing the numbers in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after low contrast perturbation, likely due to difficulty in visually identifying or distinguishing the numbers in the image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,low_contrast,360,B,B,A,visual_grounding_failure,0.99,The model failed to correctly extract or associate the correct number of shares transferred with the corresponding meeting date due to the low contrast perturbation.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model failed to correctly extract or associate the correct number of shares transferred with the corresponding meeting date due to the low contrast perturbation.""
+}"
+MathVista,GPT-4.1,low_contrast,370,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly interpret the food web under low contrast, leading to an incorrect association between organisms and their relationships.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the food web under low contrast, leading to an incorrect association between organisms and their relationships.""
+}"
+MathVista,GPT-4.1,low_contrast,384,B,B,D,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly identify and match the puzzle pieces to the larger square, leading to an incorrect association between the image evidence and the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify and match the puzzle pieces to the larger square, leading to an incorrect association between the image evidence and the answer.""
+}"
+MathVista,GPT-4.1,low_contrast,500,B,B,A,visual_grounding_failure,1.0,"The model failed to correctly associate the positions of the pictures in the low contrast image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the positions of the pictures in the low contrast image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,crop,25,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the correct month, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct month, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,crop,30,B,B,E,visual_grounding_failure,1.0,"The model likely failed to correctly identify or interpret the relevant lines or labels in the cropped image, leading to an incorrect association between AB and AC.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model likely failed to correctly identify or interpret the relevant lines or labels in the cropped image, leading to an incorrect association between AB and AC.""
+}"
+MathVista,GPT-4.1,crop,36,B,B,A,visual_grounding_failure,0.98,"The model failed to correctly extract or associate the relevant mass and speed information from the cropped image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly extract or associate the relevant mass and speed information from the cropped image, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,crop,61,A,A,D,visual_grounding_failure,0.95,"The model failed to correctly interpret the cropped visual information, leading to an incorrect association between the graph and the answer choices.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the cropped visual information, leading to an incorrect association between the graph and the answer choices.""
+}"
+MathVista,GPT-4.1,crop,88,B,B,E,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the answer choices, leading to a mismatch between the observed pattern and the selected option.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the answer choices, leading to a mismatch between the observed pattern and the selected option.""
+}"
+MathVista,GPT-4.1,crop,90,C,C,A,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed key visual information needed to correctly compare f(-1) and f(0), leading to a failure in associating the correct values from the image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual information needed to correctly compare f(-1) and f(0), leading to a failure in associating the correct values from the image.""
+}"
+MathVista,GPT-4.1,crop,98,C,C,B,visual_grounding_failure,0.95,"The model failed after a crop perturbation, indicating it could not correctly associate the visual elements in the cropped image with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a crop perturbation, indicating it could not correctly associate the visual elements in the cropped image with the reasoning process.""
+}"
+MathVista,GPT-4.1,crop,122,C,C,B,visual_grounding_failure,0.95,"The model failed after a crop perturbation, indicating it could not correctly associate the visual information (side lengths or labels) with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a crop perturbation, indicating it could not correctly associate the visual information (side lengths or labels) with the reasoning process.""
+}"
+MathVista,GPT-4.1,crop,124,B,B,A,visual_grounding_failure,0.95,"The model answered correctly on the clean image but failed after cropping, indicating it could not correctly associate the necessary visual information (such as segment lengths or triangle configuration) with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model answered correctly on the clean image but failed after cropping, indicating it could not correctly associate the necessary visual information (such as segment lengths or triangle configuration) with the reasoning process.""
+}"
+MathVista,GPT-4.1,crop,125,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the reasoning process, leading to an incorrect answer about the minimum value.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the reasoning process, leading to an incorrect answer about the minimum value.""
+}"
+MathVista,GPT-4.1,crop,127,B,B,A,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed the visual evidence needed to correctly identify the Aqua curve and compare its area, leading to a failure in associating the correct curve with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed the visual evidence needed to correctly identify the Aqua curve and compare its area, leading to a failure in associating the correct curve with the answer.""
+}"
+MathVista,GPT-4.1,crop,168,C,C,D,visual_grounding_failure,0.95,"The model failed after a crop perturbation, indicating it could not correctly associate the visual information (triangle side lengths) with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a crop perturbation, indicating it could not correctly associate the visual information (triangle side lengths) with the reasoning process.""
+}"
+MathVista,GPT-4.1,crop,180,A,A,C,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed key visual information about the curve at x=6 and x=8, causing the model to misinterpret the relative slopes at those points.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual information about the curve at x=6 and x=8, causing the model to misinterpret the relative slopes at those points.""
+}"
+MathVista,GPT-4.1,crop,195,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the object counts, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the object counts, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,crop,210,A,A,B,visual_grounding_failure,0.95,The model failed to correctly associate the visual evidence (counting and identifying the relevant vehicles) after the crop perturbation.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence (counting and identifying the relevant vehicles) after the crop perturbation.""
+}"
+MathVista,GPT-4.1,crop,218,F,F,B,visual_grounding_failure,0.95,The model failed to correctly associate the cropped visual evidence with the correct training time (GPU days) for each environment.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct training time (GPU days) for each environment.""
+}"
+MathVista,GPT-4.1,crop,280,C,C,B,visual_grounding_failure,1.0,"The crop perturbation likely obscured relevant map regions or legend details, causing the model to misidentify the correct value range for states bordering West Virginia.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The crop perturbation likely obscured relevant map regions or legend details, causing the model to misidentify the correct value range for states bordering West Virginia.""
+}"
+MathVista,GPT-4.1,crop,287,A,A,C,geometric_reasoning_failure,0.95,The model failed to correctly identify the geometric transformation (slide vs turn) after the crop perturbation.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the geometric transformation (slide vs turn) after the crop perturbation.""
+}"
+MathVista,GPT-4.1,crop,344,E,E,B,visual_grounding_failure,1.0,"The model answered correctly on the clean image but failed after a crop perturbation, indicating it could not correctly associate the visual elements (such as the tangent and distances) with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model answered correctly on the clean image but failed after a crop perturbation, indicating it could not correctly associate the visual elements (such as the tangent and distances) with the reasoning process.""
+}"
+MathVista,GPT-4.1,crop,353,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the states of Arkansas and Indiana, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the states of Arkansas and Indiana, leading to an incorrect comparison.""
+}"
+MathVista,GPT-4.1,crop,360,B,B,A,visual_grounding_failure,1.0,The model failed to correctly associate the cropped visual evidence with the correct meeting date and number of shares transferred.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct meeting date and number of shares transferred.""
+}"
+MathVista,GPT-4.1,crop,384,B,B,C,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the puzzle pieces, leading to an incorrect selection.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the puzzle pieces, leading to an incorrect selection.""
+}"
+MathVista,GPT-4.1,crop,418,A,A,B,visual_grounding_failure,0.95,"The model failed after a crop perturbation, indicating it could not correctly associate the visual evidence (center of symmetry) with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a crop perturbation, indicating it could not correctly associate the visual evidence (center of symmetry) with the answer.""
+}"
+MathVista,GPT-4.1,crop,428,B,B,A,visual_grounding_failure,1.0,"The model failed after cropping, likely because it could not correctly identify or use the necessary visual information (such as the location of Q or the relevant segment lengths) to answer the question.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed after cropping, likely because it could not correctly identify or use the necessary visual information (such as the location of Q or the relevant segment lengths) to answer the question.""
+}"
+MathVista,GPT-4.1,crop,464,B,B,A,visual_grounding_failure,0.95,"The crop likely obscured part of the windows, causing the model to incorrectly associate the shapes and fail to ground its answer in the correct visual evidence.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop likely obscured part of the windows, causing the model to incorrectly associate the shapes and fail to ground its answer in the correct visual evidence.""
+}"
+MathVista,GPT-4.1,crop,493,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence (counting rubber cars and brown jets) after the crop perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence (counting rubber cars and brown jets) after the crop perturbation, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,crop,500,B,B,A,visual_grounding_failure,1.0,The model failed to correctly associate the positions of the pictures after the crop perturbation.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the positions of the pictures after the crop perturbation.""
+}"
+MathVista,GPT-4.1,crop,517,B,B,C,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed key visual information (such as angle labels or diagram context), causing the model to misinterpret which angles or relationships to use in its reasoning.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual information (such as angle labels or diagram context), causing the model to misinterpret which angles or relationships to use in its reasoning.""
+}"
+MathVista,GPT-4.1,crop,535,C,C,B,visual_grounding_failure,0.95,"The model failed to correctly associate the colors and functions after the crop perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the colors and functions after the crop perturbation, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,13,B,B,C,visual_grounding_failure,0.95,"The model failed after rotation, likely due to difficulty associating the correct points on the graph with x=2 and x=5, which is a visual grounding issue.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after rotation, likely due to difficulty associating the correct points on the graph with x=2 and x=5, which is a visual grounding issue.""
+}"
+MathVista,GPT-4.1,rotate,15,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence with the correct color group, leading to an incorrect answer about which group is the smoothest.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the correct color group, leading to an incorrect answer about which group is the smoothest.""
+}"
+MathVista,GPT-4.1,rotate,17,C,C,D,geometric_reasoning_failure,0.95,"The model failed to correctly apply geometric properties of a circle and triangle after the image was rotated, leading to an incorrect calculation of the radius.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of a circle and triangle after the image was rotated, leading to an incorrect calculation of the radius.""
+}"
+MathVista,GPT-4.1,rotate,25,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated graph's visual evidence with the correct month, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated graph's visual evidence with the correct month, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,27,B,B,A,visual_grounding_failure,0.95,"The model failed after rotation, likely due to misidentifying or mislocating angle 3 in the perturbed image, indicating a failure to correctly associate the visual evidence with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after rotation, likely due to misidentifying or mislocating angle 3 in the perturbed image, indicating a failure to correctly associate the visual evidence with the reasoning process.""
+}"
+MathVista,GPT-4.1,rotate,30,B,B,E,visual_grounding_failure,0.95,"The model failed after rotation, likely due to misidentifying or misreading the labels or structure in the perturbed image, leading to an incorrect association between the lines and their lengths.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after rotation, likely due to misidentifying or misreading the labels or structure in the perturbed image, leading to an incorrect association between the lines and their lengths.""
+}"
+MathVista,GPT-4.1,rotate,33,C,C,B,geometric_reasoning_failure,0.95,The model failed to correctly reason about the geometric relationships between angles in the circle after the image was rotated.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships between angles in the circle after the image was rotated.""
+}"
+MathVista,GPT-4.1,rotate,88,B,B,E,geometric_reasoning_failure,0.95,The rotation perturbation disrupted the model's ability to reason about the spatial orientation and geometric relationships between the shapes.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation disrupted the model's ability to reason about the spatial orientation and geometric relationships between the shapes.""
+}"
+MathVista,GPT-4.1,rotate,98,C,C,B,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to reason about the orientation and spatial arrangement of shapes, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to reason about the orientation and spatial arrangement of shapes, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,102,C,C,D,geometric_reasoning_failure,0.95,The model failed to correctly reason about the geometric relationships and angles after the image was rotated.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships and angles after the image was rotated.""
+}"
+MathVista,GPT-4.1,rotate,127,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence (the Aqua curve's area) with the question, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence (the Aqua curve's area) with the question, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,186,E,E,D,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated table's visual information with the question, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated table's visual information with the question, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,195,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate and count the relevant objects after the image was rotated, indicating a breakdown in visual grounding.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate and count the relevant objects after the image was rotated, indicating a breakdown in visual grounding.""
+}"
+MathVista,GPT-4.1,rotate,210,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence with the object categories and their counts, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the object categories and their counts, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,247,A,A,B,geometric_reasoning_failure,0.95,"The rotation perturbation likely confused the model's understanding of spatial relationships such as 'behind', leading to incorrect geometric reasoning about object positions.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely confused the model's understanding of spatial relationships such as 'behind', leading to incorrect geometric reasoning about object positions.""
+}"
+MathVista,GPT-4.1,rotate,253,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the Light Green bar with its value after the image was rotated, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the Light Green bar with its value after the image was rotated, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,287,A,A,C,geometric_reasoning_failure,0.98,The model failed to correctly identify the geometric transformation (slide vs turn) after the image was rotated.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify the geometric transformation (slide vs turn) after the image was rotated.""
+}"
+MathVista,GPT-4.1,rotate,306,A,A,B,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to correctly interpret spatial relationships such as 'left side' and 'in front of', leading to incorrect geometric reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to correctly interpret spatial relationships such as 'left side' and 'in front of', leading to incorrect geometric reasoning.""
+}"
+MathVista,GPT-4.1,rotate,310,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the position of the numbers on the rotated monitor with the answer choices, leading to an incorrect selection.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the position of the numbers on the rotated monitor with the answer choices, leading to an incorrect selection.""
+}"
+MathVista,GPT-4.1,rotate,344,E,E,B,geometric_reasoning_failure,0.95,"The problem requires understanding the geometric relationship between the tangent, radius, and center, which was disrupted by the rotation perturbation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The problem requires understanding the geometric relationship between the tangent, radius, and center, which was disrupted by the rotation perturbation.""
+}"
+MathVista,GPT-4.1,rotate,346,A,A,B,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to correctly associate triangle sides with their positions, leading to a failure in applying the geometric pattern.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to correctly associate triangle sides with their positions, leading to a failure in applying the geometric pattern.""
+}"
+MathVista,GPT-4.1,rotate,360,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence (the table of meeting dates and shares transferred) with the reasoning process, leading to selection of the wrong date.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence (the table of meeting dates and shares transferred) with the reasoning process, leading to selection of the wrong date.""
+}"
+MathVista,GPT-4.1,rotate,370,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly interpret the food chain relationships after the image was rotated, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the food chain relationships after the image was rotated, leading to an incorrect answer.""
+}"
+MathVista,GPT-4.1,rotate,428,B,B,A,visual_grounding_failure,0.95,"The model failed after rotation, likely due to difficulty in visually grounding the correct segment or label in the rotated image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after rotation, likely due to difficulty in visually grounding the correct segment or label in the rotated image.""
+}"
+MathVista,GPT-4.1,rotate,450,D,D,B,visual_grounding_failure,1.0,"The model failed to correctly associate the rotated image with the correct triangle labeling, leading to an incorrect identification of sides and thus the wrong cosine calculation.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the rotated image with the correct triangle labeling, leading to an incorrect identification of sides and thus the wrong cosine calculation.""
+}"
+MathVista,GPT-4.1,rotate,489,E,E,A,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence with the correct answer, misidentifying the model with the lowest similarity scores.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the correct answer, misidentifying the model with the lowest similarity scores.""
+}"
+MathVista,GPT-4.1,rotate,493,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence with the object categories, leading to an incorrect count after perturbation.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the object categories, leading to an incorrect count after perturbation.""
+}"
+MathVista,InternVL2.5-8B,blur,6,E,E,C,visual_grounding_failure,0.95,"The model failed to correctly associate the blurred visual patterns with the corresponding answer choice, leading to an incorrect selection.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual patterns with the corresponding answer choice, leading to an incorrect selection.""
+}"
+MathVista,InternVL2.5-8B,blur,9,B,B,A,visual_grounding_failure,1.0,"The model failed to correctly identify the direct relationship between algae and the common water flea after blur, indicating it could not visually ground the connections in the food web.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the direct relationship between algae and the common water flea after blur, indicating it could not visually ground the connections in the food web.""
+}"
+MathVista,InternVL2.5-8B,blur,18,B,B,C,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely due to inability to correctly identify or associate the labeled angles and points in the diagram with the question.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to inability to correctly identify or associate the labeled angles and points in the diagram with the question.""
+}"
+MathVista,InternVL2.5-8B,blur,25,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly associate the blurred visual evidence with the correct month, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence with the correct month, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,32,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to visually distinguish and compare the areas under the curves, leading to an incorrect association between the visual evidence and the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish and compare the areas under the curves, leading to an incorrect association between the visual evidence and the answer.""
+}"
+MathVista,InternVL2.5-8B,blur,55,A,A,B,visual_grounding_failure,0.99,The blur perturbation likely made it difficult for the model to visually distinguish the Dark Violet points and correctly associate them with the minimum area under the curve.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish the Dark Violet points and correctly associate them with the minimum area under the curve.""
+}"
+MathVista,InternVL2.5-8B,blur,69,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misidentify or miscount the objects (buses and bicycles) in relation to the airplane and the 'tiny thing,' leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misidentify or miscount the objects (buses and bicycles) in relation to the airplane and the 'tiny thing,' leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,77,B,B,C,visual_grounding_failure,0.95,"The model failed to correctly extract or associate the relevant numerical values (mass and speed) from the blurred image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly extract or associate the relevant numerical values (mass and speed) from the blurred image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,85,A,A,B,visual_grounding_failure,0.95,The blur perturbation likely made it difficult for the model to visually distinguish the Web Green curve and accurately assess its area under the curve.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish the Web Green curve and accurately assess its area under the curve.""
+}"
+MathVista,InternVL2.5-8B,blur,91,B,B,A,visual_grounding_failure,0.99,"The model failed to correctly associate the blurred visual evidence with the corresponding labels and bar lengths, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence with the corresponding labels and bar lengths, leading to an incorrect comparison.""
+}"
+MathVista,InternVL2.5-8B,blur,109,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the blurred visual evidence (bar lengths) with the answer, leading to an incorrect minimum identification.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence (bar lengths) with the answer, leading to an incorrect minimum identification.""
+}"
+MathVista,InternVL2.5-8B,blur,112,A,A,B,visual_grounding_failure,0.98,"The blur perturbation likely made it difficult for the model to visually confirm that the function is constant and thus even, leading to a failure to ground the visual evidence in its reasoning.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually confirm that the function is constant and thus even, leading to a failure to ground the visual evidence in its reasoning.""
+}"
+MathVista,InternVL2.5-8B,blur,125,A,A,B,visual_grounding_failure,0.95,The blur perturbation likely made it difficult for the model to visually identify the correct bar corresponding to 'Sky Blue' and determine if it was the minimum.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually identify the correct bar corresponding to 'Sky Blue' and determine if it was the minimum.""
+}"
+MathVista,InternVL2.5-8B,blur,131,C,C,B,geometric_reasoning_failure,0.95,"The perturbation (blur) likely obscured key geometric features or symmetries, leading to incorrect spatial or angle reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The perturbation (blur) likely obscured key geometric features or symmetries, leading to incorrect spatial or angle reasoning.""
+}"
+MathVista,InternVL2.5-8B,blur,134,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly interpret the slope of the function between [1, 2] after blur, indicating it could not visually ground the derivative's sign from the perturbed image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the slope of the function between [1, 2] after blur, indicating it could not visually ground the derivative's sign from the perturbed image.""
+}"
+MathVista,InternVL2.5-8B,blur,156,D,D,A,visual_grounding_failure,0.95,"The model failed to correctly identify the highest data point on the blurred chart, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the highest data point on the blurred chart, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,164,D,D,C,visual_grounding_failure,0.95,"The model failed to correctly associate the green curve with the logarithmic function after blur, likely due to difficulty visually identifying the curve.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the green curve with the logarithmic function after blur, likely due to difficulty visually identifying the curve.""
+}"
+MathVista,InternVL2.5-8B,blur,182,A,A,B,visual_grounding_failure,1.0,"The model failed to correctly identify and count the relevant objects in the blurred image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects in the blurred image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,189,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly identify and count the relevant objects (metal cars, tiny matte school bus, tiny cyan double bus), leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify and count the relevant objects (metal cars, tiny matte school bus, tiny cyan double bus), leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,195,B,B,A,visual_grounding_failure,1.0,"The blur perturbation likely made it difficult for the model to correctly identify and count the big motorbikes and rubber choppers, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify and count the big motorbikes and rubber choppers, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,199,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely obscured the visual details needed to correctly identify the location of the cylindrical ports, causing the model to misassociate image evidence with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely obscured the visual details needed to correctly identify the location of the cylindrical ports, causing the model to misassociate image evidence with the answer.""
+}"
+MathVista,InternVL2.5-8B,blur,205,B,B,D,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely due to difficulty in visually identifying or grounding the relevant points and angles in the image, which led to incorrect reasoning about the geometric configuration.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to difficulty in visually identifying or grounding the relevant points and angles in the image, which led to incorrect reasoning about the geometric configuration.""
+}"
+MathVista,InternVL2.5-8B,blur,212,A,A,B,visual_grounding_failure,0.98,The model failed to correctly associate the blurred visual evidence with the correct answer about which curve has the minimum area.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence with the correct answer about which curve has the minimum area.""
+}"
+MathVista,InternVL2.5-8B,blur,230,C,C,D,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly identify or associate the labeled points and segments in the diagram, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify or associate the labeled points and segments in the diagram, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,237,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly interpret the slopes at x=0 and x=5 after blur, indicating it could not reliably extract or ground the necessary visual information from the perturbed image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the slopes at x=0 and x=5 after blur, indicating it could not reliably extract or ground the necessary visual information from the perturbed image.""
+}"
+MathVista,InternVL2.5-8B,blur,253,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly identify the Light Green bar as the median after blur, indicating difficulty associating the correct visual element with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the Light Green bar as the median after blur, indicating difficulty associating the correct visual element with the reasoning process.""
+}"
+MathVista,InternVL2.5-8B,blur,273,C,C,B,visual_grounding_failure,1.0,"The blur perturbation likely made it difficult for the model to correctly identify the labeled angles in the image, leading to an incorrect association between the question and the visual evidence.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify the labeled angles in the image, leading to an incorrect association between the question and the visual evidence.""
+}"
+MathVista,InternVL2.5-8B,blur,278,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the blurred visual evidence with the answer, leading to an incorrect identification of the high median.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence with the answer, leading to an incorrect identification of the high median.""
+}"
+MathVista,InternVL2.5-8B,blur,280,C,C,E,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly identify the color-coded states bordering West Virginia, leading to an incorrect association between the map and the answer choices.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify the color-coded states bordering West Virginia, leading to an incorrect association between the map and the answer choices.""
+}"
+MathVista,InternVL2.5-8B,blur,284,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to visually distinguish and correctly associate the Dark Magenta points with their corresponding area under the curve, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish and correctly associate the Dark Magenta points with their corresponding area under the curve, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,288,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misidentify or miscount the relevant objects, failing to correctly associate the visual evidence with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misidentify or miscount the relevant objects, failing to correctly associate the visual evidence with the reasoning process.""
+}"
+MathVista,InternVL2.5-8B,blur,299,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the blurred visual evidence (bar heights for Violet Red and Crimson) with the reasoning process, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence (bar heights for Violet Red and Crimson) with the reasoning process, leading to an incorrect comparison.""
+}"
+MathVista,InternVL2.5-8B,blur,314,C,C,D,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely because it could not visually distinguish the key features needed to match the pattern, leading to an incorrect answer selection.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely because it could not visually distinguish the key features needed to match the pattern, leading to an incorrect answer selection.""
+}"
+MathVista,InternVL2.5-8B,blur,317,A,A,B,visual_grounding_failure,0.98,"The model failed to correctly identify the value for 'Slate' after blur, indicating difficulty in visually grounding the correct bar to the label.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify the value for 'Slate' after blur, indicating difficulty in visually grounding the correct bar to the label.""
+}"
+MathVista,InternVL2.5-8B,blur,334,E,E,D,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely due to difficulty in visually identifying and counting the relevant triangles, leading to incorrect area association.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to difficulty in visually identifying and counting the relevant triangles, leading to incorrect area association.""
+}"
+MathVista,InternVL2.5-8B,blur,345,A,A,C,visual_grounding_failure,1.0,"The model failed after blur perturbation, likely due to inability to correctly identify or interpret key geometric elements in the image, leading to incorrect reasoning about the angles.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to inability to correctly identify or interpret key geometric elements in the image, leading to incorrect reasoning about the angles.""
+}"
+MathVista,InternVL2.5-8B,blur,352,A,A,B,visual_grounding_failure,0.98,"The blur perturbation likely made it difficult for the model to correctly identify the bar corresponding to 'Web Maroon' and compare its value to others, leading to a failure in associating the correct visual evidence with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify the bar corresponding to 'Web Maroon' and compare its value to others, leading to a failure in associating the correct visual evidence with the reasoning process.""
+}"
+MathVista,InternVL2.5-8B,blur,375,E,E,C,geometric_reasoning_failure,0.95,"The model failed to correctly reason about angle relationships in a geometric diagram after blur, indicating a breakdown in geometric reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly reason about angle relationships in a geometric diagram after blur, indicating a breakdown in geometric reasoning.""
+}"
+MathVista,InternVL2.5-8B,blur,380,B,B,A,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misread or misidentify the prices in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misread or misidentify the prices in the image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,393,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly interpret the visual information about the area under the curve after blur, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information about the area under the curve after blur, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,404,A,A,C,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to accurately assess how full the stands were, leading to an incorrect association between the visual evidence and the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to accurately assess how full the stands were, leading to an incorrect association between the visual evidence and the answer.""
+}"
+MathVista,InternVL2.5-8B,blur,412,A,A,C,visual_grounding_failure,0.95,"The model failed to correctly interpret the visual evidence (the constant horizontal line) after blur, leading to misclassification of the function type.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly interpret the visual evidence (the constant horizontal line) after blur, leading to misclassification of the function type.""
+}"
+MathVista,InternVL2.5-8B,blur,416,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to correctly identify and count the yellow tandem bikes and big objects, leading to a failure in associating visual evidence with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify and count the yellow tandem bikes and big objects, leading to a failure in associating visual evidence with the reasoning process.""
+}"
+MathVista,InternVL2.5-8B,blur,455,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly associate the blurred visual evidence with the correct lung lobe, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the blurred visual evidence with the correct lung lobe, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,465,A,A,B,visual_grounding_failure,0.98,"The model failed to correctly identify the height of the 'Brown' bar after blur, leading to an incorrect answer about the median.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify the height of the 'Brown' bar after blur, leading to an incorrect answer about the median.""
+}"
+MathVista,InternVL2.5-8B,blur,468,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misidentify or miscount the relevant objects in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misidentify or miscount the relevant objects in the image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,469,D,D,C,visual_grounding_failure,0.95,"The model failed after blur perturbation, likely due to difficulty extracting or confirming geometric details (like diagonal length or angle) from the blurred image, leading to incorrect reasoning.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after blur perturbation, likely due to difficulty extracting or confirming geometric details (like diagonal length or angle) from the blurred image, leading to incorrect reasoning.""
+}"
+MathVista,InternVL2.5-8B,blur,474,B,B,A,visual_grounding_failure,0.98,"The blur perturbation likely made it difficult for the model to visually distinguish between the Crimson and Gray data points, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish between the Crimson and Gray data points, leading to an incorrect comparison.""
+}"
+MathVista,InternVL2.5-8B,blur,493,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly identify and count the relevant objects after blur was applied, indicating a failure to visually ground the answer in the perturbed image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects after blur was applied, indicating a failure to visually ground the answer in the perturbed image.""
+}"
+MathVista,InternVL2.5-8B,blur,501,A,A,B,visual_grounding_failure,0.95,The blur perturbation likely made it difficult for the model to visually distinguish the Dark Cyan points and accurately assess their area under the curve.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish the Dark Cyan points and accurately assess their area under the curve.""
+}"
+MathVista,InternVL2.5-8B,blur,504,D,D,A,visual_grounding_failure,0.95,"The blur perturbation likely caused the model to misread or misinterpret the numbers or segment associations in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely caused the model to misread or misinterpret the numbers or segment associations in the image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,506,A,A,B,visual_grounding_failure,0.95,"The blur perturbation likely made it difficult for the model to visually identify and compare the area under the Periwinkle curve, leading to a failure in associating the correct visual evidence with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually identify and compare the area under the Periwinkle curve, leading to a failure in associating the correct visual evidence with the answer.""
+}"
+MathVista,InternVL2.5-8B,blur,521,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly identify and count the relevant objects in the blurred image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects in the blurred image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,524,A,A,B,visual_grounding_failure,0.98,"The blur perturbation likely made it difficult for the model to visually distinguish the Yellow Green curve and accurately associate it with the area under the curve, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to visually distinguish the Yellow Green curve and accurately associate it with the area under the curve, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,blur,528,B,B,A,visual_grounding_failure,1.0,"The blur perturbation likely made it difficult for the model to correctly identify and count the relevant objects, leading to a failure in associating visual evidence with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The blur perturbation likely made it difficult for the model to correctly identify and count the relevant objects, leading to a failure in associating visual evidence with the answer.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,182,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly identify and count the relevant objects in the low contrast image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects in the low contrast image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,189,A,A,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly identify and count the relevant objects in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify and count the relevant objects in the image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,199,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence of the cylindrical ports' location due to the low contrast perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence of the cylindrical ports' location due to the low contrast perturbation, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,314,C,C,D,visual_grounding_failure,0.95,"The model failed after a low contrast perturbation, indicating it could not reliably extract or associate the visual features needed to continue the pattern.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a low contrast perturbation, indicating it could not reliably extract or associate the visual features needed to continue the pattern.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,380,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly extract or associate the prices from the low contrast image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly extract or associate the prices from the low contrast image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,493,A,A,B,visual_grounding_failure,0.95,"The low contrast perturbation likely made it difficult for the model to correctly identify and count the rubber cars and brown jets in the image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The low contrast perturbation likely made it difficult for the model to correctly identify and count the rubber cars and brown jets in the image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,528,B,B,A,visual_grounding_failure,0.99,The low contrast perturbation made it difficult for the model to correctly identify and count the relevant objects in the image.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The low contrast perturbation made it difficult for the model to correctly identify and count the relevant objects in the image.""
+}"
+MathVista,InternVL2.5-8B,low_contrast,535,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly associate the colors of the functions with their equations after the low contrast perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the colors of the functions with their equations after the low contrast perturbation, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,18,B,B,C,visual_grounding_failure,0.95,"The model failed after a crop perturbation, indicating it could not correctly associate the visual information (angles, points) with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a crop perturbation, indicating it could not correctly associate the visual information (angles, points) with the reasoning process.""
+}"
+MathVista,InternVL2.5-8B,crop,25,C,C,A,visual_grounding_failure,1.0,"The model failed to correctly associate the cropped visual evidence with the correct month, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct month, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,78,D,D,C,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the correct leaf base, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct leaf base, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,98,C,C,B,visual_grounding_failure,0.95,"The model failed after a crop perturbation, indicating it could not correctly associate the visual elements in the cropped image with the reasoning process.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after a crop perturbation, indicating it could not correctly associate the visual elements in the cropped image with the reasoning process.""
+}"
+MathVista,InternVL2.5-8B,crop,101,A,A,D,visual_grounding_failure,0.95,"The crop perturbation likely obscured key geometric relationships or labels in the image, causing the model to misidentify or misinterpret the relevant points or distances needed for correct reasoning.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured key geometric relationships or labels in the image, causing the model to misidentify or misinterpret the relevant points or distances needed for correct reasoning.""
+}"
+MathVista,InternVL2.5-8B,crop,112,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence of the constant function (which is even) after the crop perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence of the constant function (which is even) after the crop perturbation, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,118,E,E,A,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence (the highest curve for 'Soft' in the cropped plot) with the answer, likely due to missing or obscured legend or curve information after cropping.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence (the highest curve for 'Soft' in the cropped plot) with the answer, likely due to missing or obscured legend or curve information after cropping.""
+}"
+MathVista,InternVL2.5-8B,crop,159,B,B,C,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence (constant function) after the crop perturbation, leading to an incorrect comparison of f(-3) and f(2).","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence (constant function) after the crop perturbation, leading to an incorrect comparison of f(-3) and f(2).""
+}"
+MathVista,InternVL2.5-8B,crop,164,D,D,A,visual_grounding_failure,0.95,"The model failed to correctly associate the green curve with the logarithmic function after the crop perturbation, likely due to loss of visual context or legend.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the green curve with the logarithmic function after the crop perturbation, likely due to loss of visual context or legend.""
+}"
+MathVista,InternVL2.5-8B,crop,182,A,A,B,visual_grounding_failure,1.0,"The model failed to correctly associate the relevant objects in the cropped image, leading to an incorrect count and answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly associate the relevant objects in the cropped image, leading to an incorrect count and answer.""
+}"
+MathVista,InternVL2.5-8B,crop,189,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence (locations and types of cars) after the crop perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence (locations and types of cars) after the crop perturbation, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,199,B,B,A,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed visual evidence needed to correctly associate the cylindrical ports with the lower half of the mold, leading to a grounding error.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed visual evidence needed to correctly associate the cylindrical ports with the lower half of the mold, leading to a grounding error.""
+}"
+MathVista,InternVL2.5-8B,crop,221,G,G,D,visual_grounding_failure,0.98,"The model failed to correctly identify the peak success rate for Retroformer after the crop perturbation, indicating it could not properly associate the visual evidence from the chart with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify the peak success rate for Retroformer after the crop perturbation, indicating it could not properly associate the visual evidence from the chart with the answer.""
+}"
+MathVista,InternVL2.5-8B,crop,254,B,B,A,visual_grounding_failure,0.95,The model failed to correctly associate the visual evidence of the two lines not intersecting after the crop perturbation.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence of the two lines not intersecting after the crop perturbation.""
+}"
+MathVista,InternVL2.5-8B,crop,274,B,B,A,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed key objects, causing the model to misidentify or miss relevant items when counting or comparing, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key objects, causing the model to misidentify or miss relevant items when counting or comparing, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,278,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the answer, likely missing key visual information needed to identify Cadet Blue as the high median.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the answer, likely missing key visual information needed to identify Cadet Blue as the high median.""
+}"
+MathVista,InternVL2.5-8B,crop,280,C,C,B,visual_grounding_failure,0.95,"The crop perturbation likely obscured relevant map regions or legend details, causing the model to misidentify the correct value range for states bordering West Virginia.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured relevant map regions or legend details, causing the model to misidentify the correct value range for states bordering West Virginia.""
+}"
+MathVista,InternVL2.5-8B,crop,284,A,A,B,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed key visual evidence needed to correctly identify which color had the maximum area under the curve, leading to a failure in associating the correct visual features with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual evidence needed to correctly identify which color had the maximum area under the curve, leading to a failure in associating the correct visual features with the answer.""
+}"
+MathVista,InternVL2.5-8B,crop,286,C,C,D,visual_grounding_failure,0.95,"The crop perturbation likely obscured or altered key visual information (such as angle labels or distances), causing the model to misinterpret the geometric setup and select the wrong answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or altered key visual information (such as angle labels or distances), causing the model to misinterpret the geometric setup and select the wrong answer.""
+}"
+MathVista,InternVL2.5-8B,crop,319,A,A,C,visual_grounding_failure,1.0,"The crop perturbation likely obscured or removed key visual information (such as angle or side labels), causing the model to misinterpret the diagram and select the wrong answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual information (such as angle or side labels), causing the model to misinterpret the diagram and select the wrong answer.""
+}"
+MathVista,InternVL2.5-8B,crop,334,E,E,D,visual_grounding_failure,0.95,"The crop perturbation likely obscured part of the diagram, causing the model to misidentify or miscount the relevant triangles, leading to an incorrect area calculation.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured part of the diagram, causing the model to misidentify or miscount the relevant triangles, leading to an incorrect area calculation.""
+}"
+MathVista,InternVL2.5-8B,crop,372,A,A,B,visual_grounding_failure,1.0,"The crop perturbation likely obscured key visual information about the food web, causing the model to misidentify which factor would increase krill, indicating a failure to ground reasoning in the visual evidence.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The crop perturbation likely obscured key visual information about the food web, causing the model to misidentify which factor would increase krill, indicating a failure to ground reasoning in the visual evidence.""
+}"
+MathVista,InternVL2.5-8B,crop,380,B,B,A,visual_grounding_failure,1.0,"The model failed to correctly extract or associate the prices of the motorcycle and canoe from the cropped image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly extract or associate the prices of the motorcycle and canoe from the cropped image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,392,D,D,A,visual_grounding_failure,1.0,"The crop perturbation likely obscured or removed key visual information (such as side labels or right angle markers), causing the model to misinterpret the triangle's dimensions and select the wrong answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual information (such as side labels or right angle markers), causing the model to misinterpret the triangle's dimensions and select the wrong answer.""
+}"
+MathVista,InternVL2.5-8B,crop,444,E,E,D,visual_grounding_failure,1.0,"The crop perturbation obscured part of the Punnett square, leading the model to misinterpret the visual evidence and select the wrong ratio.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The crop perturbation obscured part of the Punnett square, leading the model to misinterpret the visual evidence and select the wrong ratio.""
+}"
+MathVista,InternVL2.5-8B,crop,446,B,B,A,visual_grounding_failure,0.95,"The model answered correctly on the clean image but failed after a crop perturbation, indicating it could not correctly associate the relevant visual information (angles or labels) needed to solve the problem.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model answered correctly on the clean image but failed after a crop perturbation, indicating it could not correctly associate the relevant visual information (angles or labels) needed to solve the problem.""
+}"
+MathVista,InternVL2.5-8B,crop,452,C,C,B,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed key visual information (such as side lengths or angles), causing the model to misidentify or misinterpret the necessary geometric features for perimeter calculation.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed key visual information (such as side lengths or angles), causing the model to misidentify or misinterpret the necessary geometric features for perimeter calculation.""
+}"
+MathVista,InternVL2.5-8B,crop,455,C,C,A,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence of the lung lobes with the answer after the crop perturbation, leading to an incorrect choice.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence of the lung lobes with the answer after the crop perturbation, leading to an incorrect choice.""
+}"
+MathVista,InternVL2.5-8B,crop,464,B,B,A,visual_grounding_failure,0.95,"The crop likely obscured part of the windows, causing the model to incorrectly associate the shapes and fail to ground its answer in the correct visual evidence.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop likely obscured part of the windows, causing the model to incorrectly associate the shapes and fail to ground its answer in the correct visual evidence.""
+}"
+MathVista,InternVL2.5-8B,crop,465,A,A,B,visual_grounding_failure,0.99,"The model failed to correctly associate the cropped visual evidence with the correct median bar, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct median bar, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,484,D,D,C,visual_grounding_failure,0.95,"The model failed to correctly associate the cropped visual evidence with the correct kite shape, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct kite shape, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,489,E,E,A,visual_grounding_failure,0.98,"The model failed to correctly associate the cropped visual evidence with the correct answer, misidentifying the lowest similarity scores.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly associate the cropped visual evidence with the correct answer, misidentifying the lowest similarity scores.""
+}"
+MathVista,InternVL2.5-8B,crop,501,A,A,B,visual_grounding_failure,0.95,"The crop perturbation likely obscured or removed relevant visual evidence needed to correctly identify the area under the curve for Dark Cyan, leading to a failure in associating the correct region with the answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The crop perturbation likely obscured or removed relevant visual evidence needed to correctly identify the area under the curve for Dark Cyan, leading to a failure in associating the correct region with the answer.""
+}"
+MathVista,InternVL2.5-8B,crop,506,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the Periwinkle points with their area under the curve after the crop perturbation, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the Periwinkle points with their area under the curve after the crop perturbation, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,crop,524,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the Yellow Green curve with its area under the curve after the crop perturbation, likely due to loss of visual context or legend.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the Yellow Green curve with its area under the curve after the crop perturbation, likely due to loss of visual context or legend.""
+}"
+MathVista,InternVL2.5-8B,rotate,6,E,E,C,geometric_reasoning_failure,0.95,The rotation perturbation disrupted the model's ability to recognize and reason about the spatial and geometric transformations in the pattern sequence.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation disrupted the model's ability to recognize and reason about the spatial and geometric transformations in the pattern sequence.""
+}"
+MathVista,InternVL2.5-8B,rotate,16,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the bar lengths with their corresponding labels after the image was rotated, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the bar lengths with their corresponding labels after the image was rotated, leading to an incorrect comparison.""
+}"
+MathVista,InternVL2.5-8B,rotate,18,B,B,C,geometric_reasoning_failure,0.95,"The perturbation (rotation) likely disrupted the model's ability to correctly interpret the geometric relationships and angles in the diagram, leading to an incorrect angle calculation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The perturbation (rotation) likely disrupted the model's ability to correctly interpret the geometric relationships and angles in the diagram, leading to an incorrect angle calculation.""
+}"
+MathVista,InternVL2.5-8B,rotate,69,A,A,B,geometric_reasoning_failure,1.0,"The rotation perturbation likely confused the model's understanding of spatial relationships such as 'in front of' and 'on the right side of', leading to incorrect geometric reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The rotation perturbation likely confused the model's understanding of spatial relationships such as 'in front of' and 'on the right side of', leading to incorrect geometric reasoning.""
+}"
+MathVista,InternVL2.5-8B,rotate,78,D,D,C,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence with the correct leaf base, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the correct leaf base, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,rotate,85,A,A,B,visual_grounding_failure,0.95,The model failed to correctly associate the rotated visual evidence with the correct answer about the area under the curve.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the correct answer about the area under the curve.""
+}"
+MathVista,InternVL2.5-8B,rotate,91,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the bar lengths with the corresponding color labels after the image was rotated, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the bar lengths with the corresponding color labels after the image was rotated, leading to an incorrect comparison.""
+}"
+MathVista,InternVL2.5-8B,rotate,92,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate and count the relevant objects after the image was rotated, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate and count the relevant objects after the image was rotated, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,rotate,101,A,A,D,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to correctly interpret the geometric relationships and angles in the diagram, leading to an incorrect calculation of the segment length.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to correctly interpret the geometric relationships and angles in the diagram, leading to an incorrect calculation of the segment length.""
+}"
+MathVista,InternVL2.5-8B,rotate,105,B,B,D,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to correctly associate triangle vertices with their intended positions, leading to a failure in applying the correct geometric pattern.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to correctly associate triangle vertices with their intended positions, leading to a failure in applying the correct geometric pattern.""
+}"
+MathVista,InternVL2.5-8B,rotate,112,A,A,B,geometric_reasoning_failure,0.95,The model failed to recognize the geometric property of evenness (symmetry about the y-axis) after the image was rotated.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to recognize the geometric property of evenness (symmetry about the y-axis) after the image was rotated.""
+}"
+MathVista,InternVL2.5-8B,rotate,131,C,C,B,geometric_reasoning_failure,0.95,"The perturbation (rotation) likely disrupted the model's ability to reason about symmetry and angles, which are core geometric concepts required to solve the problem.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The perturbation (rotation) likely disrupted the model's ability to reason about symmetry and angles, which are core geometric concepts required to solve the problem.""
+}"
+MathVista,InternVL2.5-8B,rotate,157,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence (bar lengths for Rebecca Purple and Olive Drab) with the reasoning process, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence (bar lengths for Rebecca Purple and Olive Drab) with the reasoning process, leading to an incorrect comparison.""
+}"
+MathVista,InternVL2.5-8B,rotate,159,B,B,C,visual_grounding_failure,0.95,"The model failed to correctly associate the visual evidence of a constant function (horizontal line) after rotation, leading to an incorrect comparison of function values.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the visual evidence of a constant function (horizontal line) after rotation, leading to an incorrect comparison of function values.""
+}"
+MathVista,InternVL2.5-8B,rotate,164,D,D,B,visual_grounding_failure,0.95,"The model failed to correctly associate the green curve with the logarithmic function after the image was rotated, confusing it with the trigonometric function.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the green curve with the logarithmic function after the image was rotated, confusing it with the trigonometric function.""
+}"
+MathVista,InternVL2.5-8B,rotate,205,B,B,D,geometric_reasoning_failure,0.95,"The perturbation (rotation) likely disrupted the model's ability to reason about angles and spatial relationships in the quadrilateral, leading to an incorrect geometric conclusion.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The perturbation (rotation) likely disrupted the model's ability to reason about angles and spatial relationships in the quadrilateral, leading to an incorrect geometric conclusion.""
+}"
+MathVista,InternVL2.5-8B,rotate,221,G,G,F,visual_grounding_failure,0.95,"The model failed to correctly identify the peak point for Retroformer after the image was rotated, indicating a failure to visually ground the correct data point on the graph.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the peak point for Retroformer after the image was rotated, indicating a failure to visually ground the correct data point on the graph.""
+}"
+MathVista,InternVL2.5-8B,rotate,237,C,C,A,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to correctly interpret the slopes (derivatives) at specific points on the graph, which is a geometric property.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to correctly interpret the slopes (derivatives) at specific points on the graph, which is a geometric property.""
+}"
+MathVista,InternVL2.5-8B,rotate,252,E,E,C,geometric_reasoning_failure,0.95,"The rotation perturbation disrupted the model's ability to reason about the spatial arrangement and orientation of the shaded segments, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation disrupted the model's ability to reason about the spatial arrangement and orientation of the shaded segments, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,rotate,284,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence (color and area under the curve) with the answer, leading to an incorrect choice.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence (color and area under the curve) with the answer, leading to an incorrect choice.""
+}"
+MathVista,InternVL2.5-8B,rotate,309,B,B,A,geometric_reasoning_failure,0.95,"The rotation perturbation likely confused the model's understanding of spatial relationships such as 'right of' and 'left of', leading to incorrect geometric reasoning about object positions.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely confused the model's understanding of spatial relationships such as 'right of' and 'left of', leading to incorrect geometric reasoning about object positions.""
+}"
+MathVista,InternVL2.5-8B,rotate,314,C,C,A,geometric_reasoning_failure,0.95,The rotation perturbation disrupted the model's ability to reason about the spatial orientation and geometric pattern of the shapes.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation disrupted the model's ability to reason about the spatial orientation and geometric pattern of the shapes.""
+}"
+MathVista,InternVL2.5-8B,rotate,317,A,A,B,visual_grounding_failure,0.95,The model failed to correctly associate the rotated visual evidence (bar lengths and labels) with the reasoning process needed to determine the high median.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence (bar lengths and labels) with the reasoning process needed to determine the high median.""
+}"
+MathVista,InternVL2.5-8B,rotate,375,E,E,C,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual information with the corresponding angle relationships, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual information with the corresponding angle relationships, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,rotate,380,B,B,A,visual_grounding_failure,0.95,"The model failed to correctly extract or associate the prices of the motorcycle and canoe from the rotated image, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly extract or associate the prices of the motorcycle and canoe from the rotated image, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,rotate,412,A,A,C,geometric_reasoning_failure,0.95,"The model failed to recognize the geometric property of a horizontal line (constant function) after rotation, confusing it with an exponential function.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to recognize the geometric property of a horizontal line (constant function) after rotation, confusing it with an exponential function.""
+}"
+MathVista,InternVL2.5-8B,rotate,440,B,B,C,visual_grounding_failure,0.95,"The model failed after rotation, likely due to difficulty in correctly identifying or associating the relevant geometric elements (such as points or segments) in the rotated image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed after rotation, likely due to difficulty in correctly identifying or associating the relevant geometric elements (such as points or segments) in the rotated image.""
+}"
+MathVista,InternVL2.5-8B,rotate,455,C,C,A,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's spatial interpretation of the lung lobes, leading to incorrect identification of the largest part.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's spatial interpretation of the lung lobes, leading to incorrect identification of the largest part.""
+}"
+MathVista,InternVL2.5-8B,rotate,464,B,B,A,geometric_reasoning_failure,0.95,"The model failed to correctly compare the shapes of the windows after rotation, which is a geometric reasoning task.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly compare the shapes of the windows after rotation, which is a geometric reasoning task.""
+}"
+MathVista,InternVL2.5-8B,rotate,465,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence with the reasoning process, leading to an incorrect identification of the high median.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence with the reasoning process, leading to an incorrect identification of the high median.""
+}"
+MathVista,InternVL2.5-8B,rotate,468,A,A,B,geometric_reasoning_failure,0.95,"The rotation perturbation likely disrupted the model's ability to correctly interpret spatial relationships such as 'in front of,' leading to a failure in geometric reasoning.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The rotation perturbation likely disrupted the model's ability to correctly interpret spatial relationships such as 'in front of,' leading to a failure in geometric reasoning.""
+}"
+MathVista,InternVL2.5-8B,rotate,490,C,C,B,visual_grounding_failure,0.95,"The model failed to correctly identify the bar corresponding to 'Rings' after the image was rotated, leading to an incorrect percentage calculation.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the bar corresponding to 'Rings' after the image was rotated, leading to an incorrect percentage calculation.""
+}"
+MathVista,InternVL2.5-8B,rotate,493,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly identify and count the rubber cars and brown jets after the image was rotated, indicating a failure to visually ground the objects in the perturbed image.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the rubber cars and brown jets after the image was rotated, indicating a failure to visually ground the objects in the perturbed image.""
+}"
+MathVista,InternVL2.5-8B,rotate,501,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the rotated visual evidence (color and area under the curve) with the reasoning process, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the rotated visual evidence (color and area under the curve) with the reasoning process, leading to an incorrect answer.""
+}"
+MathVista,InternVL2.5-8B,rotate,506,A,A,B,visual_grounding_failure,0.95,"The model failed to correctly associate the Periwinkle points with the area under the curve after the image was rotated, indicating a failure to visually ground the correct data series.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly associate the Periwinkle points with the area under the curve after the image was rotated, indicating a failure to visually ground the correct data series.""
+}"

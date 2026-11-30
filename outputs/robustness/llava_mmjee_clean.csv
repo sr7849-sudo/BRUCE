@@ -1,0 +1,395 @@
+idx,question_id,model,dataset,perturbation,question_type,ground_truth,prediction,correct,raw_output,latency_sec,output_tokens_est,tokens_per_sec_est
+0,2019_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page12,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,C,C,True,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",1.254050426185131,3,2.392248299875878
+1,2019_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,C,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.5505872406065464,3,5.448727792338765
+2,2019_P1_English_Chemistry_MCQ-Multiple_q8_MCQ-Multiple_page17,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.7815380599349737,3,3.8385846496709437
+3,2019_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page15,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6215487779118121,3,4.826652559882682
+4,2019_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page16,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AB,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6611308925785124,3,4.537679351662932
+5,2019_P2_English_Chemistry_MCQ-Multiple_q7_MCQ-Multiple_page17,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.7910414901562035,3,3.792468583926746
+6,2020_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.5882427310571074,3,5.099935522550053
+7,2020_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,C,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.6888624019920826,3,4.355006154094734
+8,2020_P1_English_Chemistry_MCQ-Single_q5_MCQ-Single_page13,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,D,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.5500174150802195,3,5.454372748474615
+9,2020_P1_English_Chemistry_MCQ-Single_q6_MCQ-Single_page14,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,C,C,True,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.8393760458566248,3,3.574083409705064
+10,2020_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page15,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,ABC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5891481069847941,3,5.092098174351649
+11,2020_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page16,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,BD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A) R is ",0.8284293790347874,6,7.242620978737704
+12,2020_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page17,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5626260051503778,3,5.332138885400729
+13,2020_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page12,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,ABC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6242663478478789,3,4.80564107026163
+14,2020_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page13,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,A,A,True,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.8365601287223399,3,3.586114012607599
+15,2020_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page14,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5893939947709441,3,5.089973814826343
+16,2020_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page14,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,BC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.7023922889493406,3,4.271117503991238
+17,2021_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.7600871520116925,3,3.9469158136142926
+18,2021_P1_English_Chemistry_MCQ-Single_q2_MCQ-Single_page12,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.5911088860593736,3,5.075207073944523
+19,2021_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page13,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.566115063149482,3,5.299276057609252
+20,2021_P1_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page18,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.776999840978533,3,3.861004651200288
+21,2021_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page18,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5669782906770706,3,5.291207881023943
+22,2021_P1_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,ABD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.70635050162673,3,4.247183222905597
+23,2021_P2_English_Chemistry_MCQ-Single_q7_MCQ-Single_page16,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,A,A,True,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.7872875728644431,3,3.8105517010574568
+24,2021_P2_English_Chemistry_MCQ-Single_q8_MCQ-Single_page16,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,D,C,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.757388015743345,3,3.960981607367558
+25,2021_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page10,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AB,C,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] C ",0.5670372759923339,3,5.290657470004774
+26,2021_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page11,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5573756233789027,3,5.382366709569225
+27,2022_P1_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page26,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,BCD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6103560663759708,3,4.91516373026764
+28,2022_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page27,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,ABC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.8185871089808643,3,3.66485126272631
+29,2022_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page26,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,C,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.8181051551364362,3,3.6670102628795767
+30,2022_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page24,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6115683577954769,3,4.905420566253809
+31,2023_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page22,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6854624799452722,3,4.376607163443172
+32,2023_P2_English_Chemistry_MCQ-Single_q1_MCQ-Single_page22,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,C,C,True,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.7043213709257543,3,4.259419242180348
+33,2023_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page23,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.8192174560390413,3,3.662031342087307
+34,2023_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,A,C,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.7054140130057931,3,4.252821668819561
+35,2023_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.7881965539418161,3,3.806157214208598
+36,2024_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page20,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.6636649398133159,3,4.520353298825577
+37,2024_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,ABD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6142778657376766,3,4.883783328896846
+38,2024_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page19,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,D,C,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.608080908190459,3,4.933554005054144
+39,2024_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,CD,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6101369466632605,3,4.916928922935271
+40,2025_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.6416992023587227,3,4.675087625125237
+41,2025_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,B,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5455602947622538,3,5.498933901169166
+42,2025_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page17,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,D,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] A ",0.7551273801364005,3,3.972839654493925
+43,2025_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page17,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Single,C,C,True,"[INST]  
+
+Answer the MMJEE Chemistry multiple-choice question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letter.
+ [/INST] C ",0.5571391028352082,3,5.384651669095549
+44,2025_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page19,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,AC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.6454722266644239,3,4.647760005884307
+45,2025_P2_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,clean,MCQ-Multiple,BC,A,False,"[INST]  
+
+Answer the MMJEE Chemistry multiple-correct question using the image.
+
+The full question and answer options are in the image.
+
+Output only the correct option letters with no spaces.
+Example: AC
+ [/INST] A ",0.5957414428703487,3,5.035741655886261

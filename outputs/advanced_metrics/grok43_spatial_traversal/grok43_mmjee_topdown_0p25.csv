@@ -1,0 +1,86 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,C,C,C,True,6.289242887869477,"FINAL_ANSWER: C
+
+The quantity plotted is molar conductivity \(\Lambda_m\) (which equals specific conductivity \(\kappa\) divided by concentration \(c\)) versus",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,I,I,False,25.339716646820307,"The given compounds are to be compared for acidic strength (i.e., the ease of losing the most acidic proton).
+
+- Structures II and III both contain viny",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,UNKNOWN,UNKNOWN,False,14.799998505041003,"The starting compound R is 1-methylcyclohexene.  
+
+- Hydrogenation of R yields methylcyclohexane. Free-radical bromination (Br₂",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AC,A,A,False,4.647757196798921,"The question requires identification of all reactions that yield propane as the organic product.
+
+- Reaction (A): Sodium butanoate undergoes soda-lime decarboxylation (NaOH",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AB,A,A,False,5.907616039738059,"The image presents a set of reactions, with the unlabeled top reaction corresponding to option (A). The question requires identification of the reactions that produce aromatic compounds/products.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,A,A,False,13.199316687881947,"The problem involves identifying correct structural assignments for compounds Q, R, and S in a typical organic reaction sequence (Friedel-Crafts acylation of anisole with",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,C,C,False,4.7389918975532055,FINAL_ANSWER: C,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,C,UNKNOWN,UNKNOWN,False,25.314480705186725,"The structures P and Q lack any OH group and thus correspond to hydrocarbon skeletons. By contrast, both R and S contain an OH group and are therefore alcohols;",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,D,C,C,False,13.343108721077442,FINAL_ANSWER: C,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,C,I,I,False,13.090018093585968,The structures in Column I represent the four stereoisomers of erythrose (two erythrose configurations and two threose configurations). D-Erythrose itself has,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,ABC,I,I,False,10.362398523837328,"The structures correspond to the following compounds (with the acidic proton indicated):
+
+- I: triphenylmethane (pKa ≈ 33)
+- II: benzene",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,BD,UNKNOWN,UNKNOWN,False,14.765204701572657,The starting material **P** is 5-ethylindane. The reagent in the first step is succinic anhydride (shown as the carbonyl structure over the arrow,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AC,UNKNOWN,UNKNOWN,False,11.444976488128304,"The given unit cell diagram corresponds to the CsCl structure (primitive cubic lattice with M at the corners and X at the body center, or vice versa).
+
+-",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,ABC,A,A,False,6.805981032550335,The setup is a magnetic balance (similar to a Gouy balance) used to distinguish paramagnetic and diamagnetic behavior. In the absence of a field the two arms,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,A,A,A,True,17.26654808782041,"The image displays four graphs as options for a multiple-correct question on reaction kinetics (likely order identification for reactant P forming product Q).
+
+- Graph (A) shows",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,A,A,False,8.590811375528574,"The given compounds are substituted anilines whose basicity is governed by a combination of inductive, resonance, and steric effects.
+
+- II (N,N-dimethylan",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,BC,A,A,False,19.623304730281234,"The given product is propylcyclohexane, obtained after complete hydrogenation (Pt/H₂). This requires that any precursor (P) must contain a cyclohexene",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,A,A,False,13.079888194799423,The reagent liq. NH₃ indicates a dissolving-metal reduction (Na/liq. NH₃). Under these conditions a terminal alkyne is deprotonated,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,UNKNOWN,UNKNOWN,False,19.01821776293218,"The structures are Newman projections of the stereoisomers of butane-2,3-diol. The question requires identification of the meso isomer (the (2",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,A,A,False,9.612444538623095,The image depicts a cubic unit cell containing atoms of two types (X and Y). The arrangement and sharing of atoms at lattice positions corresponds to a simple cubic lattice,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,UNKNOWN,UNKNOWN,False,23.914121106266975,The reaction with HNO₃ oxidizes aldoses to aldaric acids (dicarboxylic acids). The given specific rotation value of −52.7° corresponds,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AD,A,A,False,8.435801841318607,"The image shows four organic compounds, each containing a halogen atom. This is a standard multiple-correct JEE-style question that asks which compounds undergo facile nucleophilic substitution",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,ABD,EG,EG,False,15.030725587159395,"The provided image shows four thermodynamic process diagrams with labeled states and directional arrows. These are standard representations used to identify reversible processes (e.g., isothermal and isent",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,A,C,C,False,20.345175709575415,The given reference BDEs establish the scale for typical C–H bonds. Standard tabulated values on this scale are then matched directly to each structure in Column J:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,D,D,D,True,4.881604736670852,FINAL_ANSWER: D,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AB,UNKNOWN,UNKNOWN,False,11.188088446855545,"The image shows four independent organic reaction sequences. The task is to identify which sequences produce *o*-xylene (1,2-dimethylbenzene) as the final",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,UNKNOWN,UNKNOWN,False,19.39683890528977,"The reaction scheme begins with toluene. Side-chain bromination under light yields P (benzyl bromide, PhCH₂Br).  
+
+T is obtained by vigorous KMn",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,BCD,UNKNOWN,UNKNOWN,False,9.400528872385621,"The starting material undergoes the Hell-Volhard-Zelinsky reaction, yielding the \(\alpha\)-bromo acid \(P = \ce{CH3CHBr",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,ABC,A,A,False,22.122361285611987,"The image depicts a reaction scheme starting from benzoic acid, with labeled reagents (P, R, U) and intermediates/products (Q, S, T)",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,C,D,D,False,17.575411776080728,The image displays Fischer projections of hexose sugars (aldohexoses and ketohexoses) across the four options. These are standard representations used to distinguish D-series,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AC,UNKNOWN,UNKNOWN,False,9.436821427196264,"The given scheme begins with Friedel-Crafts acylation of benzene using succinic anhydride, producing the keto-acid P (3-benzoylpropanoic acid). Cle",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,AD,AD,False,34.625985553488135,"The image presents four options (A–D), each assigning a different set of molecular structures to the labels Q, R and S.  
+
+Because the underlying question",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,C,D,D,False,19.0170596819371,"FINAL_ANSWER: D
+
+The diagrams represent molecular orbital (MO) energy level schemes for second-period homonuclear diatomic molecules. Options (A) and (",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,UNKNOWN,UNKNOWN,False,14.03595445677638,"The starting alkyl halide in all cases is isobutyl chloride, \((CH_3)_2CHCH_2Cl\).
+
+- For Q: Grign",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,A,A,A,True,10.484585244208574,"The provided image displays four Haworth projections of disaccharides.  
+
+- Structure (A) shows two aldohexose units linked by an \(\alpha(1",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,A,A,False,25.382234636694193,"The image provides three reaction schemes that generate products Q, R, and S (with P given as a labeled reactant in the first scheme).
+
+- Acid chloride +",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,C,C,False,16.88212280906737,"The question involves identifying the structure of aspartame, the methyl ester of the dipeptide formed from aspartic acid (N-terminal) and phenylalanine (C-terminal",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,ABD,UNKNOWN,UNKNOWN,False,20.401142697781324,"The given question involves identification of compounds P, Q, R and S based on standard organic transformations involving haloform reactions and related processes.
+
+- R is identified as",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,D,UNKNOWN,UNKNOWN,False,11.41149546019733,"The image shows the label ""10-20 atm"" together with four chlorinated aromatic/alicyclic structures. This pressure condition is diagnostic of the industrial preparation of benzene hex",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,CD,UNKNOWN,UNKNOWN,False,27.91953438706696,"The transformation P → Q requires four conversions: alkyne → cis-alkene (Lindlar H₂), nitrile → aldehyde (SnCl₂/HCl",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,A,A,False,27.273365892469883,"FINAL_ANSWER: A
+
+The image presents four candidate structures (A–D), each a C₁₀H₁₄ isomer containing a five- or six",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,B,UNKNOWN,UNKNOWN,False,17.803916838020086,"The Swarts reaction converts an alkyl chloride or bromide into the corresponding alkyl fluoride. Thus, R must be the alkyl fluoride (RF), while P and Q are",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,D,UNKNOWN,UNKNOWN,False,27.639511531218886,"The given reactions produce the following compounds:
+
+- Q is formed via crossed aldol condensation between benzaldehyde and acetaldehyde, yielding cinnamaldehyde (PhCH=",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,C,A,A,False,42.69710425660014,"The image presents four reaction schemes, which are standard in JEE-type questions that require identification of the single incorrect or non-feasible transformation.
+
+- Scheme (A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,AC,UNKNOWN,UNKNOWN,False,8.849938947707415,"The starting material is tetralin (1,2,3,4-tetrahydronaphthalene). Hot alkaline KMnO4 oxidation cleaves both ben",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Grok-4.3,x-ai/grok-4.3,mmjee,topdown,0.25,topdown_0p25,BC,A,A,False,34.5287734400481,"The starting material is a six-membered lactone bearing a phenyl substituent and a defined stereocenter (wedge bond).  
+
+- LiAlH₄ reduces the lact",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

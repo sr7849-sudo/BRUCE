@@ -1,0 +1,125 @@
+question,ground_truth,prediction,raw_output,correct
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+Which solution has a higher concentration of green particles?,B,A,A,False
+"Complete the statement.
+Hydrogen is ().",A,A,A,True
+"Complete the statement.
+Ethane is ().",B,B,B,True
+Which solution has a higher concentration of pink particles?,B,B,B,True
+Which solution has a higher concentration of green particles?,B,A,A,False
+"Complete the statement.
+Beryllium is ().",A,A,A,True
+Which solution has a higher concentration of green particles?,C,C,C,True
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+Which solution has a higher concentration of blue particles?,B,B,B,True
+Which solution has a higher concentration of green particles?,C,C,C,True
+Look at the models of molecules below. Select the elementary substance.,B,B,B,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,A,A,False
+Which solution has a higher concentration of blue particles?,B,B,B,True
+Which solution has a higher concentration of purple particles?,B,B,B,True
+Which solution has a higher concentration of yellow particles?,B,B,B,True
+Which solution has a higher concentration of pink particles?,C,C,C,True
+Which solution has a higher concentration of green particles?,B,B,B,True
+Look at the models of molecules below. Select the elementary substance.,B,B,B,True
+Look at the models of molecules below. Select the elementary substance.,B,B,B,True
+Which solution has a higher concentration of blue particles?,A,A,A,True
+Which solution has a higher concentration of yellow particles?,B,B,B,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False
+Which solution has a higher concentration of blue particles?,B,B,B,True
+"Complete the statement.
+Silicon carbide is ().",A,A,A,True
+Which solution has a higher concentration of pink particles?,B,B,B,True
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False
+Which solution has a higher concentration of green particles?,A,A,A,True
+Select the chemical formula for this molecule.,C,C,C,True
+"Complete the statement.
+Ethane is ().",B,B,B,True
+Look at the models of molecules below. Select the elementary substance.,A,A,A,True
+"Complete the statement.
+Ethanol is ().",B,B,B,True
+Select the chemical formula for this molecule.,A,A,A,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,A,True
+Which solution has a higher concentration of purple particles?,C,C,C,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False
+Which solution has a higher concentration of blue particles?,C,C,C,True
+Which solution has a higher concentration of blue particles?,B,B,B,True
+"Complete the statement.
+Nickel is ().",A,A,A,True
+"Complete the statement.
+Hydrogen fluoride is ().",B,B,B,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False
+Which of the following statements is true?,A,A,A,True
+"Complete the statement.
+Iodine is ().",A,A,A,True
+Which solution has a higher concentration of green particles?,B,B,B,True
+Which solution has a higher concentration of yellow particles?,A,B,B,False
+Look at the models of molecules below. Select the elementary substance.,A,A,A,True
+Look at the models of molecules below. Select the elementary substance.,A,A,A,True
+Which solution has a higher concentration of pink particles?,C,C,C,True
+"Complete the statement.
+Potassium bromide is ().",B,B,B,True
+"Complete the statement.
+Chloroform is ().",A,A,A,True
+Which solution has a higher concentration of purple particles?,B,B,B,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,A,True
+Which solution has a higher concentration of yellow particles?,C,C,C,True
+Which solution has a higher concentration of yellow particles?,A,A,A,True
+Which solution has a higher concentration of purple particles?,B,B,B,True
+Which solution has a higher concentration of yellow particles?,B,C,C,False
+Which solution has a higher concentration of yellow particles?,B,A,A,False
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+Which solution has a higher concentration of yellow particles?,A,A,A,True
+"Complete the statement.
+Phosphine is ().",A,A,A,True
+Which solution has a higher concentration of green particles?,B,B,B,True
+Which solution has a higher concentration of green particles?,B,B,B,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,B,B,True
+Which solution has a higher concentration of pink particles?,B,B,B,True
+"Complete the statement.
+Hydrogen peroxide is ().",A,A,A,True
+Select the chemical formula for this molecule.,B,B,B,True
+"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False
+Which solution has a higher concentration of blue particles?,C,C,C,True
+Which solution has a higher concentration of blue particles?,C,A,A,False
+"Complete the statement.
+Hydrazine is ().",B,B,B,True
+Look at the models of molecules below. Select the elementary substance.,A,A,A,True
+Which solution has a higher concentration of purple particles?,A,A,A,True
+"Complete the statement.
+Iodine is ().",A,A,A,True
+Which solution has a higher concentration of pink particles?,C,C,C,True
+Which solution has a higher concentration of green particles?,C,C,C,True
+Which solution has a higher concentration of green particles?,A,A,A,True
+"Complete the statement.
+Oxygen is ().",A,A,A,True
+"Complete the statement.
+Gold is ().",A,A,A,True
+"Complete the statement.
+Silver is ().",A,A,A,True
+Select the chemical formula for this molecule.,C,C,C,True
+"Complete the statement.
+Magnesium is ().",A,A,A,True
+Which solution has a higher concentration of green particles?,B,B,B,True
+Which solution has a higher concentration of blue particles?,B,B,B,True
+Which solution has a higher concentration of green particles?,A,A,A,True
+Which solution has a higher concentration of green particles?,A,A,A,True
+Which solution has a higher concentration of blue particles?,A,A,A,True
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+"Complete the statement.
+Carbon tetrachloride is ().",B,B,B,True
+Which solution has a higher concentration of green particles?,B,B,B,True
+Look at the models of molecules below. Select the elementary substance.,C,C,C,True
+"Complete the statement.
+Calcium oxide is ().",B,B,B,True
+Which solution has a higher concentration of blue particles?,A,A,A,True

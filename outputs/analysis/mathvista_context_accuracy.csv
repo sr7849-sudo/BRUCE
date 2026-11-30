@@ -1,0 +1,33 @@
+model,context,accuracy
+GPT-4.1,table,100.0
+GPT-4.1,violin plot,100.0
+GPT-4.1,function plot,88.88888888888889
+GPT-4.1,natural image,88.0
+GPT-4.1,map chart,87.5
+GPT-4.1,pie chart,87.5
+GPT-4.1,scientific figure,86.56716417910447
+GPT-4.1,line plot,83.33333333333334
+GPT-4.1,scatter plot,75.0
+GPT-4.1,bar chart,67.74193548387096
+GPT-4.1,medical image,66.66666666666666
+GPT-4.1,synthetic scene,59.01639344262295
+GPT-4.1,abstract scene,50.0
+GPT-4.1,geometry diagram,42.857142857142854
+GPT-4.1,puzzle test,39.130434782608695
+GPT-4.1,document image,33.33333333333333
+InternVL2.5-8B,violin plot,100.0
+InternVL2.5-8B,synthetic scene,95.08196721311475
+InternVL2.5-8B,scatter plot,87.5
+InternVL2.5-8B,scientific figure,83.5820895522388
+InternVL2.5-8B,bar chart,80.64516129032258
+InternVL2.5-8B,natural image,80.0
+InternVL2.5-8B,geometry diagram,76.35467980295566
+InternVL2.5-8B,pie chart,75.0
+InternVL2.5-8B,line plot,70.83333333333334
+InternVL2.5-8B,function plot,69.44444444444444
+InternVL2.5-8B,table,61.53846153846154
+InternVL2.5-8B,map chart,50.0
+InternVL2.5-8B,document image,33.33333333333333
+InternVL2.5-8B,medical image,33.33333333333333
+InternVL2.5-8B,abstract scene,27.77777777777778
+InternVL2.5-8B,puzzle test,13.043478260869565

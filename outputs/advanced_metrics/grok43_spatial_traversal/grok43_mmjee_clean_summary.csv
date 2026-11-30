@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,benchmark_time_sec,avg_latency_sec
+Grok-4.3,x-ai/grok-4.3,mmjee,clean,0,clean,46,12,0.2608695652173913,26.08695652173913,0,17,593.7591218091547,12.907363111193737

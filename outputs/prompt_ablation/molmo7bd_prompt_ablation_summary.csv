@@ -1,0 +1,6 @@
+file,prompt_id,mcq_total,mcq_correct,mcq_accuracy
+molmo7bd_mmmuchem_validation_p1_direct.csv,p1_direct,23,4,0.17391304347826086
+molmo7bd_mmmuchem_validation_p2_zero_shot_cot.csv,p2_zero_shot_cot,23,0,0.0
+molmo7bd_mmmuchem_validation_p3_expert_persona.csv,p3_expert_persona,23,3,0.13043478260869565
+molmo7bd_mmmuchem_validation_p4_rationale_fewshot.csv,p4_rationale_fewshot,23,3,0.13043478260869565
+molmo7bd_mmmuchem_validation_p5_criteria_scaffold.csv,p5_criteria_scaffold,23,4,0.17391304347826086

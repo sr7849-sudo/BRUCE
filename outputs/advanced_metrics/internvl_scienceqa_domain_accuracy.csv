@@ -1,0 +1,4 @@
+model,domain,num_questions,correct,accuracy,accuracy_percent
+InternVL2.5-8B,phase_diagrams,1,1,1.0,100.0
+InternVL2.5-8B,symbolic_reasoning,94,82,0.8723404255319149,87.2340425531915
+InternVL2.5-8B,reaction_mechanisms,3,3,1.0,100.0

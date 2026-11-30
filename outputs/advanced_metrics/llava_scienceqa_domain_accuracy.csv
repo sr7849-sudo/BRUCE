@@ -1,0 +1,4 @@
+model,domain,num_questions,correct,accuracy,accuracy_percent
+LLaVA-NeXT-Mistral-7B,phase_diagrams,1,0,0.0,0.0
+LLaVA-NeXT-Mistral-7B,symbolic_reasoning,94,37,0.39361702127659576,39.361702127659576
+LLaVA-NeXT-Mistral-7B,reaction_mechanisms,3,1,0.3333333333333333,33.33333333333333

@@ -1,0 +1,467 @@
+idx,model,question_id,question_type,ground_truth,prediction,correct,raw_output,latency_sec,output_tokens_est,tokens_per_sec_est
+0,LLaVA-NeXT-Mistral-7B,2019_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page12,MCQ-Single,C,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.6042931638658047,3,4.964477805455052
+1,LLaVA-NeXT-Mistral-7B,2019_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.13926471397280693,3,21.541709413813074
+2,LLaVA-NeXT-Mistral-7B,2019_P1_English_Chemistry_MCQ-Multiple_q8_MCQ-Multiple_page17,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) B
+B) C
+C) D
+D) E
+
+Please note that the image provided does",0.8450449723750353,32,37.86780709441135
+3,LLaVA-NeXT-Mistral-7B,2019_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page15,MCQ-Multiple,AC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] BD ",0.17644356191158295,4,22.670138579521687
+4,LLaVA-NeXT-Mistral-7B,2019_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page16,MCQ-Multiple,AB,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) NaOH
+B) NaBr
+C) NaCl
+D) NaOCl ",0.7922706827521324,31,39.128041305674024
+5,LLaVA-NeXT-Mistral-7B,2019_P2_English_Chemistry_MCQ-Multiple_q7_MCQ-Multiple_page17,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) R
+B) S
+C) Q ",0.5884695537388325,21,35.6857884432199
+6,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.13990073278546333,3,21.443776170925968
+7,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page13,MCQ-Single,C,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.1649734042584896,3,18.18474931449818
+8,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Single_q5_MCQ-Single_page13,MCQ-Single,D,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.14463402889668941,3,20.74200672473052
+9,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Single_q6_MCQ-Single_page14,MCQ-Single,C,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.18921003118157387,3,15.85539615032923
+10,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page15,MCQ-Multiple,ABC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) The acidity of compound I is due to delocalization in the conjugate base.
+B)",0.8010316602885723,32,39.94848342008351
+11,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page16,MCQ-Multiple,BD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) R is
+B) D is
+C) S is ",0.6369934137910604,24,37.67699866339939
+12,LLaVA-NeXT-Mistral-7B,2020_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page17,MCQ-Multiple,AC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A. The empirical formula of the compound is MX.
+B. The cation M and anion X",0.7911827992647886,32,40.44577312567487
+13,LLaVA-NeXT-Mistral-7B,2020_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page12,MCQ-Multiple,ABC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.15324646793305874,3,19.576307633468346
+14,LLaVA-NeXT-Mistral-7B,2020_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page13,MCQ-Multiple,A,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) (P)
+B) (P)
+C) (P)
+D) (P) ",0.8538703415542841,32,37.47641584757588
+15,LLaVA-NeXT-Mistral-7B,2020_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page14,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A. The order of basicity is II > III > IV.
+B. The magnitude of pK, difference",0.7926763352006674,32,40.36956646611526
+16,LLaVA-NeXT-Mistral-7B,2020_P2_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page14,MCQ-Multiple,BC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) Pis
+B) X is
+C) R is
+D) R is",0.822881618514657,32,38.887732184079674
+17,LLaVA-NeXT-Mistral-7B,2021_P1_English_Chemistry_MCQ-Single_q1_MCQ-Single_page12,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.17872741632163525,3,16.785337480631643
+18,LLaVA-NeXT-Mistral-7B,2021_P1_English_Chemistry_MCQ-Single_q2_MCQ-Single_page12,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.14017923548817635,3,21.401172502849327
+19,LLaVA-NeXT-Mistral-7B,2021_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page13,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.1387243401259184,3,21.62562097809899
+20,LLaVA-NeXT-Mistral-7B,2021_P1_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page18,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) B
+B) C
+C) D ",0.7074381839483976,26,36.75232775093818
+21,LLaVA-NeXT-Mistral-7B,2021_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page18,MCQ-Multiple,AD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) O2N
+B) O2N
+C) O2N
+D) O2N ",0.794462900608778,32,40.27878454170631
+22,LLaVA-NeXT-Mistral-7B,2021_P1_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,MCQ-Multiple,ABD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A) B
+B) C
+C) D ",0.5806192718446255,21,36.16827931543345
+23,LLaVA-NeXT-Mistral-7B,2021_P2_English_Chemistry_MCQ-Single_q7_MCQ-Single_page16,MCQ-Single,A,A,True,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.17887431383132935,3,16.771552805669284
+24,LLaVA-NeXT-Mistral-7B,2021_P2_English_Chemistry_MCQ-Single_q8_MCQ-Single_page16,MCQ-Single,D,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.17672828771173954,3,16.975211149520568
+25,LLaVA-NeXT-Mistral-7B,2021_P2_English_Chemistry_MCQ-Multiple_q1_MCQ-Multiple_page10,MCQ-Multiple,AB,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) B
+B) C
+C) D ",0.6564433481544256,26,39.607378265159305
+26,LLaVA-NeXT-Mistral-7B,2021_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page11,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.13669324479997158,3,21.946951397561847
+27,LLaVA-NeXT-Mistral-7B,2022_P1_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page26,MCQ-Multiple,BCD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.15117101557552814,3,19.845074061178998
+28,LLaVA-NeXT-Mistral-7B,2022_P1_English_Chemistry_MCQ-Multiple_q6_MCQ-Multiple_page27,MCQ-Multiple,ABC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) P = H2O
+B) P = H2O2
+C)",0.8484296407550573,32,37.71673980121875
+29,LLaVA-NeXT-Mistral-7B,2022_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page26,MCQ-Single,C,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.18595248274505138,3,16.133153780544706
+30,LLaVA-NeXT-Mistral-7B,2022_P2_English_Chemistry_MCQ-Multiple_q5_MCQ-Multiple_page24,MCQ-Multiple,AC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.14333628304302692,3,20.92980183600446
+31,LLaVA-NeXT-Mistral-7B,2023_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page22,MCQ-Multiple,B,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) C
+B) D
+C) E
+D) F
+E) G",0.8195767011493444,32,39.0445457455347
+32,LLaVA-NeXT-Mistral-7B,2023_P2_English_Chemistry_MCQ-Single_q1_MCQ-Single_page22,MCQ-Single,C,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.16673168912529945,3,17.99298031309147
+33,LLaVA-NeXT-Mistral-7B,2023_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page23,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.18606473319232464,3,16.12342085750914
+34,LLaVA-NeXT-Mistral-7B,2023_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,MCQ-Single,A,A,True,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.16675243340432644,3,17.99074195652586
+35,LLaVA-NeXT-Mistral-7B,2023_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) P and Q are monomers of polymers dacron and gly",0.8447386156767607,32,37.88154040331548
+36,LLaVA-NeXT-Mistral-7B,2024_P1_English_Chemistry_MCQ-Single_q3_MCQ-Single_page20,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.15789978578686714,3,18.999392463073985
+37,LLaVA-NeXT-Mistral-7B,2024_P1_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,MCQ-Multiple,ABD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.1527473647147417,3,19.64027337298127
+38,LLaVA-NeXT-Mistral-7B,2024_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page19,MCQ-Single,D,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.14336322247982025,3,20.925868909107972
+39,LLaVA-NeXT-Mistral-7B,2024_P2_English_Chemistry_MCQ-Multiple_q2_MCQ-Multiple_page22,MCQ-Multiple,CD,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters in alphabetical order are:
+
+A) iLindlar's catalyst, H2; ii(NaBH",0.8132214192301035,32,39.34967678334786
+40,LLaVA-NeXT-Mistral-7B,2025_P1_English_Chemistry_MCQ-Single_q4_MCQ-Single_page24,MCQ-Single,B,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.15374849922955036,3,19.51238558446626
+41,LLaVA-NeXT-Mistral-7B,2025_P1_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page26,MCQ-Multiple,B,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] The correct option letters are:
+
+A, B, C, D ",0.45948096737265587,17,36.998268061476374
+42,LLaVA-NeXT-Mistral-7B,2025_P2_English_Chemistry_MCQ-Single_q3_MCQ-Single_page17,MCQ-Single,D,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.1759056355804205,3,17.05459856417426
+43,LLaVA-NeXT-Mistral-7B,2025_P2_English_Chemistry_MCQ-Single_q4_MCQ-Single_page17,MCQ-Single,C,A,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a single-correct multiple-choice question.
+
+Output only the correct option letter: A, B, C, or D.
+ [/INST] A ",0.13761498779058456,3,21.799951067577364
+44,LLaVA-NeXT-Mistral-7B,2025_P2_English_Chemistry_MCQ-Multiple_q3_MCQ-Multiple_page19,MCQ-Multiple,AC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.15487239137291908,3,19.370786319017082
+45,LLaVA-NeXT-Mistral-7B,2025_P2_English_Chemistry_MCQ-Multiple_q4_MCQ-Multiple_page19,MCQ-Multiple,BC,ABCD,False,"[INST]  
+
+Read the chemistry question and answer options from the image.
+
+This is a multiple-correct multiple-choice question.
+
+Return ONLY the correct option letters in alphabetical order.
+Examples: AC, BD, ABC
+ [/INST] B ",0.14034327305853367,3,21.376158148661496

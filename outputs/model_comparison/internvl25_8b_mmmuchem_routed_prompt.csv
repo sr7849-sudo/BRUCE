@@ -1,0 +1,456 @@
+idx,id,model,prompt_type,route,question_type,image_key,ground_truth,prediction,raw_output,correct,question,options,prompt
+0,validation_Chemistry_1,InternVL2.5-8B,chemistry_aware_routed,general_chemistry,multiple-choice,image_1,B,A,A. Yes.,False,Suppose you discovered a mutant yeast whose glycolytic pathway was shorter because of the presence of a new enzyme catalyzing the reaction Would shortening the glycolytic pathway in this way benefit the cell?,Yes. | No. | Not sure.,"<image>
+You are solving a chemistry multiple-choice question using the image.
+
+Analyze the image and chemistry concepts carefully.
+
+Output only the final option letter.
+
+Question:
+Suppose you discovered a mutant yeast whose glycolytic pathway was shorter because of the presence of a new enzyme catalyzing the reaction Would shortening the glycolytic pathway in this way benefit the cell?
+
+Options:
+A. Yes.
+B. No.
+C. Not sure.
+
+Answer:"
+1,validation_Chemistry_2,InternVL2.5-8B,chemistry_aware_routed,molecular_structure,multiple-choice,image_1,B,B,B,True,The Lewis structure for the molecule CO is shown below. What is one of the limitations of using this Lewis structure to represent the molecule?,"The Lewis structure shows ten valence electrons which is not the correct number. | The Lewis structure shows the electrons as distributed evenly between the carbon and oxygen but they are not. | The Lewis structure should show the intermolecular forces present, but it does not. | The Lewis structure shows the bond between carbon and oxygen as a triple bond but the real bond is actually a double bond. | The Lewis structure shows that the molecule has a linear shape but it is actually a bent/v-shape substance.","<image>
+You are solving a molecular structure reasoning question.
+
+Inspect the structure carefully:
+1. Identify atoms, bonds, functional groups, geometry, charge, and molecular arrangement.
+2. Determine the relevant structural or bonding property.
+3. Match the structure-based conclusion to the answer choices.
+
+Output only the final option letter.
+
+Question:
+The Lewis structure for the molecule CO is shown below. What is one of the limitations of using this Lewis structure to represent the molecule?
+
+Options:
+A. The Lewis structure shows ten valence electrons which is not the correct number.
+B. The Lewis structure shows the electrons as distributed evenly between the carbon and oxygen but they are not.
+C. The Lewis structure should show the intermolecular forces present, but it does not.
+D. The Lewis structure shows the bond between carbon and oxygen as a triple bond but the real bond is actually a double bond.
+E. The Lewis structure shows that the molecule has a linear shape but it is actually a bent/v-shape substance.
+
+Answer:"
+2,validation_Chemistry_3,InternVL2.5-8B,chemistry_aware_routed,molecular_structure,multiple-choice,image_1,C,C,C,True,Which statement is incorrect in respect of the above reaction ?,Product is aromatic | Product has high dipole moment | Product has less resonance energy | Product is soluble in polar solvent,"<image>
+You are solving a molecular structure reasoning question.
+
+Inspect the structure carefully:
+1. Identify atoms, bonds, functional groups, geometry, charge, and molecular arrangement.
+2. Determine the relevant structural or bonding property.
+3. Match the structure-based conclusion to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Which statement is incorrect in respect of the above reaction ?
+
+Options:
+A. Product is aromatic
+B. Product has high dipole moment
+C. Product has less resonance energy
+D. Product is soluble in polar solvent
+
+Answer:"
+4,validation_Chemistry_5,InternVL2.5-8B,chemistry_aware_routed,stereochemistry,multiple-choice,image_1,C,B,B,False,The configuration at C-2 and C-3 of the compound given :,"2R, 3S | 2S, 3R | 2S, 3S | 2R, 3R","<image>
+You are solving a stereochemistry question.
+
+Inspect the molecular structure carefully:
+1. Identify chiral centers, stereocenters, symmetry, cis/trans relationships, or Newman projections.
+2. Determine the stereochemical relationship or count.
+3. Match the result to the answer choices.
+
+Output only the final option letter.
+
+Question:
+The configuration at C-2 and C-3 of the compound given :
+
+Options:
+A. 2R, 3S
+B. 2S, 3R
+C. 2S, 3S
+D. 2R, 3R
+
+Answer:"
+5,validation_Chemistry_6,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,B,D,D,False,Which points correspond to a melting/freezing equilibrium?,1 and 5 | 1 and 3 | 2 and 4 | 6 and 7 | 7 and 8,"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Which points correspond to a melting/freezing equilibrium?
+
+Options:
+A. 1 and 5
+B. 1 and 3
+C. 2 and 4
+D. 6 and 7
+E. 7 and 8
+
+Answer:"
+6,validation_Chemistry_7,InternVL2.5-8B,chemistry_aware_routed,stereochemistry,multiple-choice,image_1,C,B,B,False,The maximum number of stereoisomers that could exist for the compound below ?,6 | 8 | 10 | 16,"<image>
+You are solving a stereochemistry question.
+
+Inspect the molecular structure carefully:
+1. Identify chiral centers, stereocenters, symmetry, cis/trans relationships, or Newman projections.
+2. Determine the stereochemical relationship or count.
+3. Match the result to the answer choices.
+
+Output only the final option letter.
+
+Question:
+The maximum number of stereoisomers that could exist for the compound below ?
+
+Options:
+A. 6
+B. 8
+C. 10
+D. 16
+
+Answer:"
+7,validation_Chemistry_8,InternVL2.5-8B,chemistry_aware_routed,molecular_structure,multiple-choice,image_1,A,C,C. It's a ketopent,False,Choose the right type of the following monosaccharide.,It's an aldotetrose. | It's an aldopentose. | It's a ketopentose. | It's a ketohexose.,"<image>
+You are solving a molecular structure reasoning question.
+
+Inspect the structure carefully:
+1. Identify atoms, bonds, functional groups, geometry, charge, and molecular arrangement.
+2. Determine the relevant structural or bonding property.
+3. Match the structure-based conclusion to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Choose the right type of the following monosaccharide.
+
+Options:
+A. It's an aldotetrose.
+B. It's an aldopentose.
+C. It's a ketopentose.
+D. It's a ketohexose.
+
+Answer:"
+8,validation_Chemistry_9,InternVL2.5-8B,chemistry_aware_routed,general_chemistry,multiple-choice,image_1,A,B,B. Non-Markovnikov,False,"When an unsymmetrical alkene such as propene is treated with N-bromosuccinimide in aqueous dimethyl sulfoxide, the major product has the bromine atom bonded to the less highly substituted carbon atom. Is the following one Markovnikov or non-Markovnikov orientation?",Markovnikov orientation. | Non-Markovnikov orientation. | Non of the above.,"<image>
+You are solving a chemistry multiple-choice question using the image.
+
+Analyze the image and chemistry concepts carefully.
+
+Output only the final option letter.
+
+Question:
+When an unsymmetrical alkene such as propene is treated with N-bromosuccinimide in aqueous dimethyl sulfoxide, the major product has the bromine atom bonded to the less highly substituted carbon atom. Is the following one Markovnikov or non-Markovnikov orientation?
+
+Options:
+A. Markovnikov orientation.
+B. Non-Markovnikov orientation.
+C. Non of the above.
+
+Answer:"
+9,validation_Chemistry_10,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,D,D,D,True,Standard reduction potentials for the half-reactions associated with the electrochemical cell shown above are given in the table below. Which of the following is the net ionic equation for the overall reaction that occurs as the cell operates?,"$Ag$(s) + $Zn^{2+}$(aq) $\rightarrow$ $Ag^{2+}$(aq) + $Zn$(s) | $Ag^+$(aq) + $Zn^{2+}$(aq) + 3 $e^-$ $\rightarrow$ $AgZn$(s) | $Ag^+$(aq) + $Zn$(s) $\rightarrow$ $Ag$(s) + $Zn^{2+}$(aq) + $e^-$ | 2 $Ag^+$(aq) + $Zn$(s) $\ightarrow$ 2 $Ag$(s) + $Zn^{2+}$(aq)","<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Standard reduction potentials for the half-reactions associated with the electrochemical cell shown above are given in the table below. Which of the following is the net ionic equation for the overall reaction that occurs as the cell operates?
+
+Options:
+A. $Ag$(s) + $Zn^{2+}$(aq) $\rightarrow$ $Ag^{2+}$(aq) + $Zn$(s)
+B. $Ag^+$(aq) + $Zn^{2+}$(aq) + 3 $e^-$ $\rightarrow$ $AgZn$(s)
+C. $Ag^+$(aq) + $Zn$(s) $\rightarrow$ $Ag$(s) + $Zn^{2+}$(aq) + $e^-$
+D. 2 $Ag^+$(aq) + $Zn$(s) $\ightarrow$ 2 $Ag$(s) + $Zn^{2+}$(aq)
+
+Answer:"
+10,validation_Chemistry_11,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,B,C,C,False,Figure 29-1: Titration curve. Which of the following matches the titration curve shown in Figure 29-1?,A strong acid is titrated into a weak base. | A strong acid is titrated into a strong base. | A strong base is titrated into a weak acid. | A strong base is titrated into a strong acid. | A weak base is titrated into a weak acid.,"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Figure 29-1: Titration curve. Which of the following matches the titration curve shown in Figure 29-1?
+
+Options:
+A. A strong acid is titrated into a weak base.
+B. A strong acid is titrated into a strong base.
+C. A strong base is titrated into a weak acid.
+D. A strong base is titrated into a strong acid.
+E. A weak base is titrated into a weak acid.
+
+Answer:"
+11,validation_Chemistry_12,InternVL2.5-8B,chemistry_aware_routed,general_chemistry,multiple-choice,image_1,A,C,C,False,Which of the following is the enantiomer of the compound shown below ?,<image 2> | <image 3> | <image 4> | <image 5>,"<image>
+You are solving a chemistry multiple-choice question using the image.
+
+Analyze the image and chemistry concepts carefully.
+
+Output only the final option letter.
+
+Question:
+Which of the following is the enantiomer of the compound shown below ?
+
+Options:
+A. <image 2>
+B. <image 3>
+C. <image 4>
+D. <image 5>
+
+Answer:"
+13,validation_Chemistry_14,InternVL2.5-8B,chemistry_aware_routed,stereochemistry,multiple-choice,image_1,B,B,B,True,How many chiral center (excluding N centres) are there in morphine?,4 | 5 | 6 | More than 6,"<image>
+You are solving a stereochemistry question.
+
+Inspect the molecular structure carefully:
+1. Identify chiral centers, stereocenters, symmetry, cis/trans relationships, or Newman projections.
+2. Determine the stereochemical relationship or count.
+3. Match the result to the answer choices.
+
+Output only the final option letter.
+
+Question:
+How many chiral center (excluding N centres) are there in morphine?
+
+Options:
+A. 4
+B. 5
+C. 6
+D. More than 6
+
+Answer:"
+14,validation_Chemistry_15,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,B,B,B,True,"The diagram above represents the idealized titration curve for the reaction of sodium oxalate ($Na_2C_2O_4$) with a strong acid like hydrochloric acid ($HCl$). E and F represent the pH at the endpoints. G and H will depend on the composition of the sample with the possibility that one may not be present. In addition to water, what are the predominant species in solution at E?","$Na_2C_2O_4$ and $HCl$ | $Na^+$, $Cl^-$, and $HC_2O_4^-$ | C_2O_4^{2-} and $H^+$ | $Na^+$, $H^+$, and $C_2O_4^{2-}$","<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+The diagram above represents the idealized titration curve for the reaction of sodium oxalate ($Na_2C_2O_4$) with a strong acid like hydrochloric acid ($HCl$). E and F represent the pH at the endpoints. G and H will depend on the composition of the sample with the possibility that one may not be present. In addition to water, what are the predominant species in solution at E?
+
+Options:
+A. $Na_2C_2O_4$ and $HCl$
+B. $Na^+$, $Cl^-$, and $HC_2O_4^-$
+C. C_2O_4^{2-} and $H^+$
+D. $Na^+$, $H^+$, and $C_2O_4^{2-}$
+
+Answer:"
+15,validation_Chemistry_16,InternVL2.5-8B,chemistry_aware_routed,molecular_structure,multiple-choice,image_1,D,C,C,False,Choose the word that best describes the geometric shape of the molecule or ion whose Lewis structure is shown below.,linear | bent | triangular planar | tetrahedral | square planar | triangular pyramid | triangular bipyramid | octahedral | T-shape,"<image>
+You are solving a molecular structure reasoning question.
+
+Inspect the structure carefully:
+1. Identify atoms, bonds, functional groups, geometry, charge, and molecular arrangement.
+2. Determine the relevant structural or bonding property.
+3. Match the structure-based conclusion to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Choose the word that best describes the geometric shape of the molecule or ion whose Lewis structure is shown below.
+
+Options:
+A. linear
+B. bent
+C. triangular planar
+D. tetrahedral
+E. square planar
+F. triangular pyramid
+G. triangular bipyramid
+H. octahedral
+I. T-shape
+
+Answer:"
+16,validation_Chemistry_17,InternVL2.5-8B,chemistry_aware_routed,stereochemistry,multiple-choice,image_1,B,D,D,False,"Among the following, the Newmann projections of meso-2, 3-butanediol are :","P, Q | P, R | R, S | Q, S","<image>
+You are solving a stereochemistry question.
+
+Inspect the molecular structure carefully:
+1. Identify chiral centers, stereocenters, symmetry, cis/trans relationships, or Newman projections.
+2. Determine the stereochemical relationship or count.
+3. Match the result to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Among the following, the Newmann projections of meso-2, 3-butanediol are :
+
+Options:
+A. P, Q
+B. P, R
+C. R, S
+D. Q, S
+
+Answer:"
+17,validation_Chemistry_18,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,D,D,D,True,"An experiment is performed to measure the mass percent of $CaCO_3$(s) in eggshells. Five different samples of $CaCO_3$(s) of known mass react with an excess of 2.0 M $HCl$(aq) in identical sealed, rigid reaction vessels. The pressure of the gas produced is measured with a pressure gauge attached to the reaction vessel. Since the reaction is exothermic, the reaction system is cooled to its original temperature before the pressure is recorded. The experimental data are used to create the calibration line below. The experiment is repeated with an eggshell sample, and the experimental data are recorded in the table below. Which of the following modifications will increase the rate of the reaction the most?",Using 2.0 M $CH_3COOH$(aq) instead of 2.0 M $HCl$(aq)  | Cooling the $HCl$(aq) to a lower temperature than it was in the original experiment | Reducing the volume of the reaction vessel | Using eggshells that are more finely powdered than those used in the original experiment ,"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+An experiment is performed to measure the mass percent of $CaCO_3$(s) in eggshells. Five different samples of $CaCO_3$(s) of known mass react with an excess of 2.0 M $HCl$(aq) in identical sealed, rigid reaction vessels. The pressure of the gas produced is measured with a pressure gauge attached to the reaction vessel. Since the reaction is exothermic, the reaction system is cooled to its original temperature before the pressure is recorded. The experimental data are used to create the calibration line below. The experiment is repeated with an eggshell sample, and the experimental data are recorded in the table below. Which of the following modifications will increase the rate of the reaction the most?
+
+Options:
+A. Using 2.0 M $CH_3COOH$(aq) instead of 2.0 M $HCl$(aq) 
+B. Cooling the $HCl$(aq) to a lower temperature than it was in the original experiment
+C. Reducing the volume of the reaction vessel
+D. Using eggshells that are more finely powdered than those used in the original experiment 
+
+Answer:"
+20,validation_Chemistry_21,InternVL2.5-8B,chemistry_aware_routed,molecular_structure,multiple-choice,image_1,B,A,A,False,The structural formula of the glycinium cation is shown above. Arrows indicate the $pK_a$ values for the labile protons in the molecule. Which of the following is true about the geometry of the glycinium cation?,The leftmost C atom and all the atoms directly bonded to it lie in the same plane.  | Both C atoms and both O atoms lie in the same plane.  | The N-C-C bond angle is 180°. | The geometry around the N atom is planar.,"<image>
+You are solving a molecular structure reasoning question.
+
+Inspect the structure carefully:
+1. Identify atoms, bonds, functional groups, geometry, charge, and molecular arrangement.
+2. Determine the relevant structural or bonding property.
+3. Match the structure-based conclusion to the answer choices.
+
+Output only the final option letter.
+
+Question:
+The structural formula of the glycinium cation is shown above. Arrows indicate the $pK_a$ values for the labile protons in the molecule. Which of the following is true about the geometry of the glycinium cation?
+
+Options:
+A. The leftmost C atom and all the atoms directly bonded to it lie in the same plane. 
+B. Both C atoms and both O atoms lie in the same plane. 
+C. The N-C-C bond angle is 180°.
+D. The geometry around the N atom is planar.
+
+Answer:"
+21,validation_Chemistry_22,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,B,A,A,False,"See the following phase diagram below, where there are 5 points labeled as (A), (B), (C), (D), and (E), respectively. At which point will the substancemce represented by the phase diagram be solely in the solid phase at equilibrium?",(A) | (B) | (C) | (D) | (E),"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+See the following phase diagram below, where there are 5 points labeled as (A), (B), (C), (D), and (E), respectively. At which point will the substancemce represented by the phase diagram be solely in the solid phase at equilibrium?
+
+Options:
+A. (A)
+B. (B)
+C. (C)
+D. (D)
+E. (E)
+
+Answer:"
+23,validation_Chemistry_24,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,D,C,C,False,Use the vapor pressures of ClF_3 given in the following table to calculate the enthalpy of vaporization using a graphical method or a least squares fitting routine.,25.28kJ/mol | 20.32 kJ/mol | 22.88 kJ/mol | 30.58 kJ/mol,"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Use the vapor pressures of ClF_3 given in the following table to calculate the enthalpy of vaporization using a graphical method or a least squares fitting routine.
+
+Options:
+A. 25.28kJ/mol
+B. 20.32 kJ/mol
+C. 22.88 kJ/mol
+D. 30.58 kJ/mol
+
+Answer:"
+25,validation_Chemistry_26,InternVL2.5-8B,chemistry_aware_routed,general_chemistry,multiple-choice,image_1,C,C,C,True,"In sets a - d, only one of the set is incorrect regarding basic strength. Select it :",<image 1> | <image 2> | <image 3> | <image 4>,"<image>
+You are solving a chemistry multiple-choice question using the image.
+
+Analyze the image and chemistry concepts carefully.
+
+Output only the final option letter.
+
+Question:
+In sets a - d, only one of the set is incorrect regarding basic strength. Select it :
+
+Options:
+A. <image 1>
+B. <image 2>
+C. <image 3>
+D. <image 4>
+
+Answer:"
+26,validation_Chemistry_27,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,C,B,B,False,"Based on Coulomb's law and the information in the table above, which of the following anions is most likely to have the strongest interactions with nearby water molecules in an aqueous solution?",$Cl^-$ | $I^-$ | $S^{2-}$ | $Te^{2-}$,"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Based on Coulomb's law and the information in the table above, which of the following anions is most likely to have the strongest interactions with nearby water molecules in an aqueous solution?
+
+Options:
+A. $Cl^-$
+B. $I^-$
+C. $S^{2-}$
+D. $Te^{2-}$
+
+Answer:"
+27,validation_Chemistry_28,InternVL2.5-8B,chemistry_aware_routed,molecular_structure,multiple-choice,image_1,A,B,B,False,Dipole moments of given compound will be :,"(A) = 6.87D, (B) = 4.11D | (A) = 4.11 D , (B) = 6.87 D | (A) = 4.11 D , (B) = 4.11 D | (A) = 6.87 D, (B) = 6.87 D","<image>
+You are solving a molecular structure reasoning question.
+
+Inspect the structure carefully:
+1. Identify atoms, bonds, functional groups, geometry, charge, and molecular arrangement.
+2. Determine the relevant structural or bonding property.
+3. Match the structure-based conclusion to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Dipole moments of given compound will be :
+
+Options:
+A. (A) = 6.87D, (B) = 4.11D
+B. (A) = 4.11 D , (B) = 6.87 D
+C. (A) = 4.11 D , (B) = 4.11 D
+D. (A) = 6.87 D, (B) = 6.87 D
+
+Answer:"
+28,validation_Chemistry_29,InternVL2.5-8B,chemistry_aware_routed,graph_or_diagram,multiple-choice,image_1,D,A,A,False,"Among the following, the most stable isomer is :",<image 1> | <image 2> | <image 3> | <image 4>,"<image>
+You are solving a chemistry visual reasoning question involving a graph, curve, diagram, table, or labeled figure.
+
+Inspect the image carefully:
+1. Identify axes, labels, points, regions, or curve shape.
+2. Determine what chemical concept the visual represents.
+3. Match the visual evidence to the answer choices.
+
+Output only the final option letter.
+
+Question:
+Among the following, the most stable isomer is :
+
+Options:
+A. <image 1>
+B. <image 2>
+C. <image 3>
+D. <image 4>
+
+Answer:"

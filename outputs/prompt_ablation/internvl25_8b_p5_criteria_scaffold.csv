@@ -1,0 +1,24 @@
+idx,id,prompt_id,question_type,ground_truth,prediction,raw_output,correct
+0,validation_Chemistry_1,p5_criteria_scaffold,multiple-choice,B,A,A. Yes.,False
+1,validation_Chemistry_2,p5_criteria_scaffold,multiple-choice,B,B,B,True
+2,validation_Chemistry_3,p5_criteria_scaffold,multiple-choice,C,C,C,True
+4,validation_Chemistry_5,p5_criteria_scaffold,multiple-choice,C,B,B,False
+5,validation_Chemistry_6,p5_criteria_scaffold,multiple-choice,B,D,D,False
+6,validation_Chemistry_7,p5_criteria_scaffold,multiple-choice,C,B,B,False
+7,validation_Chemistry_8,p5_criteria_scaffold,multiple-choice,A,C,C,False
+8,validation_Chemistry_9,p5_criteria_scaffold,multiple-choice,A,B,B,False
+9,validation_Chemistry_10,p5_criteria_scaffold,multiple-choice,D,D,D,True
+10,validation_Chemistry_11,p5_criteria_scaffold,multiple-choice,B,C,C,False
+11,validation_Chemistry_12,p5_criteria_scaffold,multiple-choice,A,B,B,False
+13,validation_Chemistry_14,p5_criteria_scaffold,multiple-choice,B,B,B,True
+14,validation_Chemistry_15,p5_criteria_scaffold,multiple-choice,B,B,B,True
+15,validation_Chemistry_16,p5_criteria_scaffold,multiple-choice,D,G,G,False
+16,validation_Chemistry_17,p5_criteria_scaffold,multiple-choice,B,D,D,False
+17,validation_Chemistry_18,p5_criteria_scaffold,multiple-choice,D,D,D,True
+20,validation_Chemistry_21,p5_criteria_scaffold,multiple-choice,B,A,A,False
+21,validation_Chemistry_22,p5_criteria_scaffold,multiple-choice,B,A,A,False
+23,validation_Chemistry_24,p5_criteria_scaffold,multiple-choice,D,C,C,False
+25,validation_Chemistry_26,p5_criteria_scaffold,multiple-choice,C,A,A,False
+26,validation_Chemistry_27,p5_criteria_scaffold,multiple-choice,C,B,B,False
+27,validation_Chemistry_28,p5_criteria_scaffold,multiple-choice,A,B,B,False
+28,validation_Chemistry_29,p5_criteria_scaffold,multiple-choice,D,A,A,False

@@ -1,0 +1,2 @@
+model,num_questions,correct,accuracy,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+InternVL2.5-8B,540,393,0.7277777777777777,150.9104110780172,68.7860367889516,0.12074150153763455,16.190406322479248,16.9609375,8.383396828362873

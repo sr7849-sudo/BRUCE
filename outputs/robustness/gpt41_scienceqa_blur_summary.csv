@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_input_tokens,avg_output_tokens,avg_total_tokens
+GPT-4.1,ScienceQA-Chemistry,blur,94,78,0.8297872340425532,82.97872340425532,125.89878963679075,1.3163971949685762,API,API,351.0851063829787,2.0,353.0851063829787

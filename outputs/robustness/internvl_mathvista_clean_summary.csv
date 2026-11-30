@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+InternVL2.5-8B,MathVista-MCQ,clean,540,397,0.7351851851851852,73.51851851851852,160.65610411949456,522.3622487522662,0.9583292811039698,16.1907000541687,16.9609375,1.0562436465151976

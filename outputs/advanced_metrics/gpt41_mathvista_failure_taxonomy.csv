@@ -1,0 +1,501 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+GPT-4.1,mathvista,0,C,B,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the angle formed by the intersection of the angle bisectors, which is a geometric property.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the angle formed by the intersection of the angle bisectors, which is a geometric property.""
+}"
+GPT-4.1,mathvista,1,A,C,geometric_reasoning_failure,1.0,The model failed to correctly apply the geometric properties and angle sum of the pentagon to solve for the correct angle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric properties and angle sum of the pentagon to solve for the correct angle.""
+}"
+GPT-4.1,mathvista,3,B,A,visual_grounding_failure,0.98,"The model misread the clock image, interpreting the time as half past eight instead of quarter past eight.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model misread the clock image, interpreting the time as half past eight instead of quarter past eight.""
+}"
+GPT-4.1,mathvista,4,A,B,visual_grounding_failure,0.98,"The model failed to correctly identify and count the relevant objects (tiny gray bicycles and things to the left of the tiny green bicycle) in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects (tiny gray bicycles and things to the left of the tiny green bicycle) in the image, leading to an incorrect comparison.""
+}"
+GPT-4.1,mathvista,5,D,B,geometric_reasoning_failure,1.0,"The model failed to correctly apply the Pythagorean theorem to relate the areas of the squares on the sides of a right triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the Pythagorean theorem to relate the areas of the squares on the sides of a right triangle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,6,E,D,logical_reasoning_failure,0.98,"The model failed to correctly infer the logical pattern in the sequence of shapes, leading to the selection of an incorrect next object.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern in the sequence of shapes, leading to the selection of an incorrect next object.""
+}"
+GPT-4.1,mathvista,12,B,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret and compare the values from the bar chart to answer the question about the sum of the smallest two bars versus the largest bar.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret and compare the values from the bar chart to answer the question about the sum of the smallest two bars versus the largest bar.""
+}"
+GPT-4.1,mathvista,17,C,D,geometric_reasoning_failure,1.0,"The model failed to apply the geometric property that triangle ABC is a right triangle with AB as the diameter, and did not use the Pythagorean theorem correctly to find the radius.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the geometric property that triangle ABC is a right triangle with AB as the diameter, and did not use the Pythagorean theorem correctly to find the radius.""
+}"
+GPT-4.1,mathvista,20,D,B,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric properties and angle relationships in the given quadrilateral, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric properties and angle relationships in the given quadrilateral, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,21,C,B,geometric_reasoning_failure,1.0,"The model failed to correctly relate the arc length of the sector to the circumference of the cone's base, which is a geometric reasoning step.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly relate the arc length of the sector to the circumference of the cone's base, which is a geometric reasoning step.""
+}"
+GPT-4.1,mathvista,23,B,A,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the geometric relationships and angle properties in the circle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the geometric relationships and angle properties in the circle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,24,A,B,algebraic_reasoning_failure,1.0,"The model failed to recognize that the function y = a^x (a > 1) is neither even nor odd, but if forced to choose, it is not even. The error stems from misunderstanding the algebraic properties of the exponential function.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that the function y = a^x (a > 1) is neither even nor odd, but if forced to choose, it is not even. The error stems from misunderstanding the algebraic properties of the exponential function.""
+}"
+GPT-4.1,mathvista,28,D,B,logical_reasoning_failure,1.0,"The model failed to correctly infer the indirect effect of a decrease in large roach on predatory insects, instead focusing on a direct prey population rather than the logical consequence in the food web.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly infer the indirect effect of a decrease in large roach on predatory insects, instead focusing on a direct prey population rather than the logical consequence in the food web.""
+}"
+GPT-4.1,mathvista,29,A,B,visual_grounding_failure,1.0,The model failed to correctly identify and count the gray rubber objects in front of the small yellow aeroplane and/or the big cyan matte fighters in the image.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the gray rubber objects in front of the small yellow aeroplane and/or the big cyan matte fighters in the image.""
+}"
+GPT-4.1,mathvista,30,B,E,algebraic_reasoning_failure,1.0,"The model failed to correctly set up or solve the proportion equation relating AB and AC, leading to the selection of an incorrect answer.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the proportion equation relating AB and AC, leading to the selection of an incorrect answer.""
+}"
+GPT-4.1,mathvista,38,A,B,logical_reasoning_failure,1.0,The model failed to correctly infer the logical pattern governing the arrangement and rotation of the colored segments in the grid.,"{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern governing the arrangement and rotation of the colored segments in the grid.""
+}"
+GPT-4.1,mathvista,39,B,A,geometric_reasoning_failure,1.0,"The model failed to correctly apply the Pythagorean theorem to determine the new length of each segment after the midpoint is lifted, leading to an incorrect calculation of the total elongation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the Pythagorean theorem to determine the new length of each segment after the midpoint is lifted, leading to an incorrect calculation of the total elongation.""
+}"
+GPT-4.1,mathvista,40,D,C,logical_reasoning_failure,0.98,The model failed to correctly infer the logical pattern governing the arrangement and transformation of shapes across the matrix rows and columns.,"{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly infer the logical pattern governing the arrangement and transformation of shapes across the matrix rows and columns.""
+}"
+GPT-4.1,mathvista,43,C,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of circles and angles to relate ∠ABC to ∠CDE.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of circles and angles to relate ∠ABC to ∠CDE.""
+}"
+GPT-4.1,mathvista,45,C,B,geometric_reasoning_failure,1.0,"The model failed to correctly relate the side of the inscribed square to the diameter of the circle, which is a geometric reasoning error.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly relate the side of the inscribed square to the diameter of the circle, which is a geometric reasoning error.""
+}"
+GPT-4.1,mathvista,51,C,A,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the geometric relationships and angle bisector properties in the triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the geometric relationships and angle bisector properties in the triangle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,52,D,C,geometric_reasoning_failure,1.0,The model made an error in reasoning about the angle bisector and the relationships between the angles formed by intersecting lines.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the angle bisector and the relationships between the angles formed by intersecting lines.""
+}"
+GPT-4.1,mathvista,53,D,A,visual_grounding_failure,0.95,"The model failed to correctly identify which cat in the image was 'white one' versus 'white five', leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify which cat in the image was 'white one' versus 'white five', leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,56,B,A,visual_grounding_failure,1.0,"The model misread the clock image, interpreting the time as 'half past six' instead of the correct 'quarter past six.'","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, interpreting the time as 'half past six' instead of the correct 'quarter past six.'""
+}"
+GPT-4.1,mathvista,62,D,B,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the relationships between the central angles and the angle at point P, which is a geometric property.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the relationships between the central angles and the angle at point P, which is a geometric property.""
+}"
+GPT-4.1,mathvista,63,B,A,visual_grounding_failure,0.95,"The model failed to correctly identify and count the yellow regular buses and small yellow metallic school buses in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify and count the yellow regular buses and small yellow metallic school buses in the image, leading to an incorrect comparison.""
+}"
+GPT-4.1,mathvista,64,D,B,geometric_reasoning_failure,1.0,The model failed to correctly apply the spatial rotation pattern to predict the next 3D shape.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the spatial rotation pattern to predict the next 3D shape.""
+}"
+GPT-4.1,mathvista,67,C,D,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationships and perpendicularity in the grid, leading to an incorrect calculation of AD.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships and perpendicularity in the grid, leading to an incorrect calculation of AD.""
+}"
+GPT-4.1,mathvista,73,A,B,logical_reasoning_failure,0.98,"The model incorrectly inferred that water has fewer carbs than soup, failing to recognize that the question asks about food, not drinks.","{
+  ""failure_type"": ""logical_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model incorrectly inferred that water has fewer carbs than soup, failing to recognize that the question asks about food, not drinks.""
+}"
+GPT-4.1,mathvista,74,C,B,geometric_reasoning_failure,0.98,"The model failed to correctly apply geometric relationships between the ladder, wall, and ground to solve for the ladder's length.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships between the ladder, wall, and ground to solve for the ladder's length.""
+}"
+GPT-4.1,mathvista,76,D,B,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of parallelograms and angle bisectors to relate DE and AB.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of parallelograms and angle bisectors to relate DE and AB.""
+}"
+GPT-4.1,mathvista,77,B,A,visual_grounding_failure,1.0,"The model failed to use the visual information that both samples have the same average particle speed but different particle masses, which affects kinetic energy and thus temperature.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to use the visual information that both samples have the same average particle speed but different particle masses, which affects kinetic energy and thus temperature.""
+}"
+GPT-4.1,mathvista,79,A,C,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric angle relationships with parallel lines and transversals.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric angle relationships with parallel lines and transversals.""
+}"
+GPT-4.1,mathvista,80,A,C,geometric_reasoning_failure,1.0,The model failed to correctly apply the geometric properties of tangents and inscribed angles in a circle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric properties of tangents and inscribed angles in a circle.""
+}"
+GPT-4.1,mathvista,81,A,C,visual_grounding_failure,1.0,"The model failed to correctly interpret the function plot and identify the local maximum at (u1, u2) = (0, 0), instead selecting (0, 1), indicating a misreading of the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the function plot and identify the local maximum at (u1, u2) = (0, 0), instead selecting (0, 1), indicating a misreading of the visual information.""
+}"
+GPT-4.1,mathvista,82,C,A,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationships between the parallel lines and the angles in the triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships between the parallel lines and the angles in the triangle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,92,B,A,visual_grounding_failure,1.0,"The model failed to correctly identify and count the relevant objects (small rubber buses and SUVs) in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects (small rubber buses and SUVs) in the image, leading to an incorrect comparison.""
+}"
+GPT-4.1,mathvista,94,C,B,algebraic_reasoning_failure,0.0,The model failed to correctly set up or solve the algebraic equations needed to find the side length of the equilateral triangle.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 0.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the algebraic equations needed to find the side length of the equilateral triangle.""
+}"
+GPT-4.1,mathvista,95,A,B,visual_grounding_failure,1.0,The model failed to correctly identify and count the brown tandem bikes to the left of the small blue matte car and/or the tiny blue biplanes in the image.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the brown tandem bikes to the left of the small blue matte car and/or the tiny blue biplanes in the image.""
+}"
+GPT-4.1,mathvista,97,D,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the properties of the parallelogram and the relationship between the triangle's perimeter and the parallelogram's perimeter.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the properties of the parallelogram and the relationship between the triangle's perimeter and the parallelogram's perimeter.""
+}"
+GPT-4.1,mathvista,99,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the scatter plot data, failing to recognize that the Web Green values are consistently lower than the Yellow values.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the scatter plot data, failing to recognize that the Web Green values are consistently lower than the Yellow values.""
+}"
+GPT-4.1,mathvista,100,B,A,statistical_reasoning_failure,1.0,"The model failed to correctly reason about the effect of the intensity mapping on the probability density functions, which is a statistical transformation problem.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the effect of the intensity mapping on the probability density functions, which is a statistical transformation problem.""
+}"
+GPT-4.1,mathvista,102,C,D,geometric_reasoning_failure,0.95,"The model failed to correctly reason about the geometric relationships and angle properties in the circle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships and angle properties in the circle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,103,C,B,geometric_reasoning_failure,0.98,The model failed to correctly apply circle angle properties to relate the inscribed angle ∠BCD to the central angle ∠AOD.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly apply circle angle properties to relate the inscribed angle ∠BCD to the central angle ∠AOD.""
+}"
+GPT-4.1,mathvista,104,C,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the area relationships between the triangles formed by the midpoints in the given geometric configuration.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the area relationships between the triangles formed by the midpoints in the given geometric configuration.""
+}"
+GPT-4.1,mathvista,108,D,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the geometric similarity and proportional distances in the diagram to determine the correct scale factor.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric similarity and proportional distances in the diagram to determine the correct scale factor.""
+}"
+GPT-4.1,mathvista,110,A,C,geometric_reasoning_failure,1.0,The model made an error in reasoning about the geometric properties of the cyclic quadrilateral and the relationship between the center angle and the inscribed angle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the geometric properties of the cyclic quadrilateral and the relationship between the center angle and the inscribed angle.""
+}"
+GPT-4.1,mathvista,111,D,A,geometric_reasoning_failure,1.0,"The model incorrectly reasoned about the relationships between the angles in the circle, leading to the wrong answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly reasoned about the relationships between the angles in the circle, leading to the wrong answer.""
+}"
+GPT-4.1,mathvista,114,B,E,visual_grounding_failure,1.0,"The model misread the time shown on the clock (3:15) and selected 'quarter past' instead of the correct answer 'quarter', indicating it failed to correctly interpret the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the time shown on the clock (3:15) and selected 'quarter past' instead of the correct answer 'quarter', indicating it failed to correctly interpret the visual information.""
+}"
+GPT-4.1,mathvista,117,E,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret the data table and identify the highest lysine level given in the document.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the data table and identify the highest lysine level given in the document.""
+}"
+GPT-4.1,mathvista,129,C,B,algebraic_reasoning_failure,0.98,"The model likely set up the area equation for the semicircle incorrectly or made an error in solving for x algebraically, leading to the wrong answer.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model likely set up the area equation for the semicircle incorrectly or made an error in solving for x algebraically, leading to the wrong answer.""
+}"
+GPT-4.1,mathvista,131,C,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the geometric symmetries and angle relationships required to solve for ∠PAQ.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric symmetries and angle relationships required to solve for ∠PAQ.""
+}"
+GPT-4.1,mathvista,132,D,B,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties and relationships (angle bisector, perpendicular, area calculation) to solve for the area of triangle ADC.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties and relationships (angle bisector, perpendicular, area calculation) to solve for the area of triangle ADC.""
+}"
+GPT-4.1,mathvista,133,A,B,geometric_reasoning_failure,1.0,The model failed to apply the Pythagorean theorem correctly to relate the areas of the squares on the sides of the right triangle.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the Pythagorean theorem correctly to relate the areas of the squares on the sides of the right triangle.""
+}"
+GPT-4.1,mathvista,137,B,C,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric relationships involving angles of elevation and depression to solve for the building's height.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric relationships involving angles of elevation and depression to solve for the building's height.""
+}"
+GPT-4.1,mathvista,138,C,D,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties of circles and isosceles triangles to relate the given angle to the central angle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of circles and isosceles triangles to relate the given angle to the central angle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,139,C,B,algebraic_reasoning_failure,0.95,The model likely set up the equations incorrectly or made an error in manipulating the algebraic expressions to solve for y.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model likely set up the equations incorrectly or made an error in manipulating the algebraic expressions to solve for y.""
+}"
+GPT-4.1,mathvista,141,C,B,algebraic_reasoning_failure,1.0,The model failed to correctly set up or solve the algebraic equation relating the diagonals and area of the rhombus.,"{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the algebraic equation relating the diagonals and area of the rhombus.""
+}"
+GPT-4.1,mathvista,142,D,C,geometric_reasoning_failure,1.0,"The model failed to apply the tangent-segment theorem for tangents from a point to a circle, leading to an incorrect setup of the geometric relationships.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the tangent-segment theorem for tangents from a point to a circle, leading to an incorrect setup of the geometric relationships.""
+}"
+GPT-4.1,mathvista,144,C,D,geometric_reasoning_failure,0.99,"The model failed to correctly apply the geometric relationship between the radius, chord, and perpendicular distance from the center to the chord.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model failed to correctly apply the geometric relationship between the radius, chord, and perpendicular distance from the center to the chord.""
+}"
+GPT-4.1,mathvista,145,D,A,geometric_reasoning_failure,1.0,The model failed to correctly reason about the spatial arrangement of the cube's faces when folded from the net.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the spatial arrangement of the cube's faces when folded from the net.""
+}"
+GPT-4.1,mathvista,146,C,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret the PSNR values in the table to identify 'Mic' as having the highest score among the given options.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the PSNR values in the table to identify 'Mic' as having the highest score among the given options.""
+}"
+GPT-4.1,mathvista,150,C,B,algebraic_reasoning_failure,1.0,"The model failed to correctly set up or solve the equation 4x = 2x + 10 to find x, leading to the wrong answer.","{
+  ""failure_type"": ""algebraic_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly set up or solve the equation 4x = 2x + 10 to find x, leading to the wrong answer.""
+}"
+GPT-4.1,mathvista,151,D,B,geometric_reasoning_failure,1.0,The model failed to correctly apply the inscribed angle theorem relating the central angle ∠BOC and the inscribed angle ∠A subtended by the same arc.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the inscribed angle theorem relating the central angle ∠BOC and the inscribed angle ∠A subtended by the same arc.""
+}"
+GPT-4.1,mathvista,152,D,B,geometric_reasoning_failure,1.0,"The model failed to correctly apply the Pythagorean theorem to determine the new length of each segment after the midpoint is lifted, leading to an incorrect calculation of the total elongation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the Pythagorean theorem to determine the new length of each segment after the midpoint is lifted, leading to an incorrect calculation of the total elongation.""
+}"
+GPT-4.1,mathvista,153,B,A,visual_grounding_failure,1.0,"The model failed to correctly interpret the shaded regions R1 and R2 in the plot, leading to an incorrect comparison of their areas.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the shaded regions R1 and R2 in the plot, leading to an incorrect comparison of their areas.""
+}"
+GPT-4.1,mathvista,154,A,B,visual_grounding_failure,1.0,"The model failed to correctly interpret the point at which the Diversity line overtakes the Attack Effectiveness line on the plot, leading to an incorrect answer.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the point at which the Diversity line overtakes the Attack Effectiveness line on the plot, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,156,D,A,statistical_reasoning_failure,1.0,The model failed to correctly interpret the chart data and identify May '21 as the period with the maximum number of full-time employees.,"{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the chart data and identify May '21 as the period with the maximum number of full-time employees.""
+}"
+GPT-4.1,mathvista,158,C,A,visual_grounding_failure,1.0,The model failed to correctly interpret the food web diagram and did not identify that an increase in grasses (the grasshopper's food source) would increase the grasshopper population.,"{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the food web diagram and did not identify that an increase in grasses (the grasshopper's food source) would increase the grasshopper population.""
+}"
+GPT-4.1,mathvista,162,C,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the arc and angle relationships in the circle involving diameters and central angles.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the arc and angle relationships in the circle involving diameters and central angles.""
+}"
+GPT-4.1,mathvista,171,D,B,geometric_reasoning_failure,1.0,"The model failed to correctly apply the geometric similarity and area scaling based on the given side ratio, leading to an incorrect area calculation.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the geometric similarity and area scaling based on the given side ratio, leading to an incorrect area calculation.""
+}"
+GPT-4.1,mathvista,173,C,B,geometric_reasoning_failure,1.0,"The model failed to correctly apply the area formula for a trapezoid, which is a geometric reasoning error.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the area formula for a trapezoid, which is a geometric reasoning error.""
+}"
+GPT-4.1,mathvista,175,B,D,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties of midpoints and right triangles to find the length DE, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of midpoints and right triangles to find the length DE, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,177,D,B,geometric_reasoning_failure,0.98,"The model failed to correctly apply geometric properties relating the midpoints and segment lengths in the triangle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties relating the midpoints and segment lengths in the triangle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,181,A,D,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric reasoning to find tan X in the right triangle, likely confusing the roles of the sides.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric reasoning to find tan X in the right triangle, likely confusing the roles of the sides.""
+}"
+GPT-4.1,mathvista,183,B,D,visual_grounding_failure,1.0,"The model misread the time shown on the clock (7:45) and selected 'quarter to' instead of 'quarter', indicating it failed to correctly interpret the visual information.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the time shown on the clock (7:45) and selected 'quarter to' instead of 'quarter', indicating it failed to correctly interpret the visual information.""
+}"
+GPT-4.1,mathvista,184,B,C,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the geometric relationships between the triangle's midpoints and sides to relate AE, ED, and BC.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric relationships between the triangle's midpoints and sides to relate AE, ED, and BC.""
+}"
+GPT-4.1,mathvista,185,D,A,geometric_reasoning_failure,0.99,"The model made an error in reasoning about the angles and properties of the isosceles triangle and the circle, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model made an error in reasoning about the angles and properties of the isosceles triangle and the circle, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,188,D,E,geometric_reasoning_failure,1.0,"The model failed to correctly reason about the relationships between the angles in the geometric diagram, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the relationships between the angles in the geometric diagram, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,190,B,A,visual_grounding_failure,0.98,"The model failed to correctly identify and count the relevant objects (green metallic double bus and big purple rubber cruiser) in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify and count the relevant objects (green metallic double bus and big purple rubber cruiser) in the image, leading to an incorrect comparison.""
+}"
+GPT-4.1,mathvista,195,B,A,visual_grounding_failure,0.98,"The model failed to correctly identify and count the big motorbikes and rubber choppers in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.98,
+  ""brief_reason"": ""The model failed to correctly identify and count the big motorbikes and rubber choppers in the image, leading to an incorrect comparison.""
+}"
+GPT-4.1,mathvista,197,A,B,geometric_reasoning_failure,1.0,The model failed to correctly visualize and match the spatial arrangement of faces from the unfolded cube to the folded options.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly visualize and match the spatial arrangement of faces from the unfolded cube to the folded options.""
+}"
+GPT-4.1,mathvista,199,B,C,visual_grounding_failure,1.0,"The model failed to correctly identify the location of the cylindrical ports in the image, which are clearly visible in the lower half of the molds.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the location of the cylindrical ports in the image, which are clearly visible in the lower half of the molds.""
+}"
+GPT-4.1,mathvista,200,C,B,geometric_reasoning_failure,1.0,"The model made an error in reasoning about the relationships between angles in the circle, specifically with respect to the diameter and inscribed angles.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the relationships between angles in the circle, specifically with respect to the diameter and inscribed angles.""
+}"
+GPT-4.1,mathvista,208,D,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the area relationships in the triangle given the midline and midpoint information.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the area relationships in the triangle given the midline and midpoint information.""
+}"
+GPT-4.1,mathvista,214,B,A,arithmetic_computation_error,1.0,The model likely set up tan(M) = 15/36 correctly but computed the decimal as 0.38 instead of the correct 0.42.,"{
+  ""failure_type"": ""arithmetic_computation_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model likely set up tan(M) = 15/36 correctly but computed the decimal as 0.38 instead of the correct 0.42.""
+}"
+GPT-4.1,mathvista,220,C,B,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of circles and angles to find the chord length.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of circles and angles to find the chord length.""
+}"
+GPT-4.1,mathvista,223,D,C,geometric_reasoning_failure,1.0,"The model failed to correctly apply geometric properties of tangents and right triangles in the diagram, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of tangents and right triangles in the diagram, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,226,D,C,geometric_reasoning_failure,1.0,"The model incorrectly applied geometric reasoning, likely misusing the Pythagorean theorem or properties of similar triangles, resulting in the wrong radical under the square root.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly applied geometric reasoning, likely misusing the Pythagorean theorem or properties of similar triangles, resulting in the wrong radical under the square root.""
+}"
+GPT-4.1,mathvista,230,C,A,geometric_reasoning_failure,0.95,"The model failed to correctly apply geometric properties (such as similar triangles or segment ratios) to solve for QR, leading to an incorrect answer.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties (such as similar triangles or segment ratios) to solve for QR, leading to an incorrect answer.""
+}"
+GPT-4.1,mathvista,232,B,A,visual_grounding_failure,1.0,"The model misread the clock image, interpreting the time as 'half after nine' instead of the correct 'quarter after nine.'","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model misread the clock image, interpreting the time as 'half after nine' instead of the correct 'quarter after nine.'""
+}"
+GPT-4.1,mathvista,233,B,A,statistical_reasoning_failure,1.0,"The model incorrectly interpreted the line plot data, failing to compare the values of Deep Pink and Dark Gray accurately.","{
+  ""failure_type"": ""statistical_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly interpreted the line plot data, failing to compare the values of Deep Pink and Dark Gray accurately.""
+}"
+GPT-4.1,mathvista,236,C,D,geometric_reasoning_failure,1.0,"The model failed to apply the geometric property that the midline of a triangle is half the length of the corresponding side, leading to an incorrect calculation of the perimeter.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the geometric property that the midline of a triangle is half the length of the corresponding side, leading to an incorrect calculation of the perimeter.""
+}"
+GPT-4.1,mathvista,239,A,E,geometric_reasoning_failure,1.0,"The model incorrectly related the triangle's angles, failing to apply the triangle angle sum and exterior angle properties.","{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly related the triangle's angles, failing to apply the triangle angle sum and exterior angle properties.""
+}"
+GPT-4.1,mathvista,241,B,A,visual_grounding_failure,0.99,"The model incorrectly judged the amount of food on the white plate, failing to accurately interpret the visual evidence that the plate is not half full.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 0.99,
+  ""brief_reason"": ""The model incorrectly judged the amount of food on the white plate, failing to accurately interpret the visual evidence that the plate is not half full.""
+}"
+GPT-4.1,mathvista,244,C,A,geometric_reasoning_failure,1.0,The model failed to correctly apply geometric properties of parallel lines and triangle segments to relate BE+CF to EF.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply geometric properties of parallel lines and triangle segments to relate BE+CF to EF.""
+}"
+GPT-4.1,mathvista,249,A,B,arithmetic_computation_error,1.0,"The model likely set up the arc length formula correctly but made a calculation error, choosing 32π/5 instead of the correct 16π/5.","{
+  ""failure_type"": ""arithmetic_computation_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model likely set up the arc length formula correctly but made a calculation error, choosing 32π/5 instead of the correct 16π/5.""
+}"
+GPT-4.1,mathvista,261,B,A,visual_grounding_failure,1.0,"The model failed to correctly identify and count the tiny blue metal bicycles and purple fighters in the image, leading to an incorrect comparison.","{
+  ""failure_type"": ""visual_grounding_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify and count the tiny blue metal bicycles and purple fighters in the image, leading to an incorrect comparison.""
+}"
+GPT-4.1,mathvista,262,D,B,geometric_reasoning_failure,1.0,The model failed to correctly reason about the geometric properties of the triangle inscribed in the circle and the relationship between the given lengths and angles.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly reason about the geometric properties of the triangle inscribed in the circle and the relationship between the given lengths and angles.""
+}"
+GPT-4.1,mathvista,263,B,A,geometric_reasoning_failure,1.0,The model made an error in reasoning about the geometric relationships and angle properties in the circle and tangent configuration.,"{
+  ""failure_type"": ""geometric_reasoning_failure"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model made an error in reasoning about the geometric relationships and angle properties in the circle and tangent configuration.""
+}"

@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,benchmark_time_sec,avg_latency_sec
+GPT-4.1,mathvista,blur,4,blur_4,540,303,0.5611111111111111,56.111111111111114,744.411155488342,1.3629434340598958

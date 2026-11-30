@@ -1,0 +1,2 @@
+num_samples,num_bins,overall_accuracy,average_confidence,ece
+46,10,0.21739130434782608,0.9923913043478262,0.7750000000000001

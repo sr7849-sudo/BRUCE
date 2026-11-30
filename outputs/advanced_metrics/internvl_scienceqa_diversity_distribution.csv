@@ -1,0 +1,4 @@
+model,prediction,count,percentage
+InternVL2.5-8B,A,36,0.3829787234042553
+InternVL2.5-8B,B,38,0.40425531914893614
+InternVL2.5-8B,C,20,0.2127659574468085

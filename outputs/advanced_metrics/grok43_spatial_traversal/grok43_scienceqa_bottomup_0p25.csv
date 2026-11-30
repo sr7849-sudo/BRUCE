@@ -1,0 +1,131 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,4.4191704373806715,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+1,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,A,A,False,6.342594105750322,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+2,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,4.042198643088341,"FINAL_ANSWER: A
+
+The image depicts a diatomic H₂ molecule consisting solely of hydrogen atoms. By definition, an elementary substance is a pure form of",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+3,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.067397693172097,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+4,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,A,A,False,7.4857571516186,The image shows two solutions in identical beakers. Solution A (left) contains 3 pink particles. Solution B (right) contains 5 pink particles.,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+5,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,5.165429497137666,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+6,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.4214420709758997,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+7,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,1.9762457087635994,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+8,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,4.8159512765705585,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+9,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,4.443133533000946,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+10,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,6.0768291018903255,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+11,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,3.1548191383481026,"FINAL_ANSWER: C 
+
+The two flasks are identical in size and contain the same volume of liquid. The right flask (Solution B) visibly contains a greater",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+12,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.114950681105256,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+13,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,7.199983848258853,"FINAL_ANSWER: B
+
+The top panel shows the initial state, with a higher concentration of solute particles on the right side of the permeable membrane than on the",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+14,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,A,A,False,9.186425600200891,"The image shows two solutions with identical flask sizes and comparable liquid volumes. Solution A (left) contains 8 blue particles, while Solution B (right) contains",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+15,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,6.271356539800763,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+16,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,8.776593772694468,"FINAL_ANSWER: B
+
+The image shows two solutions with identical liquid volumes. Solution A (left) contains 2 yellow particles, while Solution B (right",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+17,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,7.068737646564841,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+18,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,5.295828200876713,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+19,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.1766109876334667,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+20,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.1780725196003914,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+21,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,5.263923527672887,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+22,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,5.932406317442656,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+23,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,5.909000504761934,"FINAL_ANSWER: A
+
+The diagram shows an initial state (top) with a higher concentration of solute particles on the right side of the permeable membrane than on",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+24,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,3.092360734939575,"FINAL_ANSWER: B 
+
+The two flasks contain equal volumes of liquid. Flask A contains 6 blue particles while flask B contains only 3; therefore A",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+25,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.890267675742507,"FINAL_ANSWER: A
+
+The image depicts a crystal lattice containing two distinct atom types (C in dark gray and Si in light peach), which are chemically bonded",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+26,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,3.578240990638733,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+27,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,1.7890154384076595,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+28,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,7.792387116700411,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+29,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.694313693791628,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+30,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,2.1763392090797424,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+31,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.3408267199993134,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+32,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.741879887878895,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+33,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,1.6455843448638916,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+34,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.005388841032982,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+35,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,7.409109562635422,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+36,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,6.235145963728428,"FINAL_ANSWER: C 
+
+The two solutions are shown in identical containers with the same liquid volume, so concentration depends only on the number of purple particles. The",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+37,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.850478880107403,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+38,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,UNKNOWN,UNKNOWN,False,22.88563963584602,"The two solutions are shown in flasks of identical size and shape, with the liquid level at the same height in each. This means the volumes are equal. Concentration",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+39,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,3.8606782406568527,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+40,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.7934923842549324,"FINAL_ANSWER: A
+
+The image depicts a uniform lattice composed exclusively of identical spheres, each labeled Ni (the chemical symbol for nickel). This represents a pure",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+41,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,1.7822264861315489,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+42,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,4.815035153180361,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+43,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.293146586045623,"FINAL_ANSWER: A
+
+The image depicts flavored shaved ice being prepared with a syringe-style dispenser, illustrating the addition of flavor compounds (flavorants).",MCQ,"{'topic': 'chemistry', 'category': 'Chemical reactions', 'grade': 'grade7'}"
+44,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,1.3449891712516546,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+45,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,9.30477998778224,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+46,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,12.396085567772388,"The two flasks are identical in size and thus have identical volumes. Concentration is defined as the number of solute particles per unit volume.  
+
+A direct count of the",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+47,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.639409737661481,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+48,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.128967322409153,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+49,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,8.634241797029972,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+50,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.793805379420519,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+51,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.825559603050351,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+52,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.0887840911746025,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+53,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,12.749304827302694,The diagram shows an initial state (top) with a higher concentration of solute particles on the left side of the permeable membrane than on the right side. Diffusion occurs,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+54,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,3.343631263822317,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+55,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.053811199963093,"FINAL_ANSWER: A
+
+The image shows two solutions with equal liquid volumes. Solution A contains 10 yellow particles while Solution B contains only 5. Concentration",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+56,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,4.192568439990282,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+57,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,C,C,False,7.432035386562347,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+58,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,A,A,False,11.465575285255909,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+59,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,3.402613712474704,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+60,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.5929286275058985,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+61,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.698682378977537,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+62,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.5732718743383884,"FINAL_ANSWER: B 
+
+The two flasks are identical in size and liquid volume (same concentration denominator). The left flask (A) contains 6 green particles",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+63,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,3.3726992569863796,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+64,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,9.282945267856121,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+65,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,5.222289217635989,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+66,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.2805059384554625,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+67,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,5.696339333429933,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+68,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,10.253872936591506,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+69,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,5.051427951082587,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+70,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,9.235751058906317,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+71,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.672304080799222,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade8'}"
+72,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.699025621637702,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+73,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,8.632882120087743,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+74,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.2951496317982674,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+75,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,5.148760423064232,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+76,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,4.728367095813155,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+77,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.7408902812749147,"FINAL_ANSWER: A
+
+The two flasks have identical volumes of liquid (same fill level in identical containers). The left flask (Solution A) contains 5",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+78,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.8504928965121508,"FINAL_ANSWER: A
+
+The image depicts an O₂ molecule (two bonded oxygen atoms) alongside a single O atom. This represents oxygen as it exists in",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+79,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,1.8889452554285526,"FINAL_ANSWER: A
+
+The image depicts a lattice of identical spheres, each labeled Au (the chemical symbol for gold). This represents a pure collection of gold",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+80,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,2.11115818656981,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+81,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,1.6766312140971422,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}"
+82,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,1.9195262696594,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+83,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,3.853407673537731,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+84,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,2.7789954617619514,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+85,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,UNKNOWN,UNKNOWN,False,14.862586872652173,"The two flasks are identical in size and contain solution volumes that are visually equivalent (same liquid fill level).  
+
+Counting the green particles shows exactly the same number in",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}"
+86,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,3.5689929742366076,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+87,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,B,B,False,9.794363353401423,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}"
+88,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,2.0380328092724085,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+89,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,1.7163541987538338,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+90,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,6.250472534447908,FINAL_ANSWER: B,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"
+91,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,C,C,C,True,3.9939845614135265,FINAL_ANSWER: C,MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}"
+92,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,B,B,B,True,3.0542958471924067,"FINAL_ANSWER: B
+
+The image depicts a crystal lattice containing two distinct atom types (Ca in green, O in red) in an alternating arrangement. Calcium",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}"
+93,Grok-4.3,x-ai/grok-4.3,scienceqa,bottomup,0.25,bottomup_0p25,A,A,A,True,4.5089838411659,FINAL_ANSWER: A,MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}"

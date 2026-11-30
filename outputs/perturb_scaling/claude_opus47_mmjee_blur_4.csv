@@ -1,0 +1,161 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,C,I,I,False,6.736921936273575,"I need to analyze the molecular structures shown in the image to determine which one represents the correct answer.
+
+The question appears to be asking about identifying a specific molecular",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,5.916177302598953,"I need to analyze the molecular structures shown and determine their relationship.
+
+Looking at the structures:
+- Structure I: Has a benzene ring with an al",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,I,I,False,6.215330000966787,"I need to analyze the reaction scheme shown in the image. The question asks which compound(s) can be formed from the given starting material.
+
+Looking at",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AC,AI,AI,False,5.134350515902042,"I need to analyze which of the given reactions are feasible based on the reactants and conditions shown.
+
+Looking at each reaction:
+
+(A) Shows",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AB,I,I,False,6.450028900057077,"I need to analyze the chemical structures shown and determine which ones can be formed from the reaction of an amine with HNO₂.
+
+When am",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,AI,AI,False,6.15431984513998,"I need to analyze the given reaction and identify the major products.
+
+The reaction shows:
+- A phenol derivative with a methoxy group (Me",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,5.5127397663891315,"I need to analyze the Maxwell-Boltzmann distribution curve shown in the image and determine what happens when temperature increases.
+
+The graph shows a Maxwell-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,C,I,I,False,7.352506183087826,"I need to analyze the molecular structures shown and identify which ones represent optically active molecules.
+
+For a molecule to be optically active, it must be ch",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,D,I,I,False,6.20170908793807,"I need to analyze the chemical structures shown in the image to determine which ones represent the same compound.
+
+Looking at the structures:
+- Structure (A):",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,C,I,I,False,6.139397896826267,"I need to analyze the molecular structures shown and determine which one corresponds to the given molecular formula.
+
+The molecular formula given is:
+- C₆H",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,ABC,I,I,False,6.669188689440489,"I need to analyze the conjugate bases shown and determine which statements are correct.
+
+The image shows several conjugate bases with negative charges on oxygen atoms. Let",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,BD,AI,AI,False,5.632839385420084,I need to analyze the given reaction where a compound with a benzene ring attached to a cyclic structure containing nitrogen reacts with HNO₂,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AC,AI,AI,False,6.969763215631247,"I need to analyze the crystal structure shown in the image and determine which statements are correct.
+
+The image shows a unit cell with:
+- Black dots (",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,ABC,I,I,False,5.952978130429983,"I need to analyze the three gas collection methods shown in the image and determine which statements are correct.
+
+The three methods shown are:
+1. Down",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,A,I,I,False,5.926452927291393,"I need to analyze the given chemical reaction and identify which options are correct.
+
+The reaction shows:
+CH₃-CO-CH₃ +",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,I,I,False,5.413913760334253,"I need to analyze the four benzene derivatives shown and determine which statements are correct.
+
+Looking at the structures:
+1. Benzene ring (no",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,BC,AI,AI,False,6.4655482694506645,"I need to analyze the given reaction scheme to determine which statements are correct.
+
+The reaction shows:
+- Starting material: A ketone with a phenyl",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,7.772010862827301,"I need to analyze the given structure and identify which major product would form.
+
+The starting material appears to be a cyclic compound with an alkene group.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,5.494123484939337,"I need to analyze the molecular structures shown in the image to determine which are enantiomers.
+
+Looking at the structures:
+- (A)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,8.064599979668856,I need to analyze the given close-packed structure of a salt made of cations X and anions Y shown below the cube of unit size face.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,I,I,False,5.994284700602293,"I need to analyze the reaction between glucose and HNO₃ to determine which product(s) will form.
+
+When glucose (an aldoh",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AD,AI,AI,False,5.688974220305681,"I need to analyze the structures shown in the image to determine which ones have a plane of symmetry.
+
+Looking at the structures:
+
+(A) Shows",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,ABD,I,I,False,6.138907331973314,"I need to analyze the given graphs to determine which represent endothermic processes.
+
+In thermodynamics:
+- Endothermic processes absor",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,A,I,I,False,7.029681909829378,"I need to analyze the energy required to break bonds and form bonds in the given reaction.
+
+The reaction involves converting C-H bonds (where n is the",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,D,C,C,False,7.324119251221418,"Looking at this question about bond energies and enthalpy of formation:
+
+Given bond energies:
+- C-H: 414 kJ",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AB,I,I,False,6.127105910331011,"I need to analyze the reaction of the given compound with HNO₃/H₂SO₄ (nitration conditions).
+
+The starting",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,HI,HI,False,6.751535810530186,"I need to analyze the given chemical equation and determine which statements are correct.
+
+The equation shows:
+Mg₃N₂ + H",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,BCD,AI,AI,False,5.7741097286343575,"I need to analyze the given chemical reaction and determine which statements are correct.
+
+The reaction shows:
+- A cyclic compound (appears to be a cyc",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,ABC,AI,AI,False,6.4654418751597404,"I need to analyze the given organic compound and identify the correct options.
+
+The compound shown is:
+- A benzene ring with a formyl group (-",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,C,I,I,False,6.220617342740297,"I need to analyze the molecular structures shown in the image to determine which ones are aromatic.
+
+For a molecule to be aromatic, it must satisfy",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AC,AI,AI,False,6.110907830297947,"I need to analyze the given reaction scheme to determine which statements are correct.
+
+The reaction shows:
+- A benzene ring with an aldehyde group",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,AI,AI,False,6.350021056830883,"I need to analyze the chemical structures shown and determine which ones are aromatic compounds.
+
+Looking at the structures:
+
+(A) Shows a benzene ring",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,C,I,I,False,5.845431625843048,"I need to analyze the molecular structures shown in the image to determine which ones are chiral (have non-superimposable mirror images).
+
+Looking at",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,C,C,False,5.953868642449379,"Looking at the chemical structures shown:
+
+1. First structure: Contains an ether linkage (C-O-C)
+2. Second structure:",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,A,I,I,False,6.708748128265142,"I need to analyze the given chemical structures to determine which one(s) show(s) optical isomerism.
+
+For a compound to show optical is",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,AI,AI,False,6.373787842690945,"I need to analyze the given chemical structures and their reactions.
+
+Looking at the structures:
+- Structure A: Aniline (C6H5",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,5.7296385914087296,"I need to analyze the structures shown in the image to determine which are enantiomers.
+
+The image shows several molecular structures. At the top,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,ABD,I,I,False,7.436515048146248,"I need to analyze this chemistry question about the reaction of compound P with X.
+
+Given information:
+- P reacts with X to produce Q with",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,D,I,I,False,5.8607055097818375,"I need to analyze the given chemical structures and the reaction conditions to determine the major product.
+
+The reaction shows:
+- Starting material: A benzene ring",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,CD,AI,AI,False,5.929617069661617,"I need to analyze the given chemical reaction and determine which statements are correct.
+
+The reaction shows a benzene ring with an NH2 group and a",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,I,I,False,5.96731037274003,"I need to analyze the chemical structures shown in the image to determine which compound has the highest boiling point.
+
+Looking at the structures:
+- (A",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,B,AI,AI,False,6.697804421186447,"I need to analyze the given molecular structure and determine which statements about it are correct.
+
+The structure shows a cyclic molecule with an oxygen atom and appears to",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,D,I,I,False,6.661380495876074,"I need to analyze the chemical structures shown in the image to determine which represents the highest number of geometrical surface isomers.
+
+Looking at the structures:",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,C,I,I,False,5.974697433412075,"I need to analyze the chemical structures shown in the image to determine which one represents the product of the reaction between benzene and the reagent shown.
+
+Looking",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,AC,AI,AI,False,8.036745708435774,"I need to analyze the given organic reaction sequence.
+
+The reaction shows:
+- Starting material: A benzene ring with an aldehyde group (-CH",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,blur,4,blur_4,BC,I,I,False,7.1194515861570835,I need to analyze the given reaction where compound P reacts with CH₃MgBr followed by H₃O⁺ to form,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

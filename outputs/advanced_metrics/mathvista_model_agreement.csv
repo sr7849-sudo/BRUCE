@@ -1,0 +1,4 @@
+model_1,model_2,shared_questions,agreement_count,agreement_rate
+GPT41,InternVL,540,322,0.5962962962962963
+GPT41,LLaVA,540,198,0.36666666666666664
+InternVL,LLaVA,540,186,0.34444444444444444

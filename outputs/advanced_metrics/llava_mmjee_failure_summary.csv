@@ -1,0 +1,4 @@
+model,failure_type,count,percentage
+llava_mmjee,chemistry_concept_error,31,70.45454545454545
+llava_mmjee,distractor_confusion,7,15.909090909090908
+llava_mmjee,molecular_structure_reasoning,6,13.636363636363635

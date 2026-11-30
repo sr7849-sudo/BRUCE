@@ -1,0 +1,2 @@
+model,dataset,perturbation,num_questions,correct,accuracy,accuracy_percent,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,rotate,46,6,0.13043478260869565,13.043478260869565,14.859753734897822,35.25973165780306,0.6959072489736845,14.829141616821289,15.365234375,4.428578757010463

@@ -1,0 +1,286 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+LLaVA-NeXT-Mistral-7B,scienceqa,0,C,A,chemistry_concept_error,1.0,"The model failed to identify that only bromine is an elementary substance, indicating a misunderstanding of the chemistry concept.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that only bromine is an elementary substance, indicating a misunderstanding of the chemistry concept.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,1,B,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of green particles and solvent volume, thus the same concentration.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of green particles and solvent volume, thus the same concentration.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,3,B,A,chemistry_concept_error,1.0,"The model failed to recognize that ethane, containing both carbon and hydrogen atoms, is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that ethane, containing both carbon and hydrogen atoms, is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,4,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,5,B,A,chemistry_concept_error,1.0,The model failed to recognize that equal numbers of particles in equal volumes means equal concentrations.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that equal numbers of particles in equal volumes means equal concentrations.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,7,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,8,C,A,chemistry_concept_error,1.0,"The model failed to identify that only ozone is an elementary substance, indicating a misunderstanding of the chemistry concept.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that only ozone is an elementary substance, indicating a misunderstanding of the chemistry concept.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,9,C,A,chemistry_concept_error,1.0,"The model failed to identify that only nitrogen is an elementary substance, indicating a misunderstanding of the chemistry concept.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that only nitrogen is an elementary substance, indicating a misunderstanding of the chemistry concept.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,10,B,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the diagram showing the number of blue particles in each solution, leading to an incorrect comparison of concentrations.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the diagram showing the number of blue particles in each solution, leading to an incorrect comparison of concentrations.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,11,C,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual information in the diagram, which shows more green particles in Solution B than in Solution A.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, which shows more green particles in Solution B than in Solution A.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,12,B,A,chemistry_concept_error,1.0,"The model failed to identify that an elementary substance consists of only one type of element, which only applies to tetraphosphorus.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that an elementary substance consists of only one type of element, which only applies to tetraphosphorus.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,13,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of net solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of net solute movement as shown in the diagram.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,14,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,15,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,16,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,17,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,18,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,19,B,A,chemistry_concept_error,1.0,"The model failed to identify that an elementary substance consists of only one type of atom, incorrectly selecting a compound instead.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that an elementary substance consists of only one type of atom, incorrectly selecting a compound instead.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,20,B,A,chemistry_concept_error,1.0,"The model failed to identify that only nitrogen is an elementary substance, indicating a misunderstanding of basic chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that only nitrogen is an elementary substance, indicating a misunderstanding of basic chemistry concepts.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,22,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,24,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,26,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,27,C,A,chemistry_concept_error,1.0,"The model failed to identify that an elementary substance consists of only one type of atom, which applies to iodine but not propane.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that an elementary substance consists of only one type of atom, which applies to iodine but not propane.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,30,C,A,molecular_structure_reasoning,1.0,The model failed to correctly interpret the molecular structure shown in the diagram and selected a formula with incorrect elements.,"{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the molecular structure shown in the diagram and selected a formula with incorrect elements.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,31,B,A,chemistry_concept_error,1.0,"The model failed to recognize that ethane, containing both carbon and hydrogen, is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that ethane, containing both carbon and hydrogen, is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,33,B,A,chemistry_concept_error,1.0,"The model failed to recognize that ethanol, containing more than one type of atom, is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that ethanol, containing more than one type of atom, is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,36,C,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual information in the diagram, specifically the number of purple particles in each solution.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, specifically the number of purple particles in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,38,C,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual information in the diagram, specifically the number of blue particles in each solution.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, specifically the number of blue particles in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,39,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,41,B,A,chemistry_concept_error,1.0,"The model failed to recognize that hydrogen fluoride (HF) is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that hydrogen fluoride (HF) is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,45,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle count in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle count in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,49,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,50,B,A,chemistry_concept_error,1.0,"The model failed to recognize that potassium bromide, shown as a lattice of K and Br ions, is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that potassium bromide, shown as a lattice of K and Br ions, is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,52,B,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of purple particles and solvent volume, so their concentrations are equal.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of purple particles and solvent volume, so their concentrations are equal.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,54,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,56,B,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual information in the diagram, specifically the number of purple particles in each solution.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, specifically the number of purple particles in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,57,B,A,ocr_or_visual_parsing,1.0,"The model failed to correctly count or compare the number of yellow particles in each solution, despite identical solvent volumes.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly count or compare the number of yellow particles in each solution, despite identical solvent volumes.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,58,B,A,ocr_or_visual_parsing,1.0,"The model failed to correctly count or compare the number of yellow particles in each solution, despite both having the same number and volume.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly count or compare the number of yellow particles in each solution, despite both having the same number and volume.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,59,C,A,chemistry_concept_error,1.0,"The model failed to identify that only tetraphosphorus is an elementary substance, indicating a misunderstanding of the chemistry concept.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that only tetraphosphorus is an elementary substance, indicating a misunderstanding of the chemistry concept.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,62,B,A,ocr_or_visual_parsing,1.0,"The model failed to correctly count or compare the number of green particles in each solution, which is a visual parsing error.","{
+  ""failure_type"": ""ocr_or_visual_parsing"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly count or compare the number of green particles in each solution, which is a visual parsing error.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,63,B,A,chemistry_concept_error,1.0,"The model failed to recognize that both solutions have the same number of green particles and solvent volume, so their concentrations are equal.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that both solutions have the same number of green particles and solvent volume, so their concentrations are equal.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,64,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the direction of solute movement as shown in the diagram.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the direction of solute movement as shown in the diagram.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,65,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle count in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle count in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,67,B,A,molecular_structure_reasoning,1.0,The model failed to correctly interpret the molecular structure shown in the diagram and selected a formula with an extra nitrogen atom not present in the image.,"{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the molecular structure shown in the diagram and selected a formula with an extra nitrogen atom not present in the image.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,69,C,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret that both solutions have the same number of blue particles and solvent volume, so their concentrations are equal.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret that both solutions have the same number of blue particles and solvent volume, so their concentrations are equal.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,70,C,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual representation of particle count in each solution, leading to an incorrect comparison of concentrations.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle count in each solution, leading to an incorrect comparison of concentrations.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,71,B,A,chemistry_concept_error,1.0,"The model failed to recognize that hydrazine, composed of nitrogen and hydrogen atoms, is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that hydrazine, composed of nitrogen and hydrogen atoms, is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,75,C,A,chemistry_concept_error,1.0,The model failed to recognize that equal numbers of particles in equal volumes means equal concentration.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that equal numbers of particles in equal volumes means equal concentration.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,76,C,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle concentration in the diagrams.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle concentration in the diagrams.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,81,C,A,molecular_structure_reasoning,1.0,The model failed to correctly interpret the molecular structure shown in the diagram and misidentified the chemical formula.,"{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the molecular structure shown in the diagram and misidentified the chemical formula.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,83,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the diagram showing the number of green particles in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the diagram showing the number of green particles in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,84,B,A,diagram_graph_interpretation,1.0,The model failed to correctly interpret the visual representation of particle counts in each solution.,"{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual representation of particle counts in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,88,C,A,chemistry_concept_error,1.0,"The model failed to identify that only oxygen is an elementary substance, indicating a misunderstanding of basic chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that only oxygen is an elementary substance, indicating a misunderstanding of basic chemistry concepts.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,89,B,A,chemistry_concept_error,1.0,"The model failed to recognize that carbon tetrachloride, containing both carbon and chlorine atoms, is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that carbon tetrachloride, containing both carbon and chlorine atoms, is a compound, not an elementary substance.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,90,B,A,diagram_graph_interpretation,1.0,"The model failed to correctly interpret the visual information in the diagram, specifically the number of green particles in each solution.","{
+  ""failure_type"": ""diagram_graph_interpretation"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly interpret the visual information in the diagram, specifically the number of green particles in each solution.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,91,C,A,chemistry_concept_error,1.0,"The model failed to identify that an elementary substance consists of only one type of element, which applies only to chlorine among the options.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify that an elementary substance consists of only one type of element, which applies only to chlorine among the options.""
+}"
+LLaVA-NeXT-Mistral-7B,scienceqa,92,B,A,chemistry_concept_error,1.0,"The model failed to recognize that calcium oxide (CaO) is a compound, not an elementary substance.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to recognize that calcium oxide (CaO) is a compound, not an elementary substance.""
+}"

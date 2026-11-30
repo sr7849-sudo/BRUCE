@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,model_load_time_sec,benchmark_time_sec,avg_latency_sec,peak_vram_allocated_gb,peak_vram_reserved_gb,avg_tokens_per_sec_est
+InternVL2.5-8B,mathvista,righttoleft,0.4,righttoleft_0p4,200,70,0.35,35.0,20.04324040748179,1017.0723942611367,5.076673054164275,16.228682041168213,17.03515625,20.410240134227532

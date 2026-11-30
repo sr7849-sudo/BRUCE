@@ -1,0 +1,90 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,C,A,A,False,11.224428011104465,The compound sodium stearate is an ionic surfactant that behaves as a strong electrolyte below the critical micelle concentration (CMC). Its molar conductivity (\(\Lambda_m\,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,B,B,True,5.268127167597413,"FINAL_ANSWER: B
+
+The acid strength order is determined by the relative stability of each carboxylate anion, which is governed by the electronic effect of the substituent",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,A,A,False,16.00106786377728,The starting material \(\ce{C8H10O}\) is a cyclic unsaturated ketone. Addition of MeMgBr (followed by hydrolysis) affords the tertiary alcohol Q,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AC,A,A,False,8.91507663205266,"The given reactions are analyzed as follows:
+
+- Reaction (A) is soda-lime decarboxylation of sodium butanoate. Loss of CO₂ yields the alkane",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AB,A,A,False,10.161810213699937,"The question requires identification of reactions that produce an aromatic compound as the major product.
+
+For option (A), the starting material is a vicinal dibromide.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,UNKNOWN,UNKNOWN,False,9.180910132825375,"The starting material contains both an internal alkyne and an aldehyde.  
+
+- Hg²⁺/dil. H₂SO₄ hydrates the alkyne",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,UNKNOWN,UNKNOWN,False,7.910423783585429,"The Maxwell-Boltzmann speed distribution curve peaks at the most probable speed \(v_\text{mp}\).  
+
+The three characteristic speeds for an ideal gas obey",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,C,A,A,False,11.693110665306449,"FINAL_ANSWER: Q
+
+The image displays four Newman projections (P–S) of a substituted alkane without an accompanying question stem or A/B/C/D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,D,A,A,False,22.523865193128586,"The IUPAC name specifies a hex-3-en-5-ynoic acid parent chain (C1 = COOH). This requires:
+- a double bond",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,C,D,D,False,19.781973224133253,"The given Fischer projection of D-erythrose has the (2R,3R) configuration (both C2–OH and C3–OH on the",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,ABC,ACHI,ACHI,False,6.431422172114253,"The compounds shown are standard examples used to compare C–H acidity:
+
+- I (Ph₃CH) forms a resonance-stabilized carbanion (three phenyl",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,BD,UNKNOWN,UNKNOWN,False,9.453593615442514,The molecule **P** undergoes Friedel–Crafts acylation with succinic anhydride/AlCl₃. The electrophile attaches regioselectively at the free aromatic,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AC,UNKNOWN,UNKNOWN,False,16.61332044005394,The given unit cell diagram shows black spheres (M) located at edge centers and white spheres (X) located at alternate corners plus face centers/body-diagonal positions.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,ABC,A,A,False,6.081819117069244,"The setup is a magnetic balance (Gouy balance) used to measure magnetic susceptibility.  
+
+- When the magnetic field is off, the balance is tared",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,A,A,A,True,8.169906977564096,The given reaction involves a tertiary alkyl halide ((CH₃)₃CBr) reacting with NaOH. This proceeds exclusively via the SN1 mechanism (unim,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,A,A,False,10.77641461417079,"The given compounds are substituted anilines, and the question pertains to their relative basicity (a standard comparison in JEE-level organic chemistry).
+
+- II contains",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,BC,UNKNOWN,UNKNOWN,False,34.50913538970053,The molecular formula of \(\mathbf{P}\) (\(\mathrm{C_9H_{12}}\)) and its catalytic hydrogenation product (propylcyclohexane) together establish,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,A,A,False,9.637294227257371,"The reactant is an unsymmetrical diyne containing one terminal alkyne and one internal alkyne.  
+
+NaNH₂ is a strong base that quantitatively",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,A,A,False,8.766327442601323,"FINAL_ANSWER: A
+
+The meso isomer of butane-2,3-diol possesses opposite absolute configurations at the two stereocenters and therefore exhibits a",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,A,A,False,17.973395394161344,The given structure shows one smaller cation \(\mathrm{X}\) occupying a tetrahedral void formed by larger anions \(\mathrm{Y}\). This corresponds to the zinc blende (,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,D,D,False,27.883175171911716,The given reaction shows nitric acid oxidation of D-glucose to the corresponding aldaric acid (D-glucaric acid) with \([\alpha]_D = +52.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AD,A,A,False,15.136688083410263,The major product from the reaction of \(\mathbf{Q}\) with \(\mathrm{PhSNa}\) must contain sulfur (incorporated via nucleophilic aromatic substitution) to give a,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,ABD,AI,AI,False,21.137703588232398,"The process consists of a reversible isothermal expansion (I → II) followed by a reversible adiabatic expansion (II → III).
+
+- On the \(p\)-\(",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,A,A,A,True,14.529211111366749,"The given BDEs establish a baseline for a typical aliphatic C–H bond (105 kcal mol⁻¹).  
+
+- A secondary C–H bond (as",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,D,H,H,False,8.189581893384457,The given BDEs confirm that the initiation step of free-radical chlorination is the homolytic cleavage of Cl–Cl. This step has \(\Delta H^\,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AB,A,A,False,6.7659225054085255,"The given question is a multiple-correct type, so each option must be evaluated independently for whether it produces o-xylene as the major product.
+
+Option (A)",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,UNKNOWN,UNKNOWN,False,68.76899098046124,The reaction scheme begins with side-chain bromination of toluene under light to afford P (benzyl bromide). Treatment of P with Q = NaN₃ followed by catalytic,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,BCD,UNKNOWN,UNKNOWN,False,20.394827626645565,"The starting material is propanoic acid, which undergoes the Hell-Volhard-Zelinsky (HVZ) reaction. This produces the \(\alpha\)-brom",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,ABC,UNKNOWN,UNKNOWN,False,9.291423527523875,"The starting material is *p*-nitrotoluene. Both reagents listed for step **P** (H₂/Pd,EtOH or Sn/HCl)",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,C,C,C,True,14.296162920072675,"FINAL_ANSWER: C
+
+The treatment of D-glucose with aqueous NaOH induces the Lobry de Bruyn–van Ekenstein transformation. This base-catalyzed",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AC,A,A,False,16.9700541831553,"The given reaction sequence begins with a Friedel-Crafts acylation of benzene using succinic anhydride, producing the keto-acid P (4-oxo-4-phenylbut",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,UNKNOWN,UNKNOWN,False,12.004398887977004,The reaction sequence begins with styrene undergoing hydroboration-oxidation to afford the anti-Markovnikov primary alcohol P (2-phenylethan-1-ol).,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,C,C,C,True,25.955564595758915,"FINAL_ANSWER: C
+
+The MO energy ordering for F₂ (and O₂) is fixed by the magnitude of 2s–2p mixing:",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,UNKNOWN,UNKNOWN,False,18.999159589409828,"The given reactions are standard functional group transformations starting from 1-chloro-2-methylpropane.
+
+- Reaction 1 proceeds via Grignard formation followed by hydrolysis",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,A,A,A,True,12.354371566325426,"The disaccharide cannot be oxidized by bromine water, indicating that it is a non-reducing sugar. This requires that the glycosidic linkage involve the anomeric carbon of",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,UNKNOWN,UNKNOWN,False,21.97449421696365,"The given question involves identifying the major products (P, Q, R, S) from each of the four independent reactions shown. Each transformation is analyzed below using",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,B,B,True,29.295880250632763,FINAL_ANSWER: B,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,ABD,UNKNOWN,UNKNOWN,False,16.142937764525414,"The given reaction sequence starts from cumene hydroperoxide rearrangement (isopropylbenzene + O₂/H₃O⁺), which produces phenol together with the stoichiometric by",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,D,UNKNOWN,UNKNOWN,False,20.74782949499786,"The reaction sequence begins with L-glucose. Prolonged heating with excess HI reduces the aldohexose completely, removing all oxygen functionality and yielding n-hexane.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,CD,UNKNOWN,UNKNOWN,False,22.600203486159444,"The conversion P → Q requires:
+- Partial reduction of both alkynes to cis-alkenes (Lindlar's catalyst/H₂).
+- Reduction of the ring ketone",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,UNKNOWN,UNKNOWN,False,11.14868819527328,The most acidic hydrogen among hydrocarbons is identified by the stability of its conjugate base after deprotonation. Hydrogens attached to an sp³ carbon flanked by conjugated di,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,B,UNKNOWN,UNKNOWN,False,15.7968471031636,The reaction sequence begins with cyclohexene undergoing addition of HBr to form P (bromocyclohexane). P is then converted to Q via the Finkelstein,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,D,A,A,False,15.664179725572467,"FINAL_ANSWER: A
+
+The reactions produce the following monocyclic products (each containing exactly one ring):
+
+- P arises via Hell–Volhard–Zel",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,C,C,C,True,9.159303111955523,"FINAL_ANSWER: C
+
+The starting material in (A) is 2-chloroethanol. Displacement of Cl by CN followed by hydrolysis yields the hydroxy acid HO",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,AC,C,C,False,15.238117348402739,The starting material is tetralin. Vigorous oxidation with hot alkaline KMnO₄ cleaves both benzylic C–C bonds of the fused saturated,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Grok-4.3,x-ai/grok-4.3,mmjee,bottomup,0.25,bottomup_0p25,BC,A,A,False,10.93044445104897,"The starting lactone contains a defined stereocenter (wedge bond). LiAlH4 reduction opens the lactone to the corresponding 1,5-diol",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

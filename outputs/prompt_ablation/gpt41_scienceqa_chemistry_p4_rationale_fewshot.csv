@@ -1,0 +1,125 @@
+idx,prompt_id,question,ground_truth,prediction,raw_output,correct,latency_sec,input_tokens,output_tokens,total_tokens,choices
+0,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,2.390773970633745,555,2,557,carbon tetrachloride | acetaldehyde | bromine
+1,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,C,C,False,0.848261795938015,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+2,p4_rationale_fewshot,"Complete the statement.
+Hydrogen is ().",A,A,A,True,0.8465344682335854,373,2,375,an elementary substance | a compound
+3,p4_rationale_fewshot,"Complete the statement.
+Ethane is ().",B,B,B,True,0.867273822426796,373,2,375,an elementary substance | a compound
+4,p4_rationale_fewshot,Which solution has a higher concentration of pink particles?,B,B,B,True,0.8015872649848461,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+5,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,B,B,True,0.8806314431130886,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+6,p4_rationale_fewshot,"Complete the statement.
+Beryllium is ().",A,A,A,True,0.9780572801828384,545,2,547,an elementary substance | a compound
+7,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,C,C,C,True,0.9961203560233116,383,2,385,Solution A | neither; their concentrations are the same | Solution B
+8,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,2.8827689327299595,552,2,554,acetaldehyde | hydrazine | ozone
+9,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,0.9612831622362137,553,2,555,cyclopropane | chloroform | nitrogen
+10,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,B,B,B,True,1.1183844171464443,383,2,385,neither; their concentrations are the same | Solution A | Solution B
+11,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,C,C,C,True,1.2036523893475533,383,2,385,Solution A | neither; their concentrations are the same | Solution B
+12,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,B,B,B,True,1.3777526207268238,554,2,556,fluoromethanol | tetraphosphorus | methane
+13,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,A,A,False,1.0267377756536007,419,2,421,to the right than to the left | to the left than to the right
+14,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,B,B,B,True,1.0863047502934933,383,2,385,Solution B | Solution A | neither; their concentrations are the same
+15,p4_rationale_fewshot,Which solution has a higher concentration of purple particles?,B,B,B,True,1.0071004778146744,383,2,385,Solution B | Solution A | neither; their concentrations are the same
+16,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,B,B,B,True,0.9770473949611187,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+17,p4_rationale_fewshot,Which solution has a higher concentration of pink particles?,C,C,C,True,1.2265487127006054,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+18,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,B,B,True,1.144952416419983,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+19,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,B,B,B,True,0.9490208178758621,555,2,557,carbon tetrachloride | nitrogen | fluoromethanol
+20,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,B,B,B,True,2.057083174586296,550,2,552,silane | nitrogen | ethane
+21,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,A,C,C,False,2.9017064310610294,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+22,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,B,B,B,True,1.140037678182125,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+23,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False,1.1353774778544903,419,2,421,to the left than to the right | to the right than to the left
+24,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,B,B,B,True,1.37805637717247,383,2,385,neither; their concentrations are the same | Solution A | Solution B
+25,p4_rationale_fewshot,"Complete the statement.
+Silicon carbide is ().",A,A,A,True,0.8644488044083118,374,2,376,a compound | an elementary substance
+26,p4_rationale_fewshot,Which solution has a higher concentration of pink particles?,B,B,B,True,2.700164582580328,383,2,385,Solution B | Solution A | neither; their concentrations are the same
+27,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,4.63021270185709,550,2,552,propane | hydrazine | iodine
+28,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False,1.1835430897772312,419,2,421,to the left than to the right | to the right than to the left
+29,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,A,A,A,True,1.1501882784068584,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+30,p4_rationale_fewshot,Select the chemical formula for this molecule.,C,C,C,True,1.1468973755836487,387,2,389,He2O2 | HO3 | H2O2 | CH2O2
+31,p4_rationale_fewshot,"Complete the statement.
+Ethane is ().",B,B,B,True,1.0332930609583855,373,2,375,an elementary substance | a compound
+32,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,A,A,A,True,0.8806520216166973,555,2,557,oxygen | fluoromethane | carbon tetrachloride
+33,p4_rationale_fewshot,"Complete the statement.
+Ethanol is ().",B,B,B,True,1.1821234300732613,374,2,376,an elementary substance | a compound
+34,p4_rationale_fewshot,Select the chemical formula for this molecule.,A,A,A,True,1.706145267933607,385,2,387,BF3 | BFe3 | HB3F | B2F3
+35,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,A,True,0.9318965785205364,419,2,421,to the right than to the left | to the left than to the right
+36,p4_rationale_fewshot,Which solution has a higher concentration of purple particles?,C,C,C,True,3.0927814245224,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+37,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False,1.3277351222932339,419,2,421,to the left than to the right | to the right than to the left
+38,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,C,C,C,True,1.3781350664794445,383,2,385,neither; their concentrations are the same | Solution A | Solution B
+39,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,B,B,B,True,2.3592524304986,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+40,p4_rationale_fewshot,"Complete the statement.
+Nickel is ().",A,A,A,True,1.739210944622755,543,2,545,an elementary substance | a compound
+41,p4_rationale_fewshot,"Complete the statement.
+Hydrogen fluoride is ().",B,B,B,True,0.8468575961887836,374,2,376,an elementary substance | a compound
+42,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False,1.1624913476407528,419,2,421,to the left than to the right | to the right than to the left
+43,p4_rationale_fewshot,Which of the following statements is true?,A,A,A,True,1.4498418979346752,402,2,404,A flavorant might be both found in nature and made in a chemical factory. | A substance's chemical structure depends only on the number and types of atoms in each molecule of the substance.
+44,p4_rationale_fewshot,"Complete the statement.
+Iodine is ().",A,A,A,True,1.0532675981521606,374,2,376,an elementary substance | a compound
+45,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,B,B,True,1.10780431330204,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+46,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,A,B,B,False,1.251972757279873,383,2,385,Solution A | neither; their concentrations are the same | Solution B
+47,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,A,A,A,True,0.9387613087892532,557,2,559,tetraphosphorus | fluoromethane | chloromethane
+48,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,A,A,A,True,0.8648101985454559,559,2,561,bromine | hydrazine | trichlorofluoromethane
+49,p4_rationale_fewshot,Which solution has a higher concentration of pink particles?,C,C,C,True,0.9455226138234138,383,2,385,neither; their concentrations are the same | Solution A | Solution B
+50,p4_rationale_fewshot,"Complete the statement.
+Potassium bromide is ().",B,B,B,True,1.1756348721683025,545,2,547,an elementary substance | a compound
+51,p4_rationale_fewshot,"Complete the statement.
+Chloroform is ().",A,A,A,True,1.711473785340786,375,2,377,a compound | an elementary substance
+52,p4_rationale_fewshot,Which solution has a higher concentration of purple particles?,B,B,B,True,1.1652260571718216,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+53,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,A,A,True,1.2261549718677998,419,2,421,to the right than to the left | to the left than to the right
+54,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,C,C,C,True,1.2457502335309982,383,2,385,neither; their concentrations are the same | Solution A | Solution B
+55,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,A,A,A,True,1.4949295930564404,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+56,p4_rationale_fewshot,Which solution has a higher concentration of purple particles?,B,B,B,True,1.4845170862972736,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+57,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,B,C,C,False,0.8560473658144474,383,2,385,Solution A | neither; their concentrations are the same | Solution B
+58,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,B,C,C,False,1.2773845680058002,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+59,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,1.7522920072078705,562,2,564,bromomethane | trichlorofluoromethane | tetraphosphorus
+60,p4_rationale_fewshot,Which solution has a higher concentration of yellow particles?,A,A,A,True,1.22411772236228,383,2,385,Solution B | Solution A | neither; their concentrations are the same
+61,p4_rationale_fewshot,"Complete the statement.
+Phosphine is ().",A,A,A,True,1.3586800955235958,374,2,376,a compound | an elementary substance
+62,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,B,B,True,0.875526987016201,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+63,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,B,B,True,1.4588837400078773,383,2,385,Solution A | neither; their concentrations are the same | Solution B
+64,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",B,B,B,True,1.0014525689184666,419,2,421,to the left than to the right | to the right than to the left
+65,p4_rationale_fewshot,Which solution has a higher concentration of pink particles?,B,B,B,True,0.9250828959047794,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+66,p4_rationale_fewshot,"Complete the statement.
+Hydrogen peroxide is ().",A,A,A,True,1.5004050806164742,374,2,376,a compound | an elementary substance
+67,p4_rationale_fewshot,Select the chemical formula for this molecule.,B,B,B,True,0.7674603760242462,386,2,388,PCl5N | PCl5 | P2Cl6 | Cl6
+68,p4_rationale_fewshot,"Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.",A,B,B,False,1.006992056965828,419,2,421,to the left than to the right | to the right than to the left
+69,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,C,C,C,True,0.9042560011148453,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+70,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,C,C,C,True,1.0437612235546112,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+71,p4_rationale_fewshot,"Complete the statement.
+Hydrazine is ().",B,B,B,True,0.8963165394961834,374,2,376,an elementary substance | a compound
+72,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,A,A,A,True,0.8427659831941128,551,2,553,oxygen | bromomethane | methane
+73,p4_rationale_fewshot,Which solution has a higher concentration of purple particles?,A,A,A,True,1.4897686690092087,383,2,385,Solution A | neither; their concentrations are the same | Solution B
+74,p4_rationale_fewshot,"Complete the statement.
+Iodine is ().",A,A,A,True,2.0555225424468517,374,2,376,an elementary substance | a compound
+75,p4_rationale_fewshot,Which solution has a higher concentration of pink particles?,C,B,B,False,1.00173657014966,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+76,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,C,C,C,True,1.105377297848463,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+77,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,A,C,C,False,1.5785238780081272,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+78,p4_rationale_fewshot,"Complete the statement.
+Oxygen is ().",A,A,A,True,0.9855907186865807,373,2,375,an elementary substance | a compound
+79,p4_rationale_fewshot,"Complete the statement.
+Gold is ().",A,A,A,True,1.0918814986944199,372,2,374,an elementary substance | a compound
+80,p4_rationale_fewshot,"Complete the statement.
+Silver is ().",A,A,A,True,1.2049129791557789,542,2,544,an elementary substance | a compound
+81,p4_rationale_fewshot,Select the chemical formula for this molecule.,C,C,C,True,1.080138299614191,387,2,389,H3S2 | He2S2 | H2S | H2SN
+82,p4_rationale_fewshot,"Complete the statement.
+Magnesium is ().",A,A,A,True,1.686266366392374,543,2,545,an elementary substance | a compound
+83,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,B,B,True,0.875570323318243,383,2,385,Solution A | Solution B | neither; their concentrations are the same
+84,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,B,B,B,True,1.017030157148838,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+85,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,A,C,C,False,2.9334851801395416,383,2,385,Solution B | neither; their concentrations are the same | Solution A
+86,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,A,A,A,True,1.3590405583381653,383,2,385,Solution B | Solution A | neither; their concentrations are the same
+87,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,A,C,C,False,1.0293422415852547,383,2,385,neither; their concentrations are the same | Solution B | Solution A
+88,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,1.1052019521594048,552,2,554,acetaldehyde | chloroform | oxygen
+89,p4_rationale_fewshot,"Complete the statement.
+Carbon tetrachloride is ().",B,B,B,True,1.1563734151422977,376,2,378,an elementary substance | a compound
+90,p4_rationale_fewshot,Which solution has a higher concentration of green particles?,B,C,C,False,0.9971035979688168,383,2,385,neither; their concentrations are the same | Solution A | Solution B
+91,p4_rationale_fewshot,Look at the models of molecules below. Select the elementary substance.,C,C,C,True,1.1502146869897842,555,2,557,fluoromethanol | dichloromethane | chlorine
+92,p4_rationale_fewshot,"Complete the statement.
+Calcium oxide is ().",B,B,B,True,1.5104798711836338,544,2,546,an elementary substance | a compound
+93,p4_rationale_fewshot,Which solution has a higher concentration of blue particles?,A,A,A,True,0.8050147332251072,383,2,385,Solution B | neither; their concentrations are the same | Solution A

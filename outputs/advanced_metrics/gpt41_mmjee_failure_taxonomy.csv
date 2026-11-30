@@ -1,0 +1,161 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+GPT-4.1,mmjee,0,C,A,chemistry_concept_error,1.0,The model failed to apply the correct chemistry concept regarding the change in molar conductivity at the critical micelle concentration.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemistry concept regarding the change in molar conductivity at the critical micelle concentration.""
+}"
+GPT-4.1,mmjee,3,AC,AD,chemistry_concept_error,1.0,"The model failed to correctly identify which reactions produce propane as a major product, indicating a misunderstanding of the underlying chemical reactions.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which reactions produce propane as a major product, indicating a misunderstanding of the underlying chemical reactions.""
+}"
+GPT-4.1,mmjee,4,AB,AC,chemistry_concept_error,0.95,"The model incorrectly selected option C instead of B, indicating a misunderstanding of the chemical reactions that yield aromatic compounds.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly selected option C instead of B, indicating a misunderstanding of the chemical reactions that yield aromatic compounds.""
+}"
+GPT-4.1,mmjee,6,B,C,chemistry_concept_error,1.0,The model failed to correctly apply the concept of molecular speed ratios in the Maxwell-Boltzmann distribution.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of molecular speed ratios in the Maxwell-Boltzmann distribution.""
+}"
+GPT-4.1,mmjee,8,D,A,molecular_structure_reasoning,1.0,"The model failed to correctly match the IUPAC name to the correct molecular structure, indicating an error in interpreting or reasoning about molecular structures.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly match the IUPAC name to the correct molecular structure, indicating an error in interpreting or reasoning about molecular structures.""
+}"
+GPT-4.1,mmjee,9,C,A,molecular_structure_reasoning,1.0,"The model failed to correctly analyze the stereochemistry and relationships (identical, enantiomer, diastereomer) between the Fischer projections and D-erythrose.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly analyze the stereochemistry and relationships (identical, enantiomer, diastereomer) between the Fischer projections and D-erythrose.""
+}"
+GPT-4.1,mmjee,13,ABC,BD,chemistry_concept_error,1.0,"The model failed to correctly apply the concepts of paramagnetism and diamagnetism to the given compounds, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concepts of paramagnetism and diamagnetism to the given compounds, leading to incorrect answer selection.""
+}"
+GPT-4.1,mmjee,14,A,AB,distractor_confusion,1.0,"The model selected both A and B, but only A is correct, indicating confusion between similar distractor options.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected both A and B, but only A is correct, indicating confusion between similar distractor options.""
+}"
+GPT-4.1,mmjee,15,CD,ABC,chemistry_concept_error,1.0,"The model selected incorrect answer options due to misunderstanding of basicity trends, resonance, and steric effects in substituted anilines, indicating a conceptual error in chemistry.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected incorrect answer options due to misunderstanding of basicity trends, resonance, and steric effects in substituted anilines, indicating a conceptual error in chemistry.""
+}"
+GPT-4.1,mmjee,16,BC,BD,distractor_confusion,1.0,"The model selected option D instead of C, likely due to confusion between similar-looking molecular structures or distractor answer choices.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected option D instead of C, likely due to confusion between similar-looking molecular structures or distractor answer choices.""
+}"
+GPT-4.1,mmjee,17,B,A,chemistry_concept_error,1.0,"The model failed to apply the correct chemical reasoning for the reaction conditions (Birch reduction), leading to an incorrect product selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemical reasoning for the reaction conditions (Birch reduction), leading to an incorrect product selection.""
+}"
+GPT-4.1,mmjee,19,B,A,chemistry_concept_error,0.95,"The model selected the packing fraction for a different structure (0.74, typical of FCC/HCP), rather than the correct value for the depicted structure (0.63, typical of simple cubic).","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected the packing fraction for a different structure (0.74, typical of FCC/HCP), rather than the correct value for the depicted structure (0.63, typical of simple cubic).""
+}"
+GPT-4.1,mmjee,20,CD,BD,chemistry_concept_error,1.0,"The model failed to correctly identify the enantiomer(s) of D-glucose that would yield the product with the opposite optical rotation, indicating a misunderstanding of stereochemistry and optical activity in sugars.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the enantiomer(s) of D-glucose that would yield the product with the opposite optical rotation, indicating a misunderstanding of stereochemistry and optical activity in sugars.""
+}"
+GPT-4.1,mmjee,21,AD,CD,chemistry_concept_error,1.0,"The model failed to correctly apply the chemistry concepts related to the Carius test and the reaction mechanism involving PhSNa, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the chemistry concepts related to the Carius test and the reaction mechanism involving PhSNa, leading to incorrect answer selection.""
+}"
+GPT-4.1,mmjee,22,ABD,AD,chemistry_concept_error,0.95,"The model failed to select option B, indicating a misunderstanding of the thermodynamic process and its graphical representation.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to select option B, indicating a misunderstanding of the thermodynamic process and its graphical representation.""
+}"
+GPT-4.1,mmjee,24,D,B,chemistry_concept_error,1.0,The model failed to correctly apply the concept of bond dissociation energies and reaction enthalpy calculations to identify the correct exothermic reaction statement.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of bond dissociation energies and reaction enthalpy calculations to identify the correct exothermic reaction statement.""
+}"
+GPT-4.1,mmjee,26,CD,BD,chemistry_concept_error,0.95,"The model failed to correctly identify the chemical transformations and reagents involved in the reaction sequence, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the chemical transformations and reagents involved in the reaction sequence, leading to incorrect answer selection.""
+}"
+GPT-4.1,mmjee,27,BCD,AB,chemistry_concept_error,0.95,"The model failed to correctly apply organic reaction mechanisms and properties, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply organic reaction mechanisms and properties, leading to incorrect answer selection.""
+}"
+GPT-4.1,mmjee,28,ABC,BC,distractor_confusion,1.0,"The model selected BC instead of the correct ABC, indicating confusion between correct and distractor options rather than a chemistry concept or reasoning error.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected BC instead of the correct ABC, indicating confusion between correct and distractor options rather than a chemistry concept or reasoning error.""
+}"
+GPT-4.1,mmjee,29,C,B,chemistry_concept_error,1.0,"The model failed to apply the correct chemical reasoning about the reaction of D-glucose with NaOH, which involves understanding the Lobry de Bruyn–Alberda van Ekenstein transformation and the resulting mixture of monosaccharides.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemical reasoning about the reaction of D-glucose with NaOH, which involves understanding the Lobry de Bruyn–Alberda van Ekenstein transformation and the resulting mixture of monosaccharides.""
+}"
+GPT-4.1,mmjee,30,AC,CD,chemistry_concept_error,1.0,"The model selected options CD instead of the correct AC, indicating a misunderstanding of the chemical transformations and properties involved in the reaction sequence.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected options CD instead of the correct AC, indicating a misunderstanding of the chemical transformations and properties involved in the reaction sequence.""
+}"
+GPT-4.1,mmjee,31,B,BC,distractor_confusion,1.0,"The model selected both B and C, but only B is correct, indicating confusion between similar distractor options rather than a fundamental chemistry or reasoning error.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected both B and C, but only B is correct, indicating confusion between similar distractor options rather than a fundamental chemistry or reasoning error.""
+}"
+GPT-4.1,mmjee,33,B,A,chemistry_concept_error,1.0,"The model failed to correctly apply organic reaction mechanisms and product identification, leading to an incorrect answer.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply organic reaction mechanisms and product identification, leading to an incorrect answer.""
+}"
+GPT-4.1,mmjee,35,CD,BD,chemistry_concept_error,1.0,"The model failed to correctly identify the chemical nature and reactivity of the products, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the chemical nature and reactivity of the products, leading to incorrect answer selection.""
+}"
+GPT-4.1,mmjee,36,B,A,molecular_structure_reasoning,1.0,"The model failed to correctly identify the structure of aspartame from the given molecular diagrams, indicating an error in reasoning about molecular connectivity and ester/peptide formation.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the structure of aspartame from the given molecular diagrams, indicating an error in reasoning about molecular connectivity and ester/peptide formation.""
+}"
+GPT-4.1,mmjee,37,ABD,BC,chemistry_concept_error,1.0,"The model failed to identify the correct chemical transformations and relationships between the compounds, leading to incorrect answer selection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the correct chemical transformations and relationships between the compounds, leading to incorrect answer selection.""
+}"
+GPT-4.1,mmjee,38,D,A,chemistry_concept_error,1.0,The model failed to correctly apply the chemical reaction sequence and predict the correct major product.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the chemical reaction sequence and predict the correct major product.""
+}"
+GPT-4.1,mmjee,39,CD,AD,chemistry_concept_error,1.0,"The model failed to correctly identify the sequence of reagents needed for the specific functional group transformations, indicating a misunderstanding of the underlying organic chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the sequence of reagents needed for the specific functional group transformations, indicating a misunderstanding of the underlying organic chemistry concepts.""
+}"
+GPT-4.1,mmjee,41,B,BCD,chemistry_concept_error,1.0,"The model incorrectly selected options C and D, which require understanding of SN2 reactivity and pKa trends for leaving groups, indicating a misunderstanding of core chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly selected options C and D, which require understanding of SN2 reactivity and pKa trends for leaving groups, indicating a misunderstanding of core chemistry concepts.""
+}"
+GPT-4.1,mmjee,42,D,C,chemistry_concept_error,1.0,"The model failed to correctly identify which product has the highest number of unsaturated carbon atoms, indicating a misunderstanding of the underlying organic reaction mechanisms and concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which product has the highest number of unsaturated carbon atoms, indicating a misunderstanding of the underlying organic reaction mechanisms and concepts.""
+}"
+GPT-4.1,mmjee,43,C,B,chemistry_concept_error,0.95,"The model failed to correctly identify the reaction sequence that produces a dicarboxylic acid, indicating a misunderstanding of organic reaction mechanisms and concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly identify the reaction sequence that produces a dicarboxylic acid, indicating a misunderstanding of organic reaction mechanisms and concepts.""
+}"
+GPT-4.1,mmjee,44,AC,BD,chemistry_concept_error,1.0,"The model failed to correctly identify the chemical transformations and the nature of the products, leading to incorrect answer choices.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the chemical transformations and the nature of the products, leading to incorrect answer choices.""
+}"

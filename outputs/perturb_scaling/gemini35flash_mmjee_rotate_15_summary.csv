@@ -1,0 +1,2 @@
+model,model_id,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_errors,num_unknown,benchmark_time_sec,avg_latency_sec
+Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,rotate,15,rotate_15,46,2,0.043478260869565216,4.3478260869565215,0,0,276.9333269484341,4.515277480949527

@@ -1,0 +1,243 @@
+import argparse
+import base64
+import csv
+import os
+import re
+import tempfile
+import time
+from pathlib import Path
+
+from openai import OpenAI
+
+from perturb_scaling_utils import (
+    load_dataset_rows,
+    make_prompt,
+    parse_prediction,
+    perturb_image,
+    severity_tag,
+)
+
+OPENROUTER_MODEL = "qwen/qwen2.5-vl-72b-instruct"
+MODEL_LABEL = "Qwen2.5-VL-72B-Instruct"
+MODEL_SHORT = "qwen25vl72b"
+
+client = OpenAI(
+    base_url="https://openrouter.ai/api/v1",
+    api_key=os.environ["OPENROUTER_API_KEY"],
+)
+
+PERTURB_CHOICES = [
+    "clean",
+    "blur",
+    "rotate",
+    "contrast",
+    "crop",
+]
+
+
+def pil_to_data_url(image):
+    image = image.convert("RGB")
+    with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
+        image.save(tmp.name)
+        data = Path(tmp.name).read_bytes()
+    return "data:image/png;base64," + base64.b64encode(data).decode()
+
+
+def query_qwen(prompt, image):
+    data_url = pil_to_data_url(image)
+
+    resp = client.chat.completions.create(
+        model=OPENROUTER_MODEL,
+        messages=[
+            {
+                "role": "user",
+                "content": [
+                    {"type": "text", "text": prompt},
+                    {"type": "image_url", "image_url": {"url": data_url}},
+                ],
+            }
+        ],
+        temperature=0,
+        max_tokens=16,
+    )
+
+    return resp.choices[0].message.content.strip()
+
+def extract_answer_only(raw, valid_letters, qtype=None):
+    text = str(raw).strip().upper()
+
+    if text.startswith("ERROR:"):
+        return "ERROR"
+
+    patterns = [
+        r"FINAL_ANSWER\s*[:\-]\s*([A-J]+)",
+        r"FINAL ANSWER\s*[:\-]\s*([A-J]+)",
+        r"ANSWER\s*[:\-]\s*([A-J]+)",
+        r"OPTION\s*[:\-]?\s*([A-J])",
+    ]
+
+    for pat in patterns:
+        m = re.search(pat, text)
+        if m:
+            ans = m.group(1)
+            letters = [ch for ch in ans if ch in valid_letters]
+            if letters:
+                if qtype == "MCQ-Multiple":
+                    return "".join(sorted(set(letters)))
+                return letters[0]
+
+    compact = re.sub(r"[^A-J]", "", text)
+    letters = [ch for ch in compact if ch in valid_letters]
+
+    if letters and len(compact) <= 5:
+        if qtype == "MCQ-Multiple":
+            return "".join(sorted(set(letters)))
+        return letters[0]
+
+    return "UNKNOWN"
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dataset", required=True, choices=["scienceqa", "mathvista", "mmjee"])
+    parser.add_argument("--perturb_type", required=True, choices=PERTURB_CHOICES)
+    parser.add_argument("--severity", required=True)
+    parser.add_argument("--max_samples", type=int, default=-1)
+    parser.add_argument(
+        "--out_dir",
+        default="/scratch/sr7849/vlm_chem_eval/outputs/perturb_scaling",
+    )
+    args = parser.parse_args()
+
+    tag = severity_tag(args.perturb_type, args.severity)
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    out_csv = out_dir / f"{MODEL_SHORT}_{args.dataset}_{tag}.csv"
+    summary_csv = out_dir / f"{MODEL_SHORT}_{args.dataset}_{tag}_summary.csv"
+
+    print(f"Loading dataset: {args.dataset}")
+    rows_data = load_dataset_rows(args.dataset)
+
+    if args.max_samples > 0:
+        rows_data = rows_data[:args.max_samples]
+
+    rows = []
+    correct = 0
+    total = 0
+    start_all = time.perf_counter()
+
+    for idx, sample in enumerate(rows_data):
+        img = perturb_image(sample["image"], args.perturb_type, args.severity)
+
+        prompt = make_prompt(
+            args.dataset,
+            sample["question"],
+            sample["choices"],
+            sample.get("question_type"),
+        )
+        prompt += """
+
+            You must respond in exactly this format:
+            FINAL_ANSWER: X
+
+            Rules:
+            - Use only valid option letters from the question.
+            - For single-answer questions, return exactly one capital letter.
+            - For multiple-answer questions, return only concatenated capital letters, e.g., AC or BCD.
+            - Do not explain.
+            - Do not include option text.
+            """
+        start = time.perf_counter()
+
+        try:
+            raw = query_qwen(prompt, img)
+        except Exception as e:
+            raw = f"ERROR: {e}"
+
+        latency = time.perf_counter() - start
+
+        answer_text = extract_answer_only(
+            raw,
+            sample["valid_letters"],
+            sample.get("question_type"),
+        )
+
+        if answer_text in ["ERROR", "UNKNOWN"]:
+            pred = answer_text
+        else:
+            pred = parse_prediction(
+                args.dataset,
+                answer_text,
+                sample["valid_letters"],
+                sample.get("question_type"),
+            )
+
+        ok = pred == sample["ground_truth"]
+
+        correct += int(ok)
+        total += 1
+
+        rows.append({
+            "idx": idx,
+            "model": MODEL_LABEL,
+            "model_id": OPENROUTER_MODEL,
+            "dataset": args.dataset,
+            "perturb_type": args.perturb_type,
+            "severity": args.severity,
+            "perturbation": tag,
+            "ground_truth": sample["ground_truth"],
+            "prediction": pred,
+            "answer_text": answer_text,
+            "correct": ok,
+            "latency_sec": latency,
+            "raw_output": raw,
+            "question_type": sample.get("question_type", ""),
+            "metadata": sample.get("metadata", ""),
+        })
+
+        print(
+            f"[{idx+1}/{len(rows_data)}] {args.dataset} {tag} "
+            f"pred={pred} gt={sample['ground_truth']} correct={ok}"
+        )
+
+    benchmark_time = time.perf_counter() - start_all
+
+    if not rows:
+        raise RuntimeError("No rows evaluated.")
+
+    with open(out_csv, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        writer.writeheader()
+        writer.writerows(rows)
+
+    with open(summary_csv, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=[
+            "model", "model_id", "dataset", "perturb_type", "severity", "perturbation",
+            "num_questions", "correct", "accuracy", "accuracy_percent",
+            "benchmark_time_sec", "avg_latency_sec",
+        ])
+        writer.writeheader()
+        writer.writerow({
+            "model": MODEL_LABEL,
+            "model_id": OPENROUTER_MODEL,
+            "dataset": args.dataset,
+            "perturb_type": args.perturb_type,
+            "severity": args.severity,
+            "perturbation": tag,
+            "num_questions": total,
+            "correct": correct,
+            "accuracy": correct / total if total else 0,
+            "accuracy_percent": correct / total * 100 if total else 0,
+            "benchmark_time_sec": benchmark_time,
+            "avg_latency_sec": sum(r["latency_sec"] for r in rows) / len(rows),
+        })
+
+    print("=" * 80)
+    print(f"Saved: {out_csv}")
+    print(f"Saved summary: {summary_csv}")
+    print(f"Accuracy: {correct}/{total} = {correct/total if total else 0:.4f}")
+    print("=" * 80)
+
+
+if __name__ == "__main__":
+    main()

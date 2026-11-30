@@ -1,0 +1,21 @@
+model,dataset,clean_acc,mean_corrupted_acc,mean_RCI,max_RCI,mean_T_RCI,max_T_RCI,worst_direction,worst_direction_T_RCI,mean_corrupted_entropy
+ChemVLM-8B,MMJEE-Chemistry-MCQ,15.217,18.75,0.25,0.361,0.395,0.68,righttoleft,0.479,0.8
+Claude Opus 4.7,MMJEE-Chemistry-MCQ,0.0,0.815,0.298,0.3,0.324,0.561,righttoleft,0.349,0.668
+GPT-4.1,MMJEE-Chemistry-MCQ,21.739,20.788,0.312,0.541,0.501,0.707,bottomup,0.564,0.916
+Gemini 3.5 Flash,MMJEE-Chemistry-MCQ,6.522,6.386,0.339,0.52,0.424,0.77,lefttoright,0.725,0.253
+InternVL2.5-8B,MMJEE-Chemistry-MCQ,21.739,23.188,0.263,0.311,0.311,0.366,lefttoright,0.316,0.755
+LLaVA-NeXT-Mistral-7B,MMJEE-Chemistry-MCQ,10.87,12.228,0.272,0.414,0.323,0.67,righttoleft,0.386,0.757
+Qwen2.5-VL-72B-Instruct,MMJEE-Chemistry-MCQ,13.043,17.799,0.254,0.384,0.342,0.563,topdown,0.387,0.928
+Claude Opus 4.7,MathVista-MCQ,13.148,14.109,0.262,0.323,,,,,0.562
+GPT-4.1,MathVista-MCQ,60.185,58.16,0.149,0.184,,,,,0.694
+Gemini 3.5 Flash,MathVista-MCQ,32.0,34.5,0.199,0.254,0.32,0.47,lefttoright,0.342,0.275
+InternVL2.5-8B,MathVista-MCQ,71.852,69.352,0.12,0.195,,,,,0.774
+LLaVA-NeXT-Mistral-7B,MathVista-MCQ,32.407,32.407,0.203,0.203,0.249,0.31,lefttoright,0.256,0.525
+Qwen2.5-VL-72B-Instruct,MathVista-MCQ,69.63,68.623,0.108,0.173,0.211,0.305,lefttoright,0.218,0.745
+ChemVLM-8B,ScienceQA-Chemistry,77.66,73.737,0.114,0.22,0.269,0.504,topdown,0.294,0.963
+Claude Opus 4.7,ScienceQA-Chemistry,58.511,43.551,0.348,0.522,0.246,0.384,lefttoright,0.282,0.634
+GPT-4.1,ScienceQA-Chemistry,85.106,80.253,0.1,0.284,0.242,0.402,righttoleft,0.306,0.973
+Gemini 3.5 Flash,ScienceQA-Chemistry,58.0,53.5,0.195,0.307,0.427,0.745,righttoleft,0.526,0.637
+InternVL2.5-8B,ScienceQA-Chemistry,85.106,84.043,0.065,0.128,0.373,0.55,righttoleft,0.473,0.961
+LLaVA-NeXT-Mistral-7B,ScienceQA-Chemistry,39.362,39.362,0.182,0.182,0.259,0.356,righttoleft,0.276,0.0
+Qwen2.5-VL-72B-Instruct,ScienceQA-Chemistry,87.234,84.176,0.073,0.12,0.227,0.412,righttoleft,0.269,0.959

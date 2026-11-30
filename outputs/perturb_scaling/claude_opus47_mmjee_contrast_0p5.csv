@@ -1,0 +1,128 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,question_type,metadata
+0,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,C,I,I,False,6.549329417990521,"To solve this problem, I need to understand how molar conductivity (Λm) changes with concentration (c) for a surfactant like sodium",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,I,I,False,6.83718364383094,"To determine the correct order of acid strength, I need to analyze the electron-withdrawing or electron-donating effects on each carboxylic acid.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,UNKNOWN,UNKNOWN,False,5.72020999295637,"Looking at this reaction sequence:
+
+1. Starting with C₆H₁₀O (likely cyclohexanone)
+2.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AC,A,A,False,6.376811439869925,"Looking at each reaction:
+
+(A) H₃C-CH₂-CH₂-COONa with NaOH,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AB,A,A,False,5.863977989181876,"Looking at each reaction:
+
+(A) 1,2-dibromobutane undergoes:
+- Dehydrohalogenation with",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,UNKNOWN,UNKNOWN,False,8.934766040183604,"Looking at this reaction sequence:
+
+1. Starting material: 4-methoxyphenylpropargyl aldehyde
+2. First set",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,I,I,False,5.562668143073097,"Looking at the Maxwell-Boltzmann distribution curve shown in the image, I need to find the ratio of the most probable speed, average speed, an",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,C,I,I,False,6.475060780066997,"I need to analyze the Newman projections P, Q, R, and S to determine which ones represent identical molecules.
+
+Let me convert each Newman projection to",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,D,I,I,False,5.84769418113865,"I need to analyze the IUPAC name ""3-ethynyl-2-hydroxy-4-methylhex-3-en-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,C,D,D,False,7.2804803878534585,"Looking at the Fischer projection of D-erythrose and comparing it with structures P, Q, R, and S:
+
+D-erythrose has",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,ABC,I,I,False,5.462308655958623,"Looking at the compounds:
+- I: Triphenylmethane (Ph₃CH)
+- II: Toluene (Ph",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,BD,AI,AI,False,6.78751967404969,"I need to analyze this reaction scheme step by step.
+
+Starting material P is a substituted indane with two isopropyl groups. The first reaction",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AC,UNKNOWN,UNKNOWN,False,6.894721462856978,"Looking at the cubic unit cell structure:
+
+- M (cation - black dots) are at corners (8 × 1/8 =",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,ABC,AI,AI,False,7.611798472004011,"Looking at this problem, I need to determine which compounds would cause upward or downward deflection in a magnetic field.
+
+Key principles:
+-",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,A,UNKNOWN,UNKNOWN,False,5.744698066962883,"Looking at the reaction, this is an SN2 reaction between tertiary butyl bromide (P) and NaOH to form tertiary",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,I,I,False,6.345074235927314,"Looking at the four compounds:
+- I: Aniline (NH₂ on benzene)
+- II: N,N-dim",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,BC,I,I,False,5.7627389170229435,"Looking at this problem, I need to work backwards from the final product (cyclohexylpropane) to determine the structures of P, R,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,A,A,False,6.434567373013124,"Looking at this reaction, we have a molecule with two terminal alkynes being treated with NaNH₂ (sodium amide) in liquid NH",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,I,I,False,6.690251467982307,"To find the most stable conformation of meso-butane-2,3-diol, I need to consider:
+
+1. The meso",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,I,I,False,6.054386990843341,"Looking at the image, I can see a face-centered cubic (FCC) structure where:
+- Y anions (larger spheres) are at",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,ADI,ADI,False,6.212415431858972,"I need to analyze which compounds will give a product with [α]D = -52.7° when reacted with HNO3.
+
+When",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AD,AI,AI,False,6.433266572188586,I need to determine which compound Q reacts with Ph₃SNa to give a product that shows a positive Carius test (test for halo,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,ABD,I,I,False,6.262051566969603,"Looking at this problem, I need to analyze two processes:
+1. Reversible isothermal expansion from state I to state II
+2.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,A,I,I,False,7.833783047040924,"Looking at this problem, I need to match C-H bonds with their Bond Dissociation Energies (BDE).
+
+From the paragraph,",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,D,I,I,False,7.274340200936422,"Looking at this free radical halogenation reaction of methane with chlorine, I need to analyze each step.
+
+The reaction mechanism involves:
+1.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AB,I,I,False,5.692848682170734,"I need to analyze each reaction sequence to determine which would lead to o-xylene (1,2-dimethylbenzene) as the major",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,UNKNOWN,UNKNOWN,False,6.203592916019261,"Looking at this reaction sequence:
+
+Starting with PhCH₃ (toluene):
+- Br₂/light gives benzylic",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,BCD,UNKNOWN,UNKNOWN,False,6.824946759967133,"Looking at this reaction sequence:
+
+1. Propanoic acid (H₃C-CH₂-COOH) undergoes Hell-",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,ABC,I,I,False,7.001351080834866,"Looking at this reaction sequence, I need to trace through the transformations starting from p-nitrotoluene.
+
+Starting material: p-nitrotolu",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,C,D,D,False,6.183443729998544,"Looking at this question about the treatment of D-glucose with aqueous NaOH, I need to identify which mixture of monosaccharides results",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AC,UNKNOWN,UNKNOWN,False,6.637913411017507,"Looking at this reaction sequence:
+
+1. Benzene + succinic anhydride with AlCl₃ → P (Friedel",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,UNKNOWN,UNKNOWN,False,6.727195717860013,"Looking at this reaction scheme:
+
+Starting with styrene (C6H5-CH=CH2):
+
+**Step 1**: Hydroboration",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,C,I,I,False,11.549219849985093,"To find the correct molecular orbital diagram for F₂, I need to consider:
+
+1. F₂ has 18 electrons total (9",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,UNKNOWN,UNKNOWN,False,7.0021519551519305,"Looking at the starting material (isopropyl chloride) and the reaction sequences:
+
+**Product P:**
+- Grignard reagent formation",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,A,UNKNOWN,UNKNOWN,False,7.431926169898361,"Looking at the given conditions:
+- Disaccharide X cannot be oxidized by bromine water (non-reducing sugar)
+- Aci",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,I,I,False,6.177163585089147,"I need to analyze each reaction to determine the products P, Q, R, and S.
+
+**Reaction 1 (Product P):**",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,A,A,False,5.993783429963514,"Looking at the question, aspartame is described as a dipeptide aspartyl phenylalanine methyl ester.
+
+This means:",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,ABD,I,I,False,5.916611921042204,"I need to analyze the reaction sequence step by step.
+
+1. Isopropylbenzene (cumene) + O₂ followe",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,D,UNKNOWN,UNKNOWN,False,6.769293508026749,"Looking at this reaction sequence:
+
+1. L-Glucose is first treated with HI and heat (Δ), followed by Cr₂",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,CD,I,I,False,6.196469757007435,"Looking at the conversion from P to Q, I need to analyze the transformations:
+
+1. The anhydride group needs to be converted to two hydrox",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,I,I,False,5.665152221918106,"To determine the most acidic hydrogen, I need to consider the stability of the conjugate base formed after deprotonation.
+
+(A) The H",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,B,UNKNOWN,UNKNOWN,False,5.652563847834244,"Looking at the reaction sequence:
+
+1. Cyclohexene + HBr → P (cyclohexyl bromide)
+2. P",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,D,I,I,False,6.178019248880446,"I need to analyze each reaction sequence to determine the products P, Q, R, and S, then identify which has the highest number of unsaturated carbon",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,C,A,A,False,6.370268119964749,"Looking at each reaction sequence to determine which produces a dicarboxylic acid:
+
+(A) HO-CH2-CH2-Cl",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,AC,UNKNOWN,UNKNOWN,False,6.376421666936949,"Looking at this reaction sequence:
+
+1. Starting with tetralin (tetrahydronaphthalene)
+2. KMnO",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,anthropic/claude-opus-4,anthropic/claude-opus-4,mmjee,contrast,0.5,contrast_0p5,BC,A,A,False,6.493268782971427,"Looking at the reaction sequence:
+
+1. Starting compound: A lactone with a phenyl group at the 4-position
+2. LiAl",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

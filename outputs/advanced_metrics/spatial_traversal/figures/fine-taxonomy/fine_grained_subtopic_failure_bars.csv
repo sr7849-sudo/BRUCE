@@ -1,0 +1,22 @@
+failure_major,failure_subtype,failure_label,count,percent
+OCR,option_label_parsing,Option label,2777,10.62600443866228
+OCR,chemical_symbol_parsing,Chemical symbol,68,0.26019744394275657
+OCR,numeric_subscript_parsing,Numeric/subscript,71,0.27167674294023114
+OCR,diagram_text_reading,Diagram text,340,1.3009872197137828
+Spatial / Structural,geometric_relation,Geometric relation,1707,6.531721129563022
+Spatial / Structural,orientation_rotation,Orientation/rotation,45,0.1721894849621183
+Spatial / Structural,positional_grounding,Positional grounding,57,0.21810668095201652
+Spatial / Structural,missing_cropped_context,Missing/cropped context,2904,11.111961429555368
+Spatial / Structural,molecule_bond_interpretation,Molecule/bond,1443,5.521542817785261
+Spatial / Structural,stereochemistry,Stereochemistry,57,0.21810668095201652
+Symbolic Reasoning,arithmetic_numeric_reasoning,Arithmetic/numeric,975,3.73077217417923
+Symbolic Reasoning,equation_formula_reasoning,Equation/formula,404,1.5458789316599066
+Symbolic Reasoning,logical_inference,Logical inference,475,1.8175556746001378
+Symbolic Reasoning,multistep_chain_failure,Multi-step chain,6270,23.991734904721817
+Symbolic Reasoning,reaction_mechanism,Reaction mechanism,1104,4.224382031070636
+Symbolic Reasoning,compound_property_reasoning,Compound/property,97,0.3711640009183439
+Contextual / Semantic,concept_misinterpretation,Concept misinterpretation,0,0.0
+Contextual / Semantic,contextual_misreading,Contextual misreading,0,0.0
+Contextual / Semantic,scientific_knowledge_confusion,Knowledge confusion,0,0.0
+Contextual / Semantic,answer_semantics_mismatch,Answer semantics,0,0.0
+Other,other,Other,7340,28.086018213821077

@@ -1,0 +1,221 @@
+model,dataset,idx,ground_truth,prediction,failure_type,confidence,brief_reason,raw_output
+LLaVA-NeXT-Mistral-7B,mmjee,0,C,A,chemistry_concept_error,1.0,The model failed to apply the correct chemistry concept regarding the change in molar conductivity at the critical micelle concentration.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemistry concept regarding the change in molar conductivity at the critical micelle concentration.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,1,B,A,chemistry_concept_error,1.0,The model failed to correctly apply the concepts of acid strength and the effects of substituents on carboxylic acids.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concepts of acid strength and the effects of substituents on carboxylic acids.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,2,CD,ABCD,chemistry_concept_error,0.95,"The model selected all options (ABCD) instead of only the correct ones (CD), indicating a misunderstanding of the underlying organic reaction mechanisms and product identification.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (CD), indicating a misunderstanding of the underlying organic reaction mechanisms and product identification.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,3,AC,ABCD,chemistry_concept_error,0.95,"The model selected all options (ABCD) instead of only the correct ones (AC), indicating a misunderstanding of which reactions actually produce propane as a major product.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (AC), indicating a misunderstanding of which reactions actually produce propane as a major product.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,4,AB,ABCD,chemistry_concept_error,0.95,"The model incorrectly selected all options (ABCD) instead of only the correct aromatic-forming reactions (AB), indicating a misunderstanding of which reactions yield aromatic products.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly selected all options (ABCD) instead of only the correct aromatic-forming reactions (AB), indicating a misunderstanding of which reactions yield aromatic products.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,5,CD,ABCD,distractor_confusion,1.0,"The model selected all options (ABCD) instead of only the correct ones (CD), indicating confusion among similar distractor options rather than a conceptual or reasoning error.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (CD), indicating confusion among similar distractor options rather than a conceptual or reasoning error.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,6,B,A,chemistry_concept_error,1.0,The model failed to correctly apply the concept of molecular speed distributions and their characteristic speed ratios.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of molecular speed distributions and their characteristic speed ratios.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,7,C,A,molecular_structure_reasoning,1.0,"The model failed to correctly identify which Newman projections represent identical molecules, indicating an error in reasoning about molecular structures.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which Newman projections represent identical molecules, indicating an error in reasoning about molecular structures.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,8,D,A,molecular_structure_reasoning,1.0,"The model failed to correctly match the IUPAC name to the correct molecular structure, indicating an error in interpreting or reasoning about molecular structures.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly match the IUPAC name to the correct molecular structure, indicating an error in interpreting or reasoning about molecular structures.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,9,C,A,molecular_structure_reasoning,1.0,"The model failed to correctly analyze the stereochemistry and relationships (identical, enantiomer, diastereomer) between the Fischer projections and D-erythrose.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly analyze the stereochemistry and relationships (identical, enantiomer, diastereomer) between the Fischer projections and D-erythrose.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,10,ABC,ABCD,chemistry_concept_error,1.0,"The model incorrectly selected option D, which is a chemistry concept error regarding the acidity order of the compounds.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly selected option D, which is a chemistry concept error regarding the acidity order of the compounds.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,11,BD,ABCD,chemistry_concept_error,0.95,"The model selected all options (ABCD) instead of only the correct ones (BD), indicating a misunderstanding of the chemical transformations and product identification.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (BD), indicating a misunderstanding of the chemical transformations and product identification.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,12,AC,ABCD,chemistry_concept_error,1.0,"The model selected all options (ABCD) instead of only the correct ones (AC), indicating a misunderstanding of the underlying chemistry concepts related to unit cell structure and ionic radii.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (AC), indicating a misunderstanding of the underlying chemistry concepts related to unit cell structure and ionic radii.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,13,ABC,ABCD,chemistry_concept_error,1.0,"The model incorrectly included option D, which is a chemistry concept error regarding the magnetic properties of benzene (C6H6), which is not paramagnetic or diamagnetic enough to cause downward deflection.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly included option D, which is a chemistry concept error regarding the magnetic properties of benzene (C6H6), which is not paramagnetic or diamagnetic enough to cause downward deflection.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,14,A,ABCD,chemistry_concept_error,1.0,"The model selected all options instead of only A, indicating a misunderstanding of the reaction order and its graphical representations.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options instead of only A, indicating a misunderstanding of the reaction order and its graphical representations.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,15,CD,ABCD,chemistry_concept_error,1.0,"The model selected all options (ABCD) instead of only the correct ones (CD), indicating a misunderstanding of the underlying chemistry concepts such as basicity order, resonance, and steric effects.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (CD), indicating a misunderstanding of the underlying chemistry concepts such as basicity order, resonance, and steric effects.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,16,BC,ABCD,chemistry_concept_error,1.0,"The model selected all options (ABCD) instead of only the correct ones (BC), indicating a misunderstanding of the chemical transformations and concepts involved.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (BC), indicating a misunderstanding of the chemical transformations and concepts involved.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,17,B,A,chemistry_concept_error,1.0,The model failed to correctly apply the chemical reaction mechanism (Birch reduction) to predict the correct product structure.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the chemical reaction mechanism (Birch reduction) to predict the correct product structure.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,18,B,A,molecular_structure_reasoning,1.0,"The model failed to correctly identify the most stable conformation based on steric interactions in the Newman projections of meso-butane-2,3-diol.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the most stable conformation based on steric interactions in the Newman projections of meso-butane-2,3-diol.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,19,B,A,chemistry_concept_error,1.0,"The model failed to correctly apply the concept of packing fraction for the given crystal structure, selecting the value for a different structure.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of packing fraction for the given crystal structure, selecting the value for a different structure.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,20,CD,ABCD,chemistry_concept_error,1.0,"The model failed to correctly identify which stereoisomers of glucose would yield the specified optical rotation after oxidation, indicating a misunderstanding of stereochemistry and optical activity in sugars.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which stereoisomers of glucose would yield the specified optical rotation after oxidation, indicating a misunderstanding of stereochemistry and optical activity in sugars.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,21,AD,ABCD,chemistry_concept_error,1.0,"The model selected all options (ABCD) instead of only the correct ones (AD), indicating a misunderstanding of the underlying chemistry concepts required to identify which compounds would yield a positive Carius test for sulfur.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (AD), indicating a misunderstanding of the underlying chemistry concepts required to identify which compounds would yield a positive Carius test for sulfur.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,22,ABD,ABCD,chemistry_concept_error,0.95,"The model incorrectly included option C, which shows an incorrect relationship between enthalpy and entropy for the described thermodynamic processes, indicating a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly included option C, which shows an incorrect relationship between enthalpy and entropy for the described thermodynamic processes, indicating a misunderstanding of the underlying chemistry concepts.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,24,D,A,chemistry_concept_error,1.0,The model failed to correctly apply the concept of bond dissociation energies and reaction enthalpy calculations to identify the correct statement about the reaction.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the concept of bond dissociation energies and reaction enthalpy calculations to identify the correct statement about the reaction.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,25,AB,ABCD,distractor_confusion,1.0,"The model selected all options (ABCD) instead of only the correct ones (AB), indicating confusion caused by distractor answer choices.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (AB), indicating confusion caused by distractor answer choices.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,26,CD,ABCD,distractor_confusion,1.0,"The model selected all options (ABCD) instead of only the correct ones (CD), indicating confusion caused by plausible distractors.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (CD), indicating confusion caused by plausible distractors.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,27,BCD,ABCD,chemistry_concept_error,0.95,"The model incorrectly selected option A, which is not correct based on the chemical transformations and reactivity involved. This indicates a misunderstanding of the underlying chemistry concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model incorrectly selected option A, which is not correct based on the chemical transformations and reactivity involved. This indicates a misunderstanding of the underlying chemistry concepts.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,28,ABC,ABCD,distractor_confusion,1.0,"The model selected an extra distractor option (D) that is incorrect, indicating confusion between similar answer choices.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected an extra distractor option (D) that is incorrect, indicating confusion between similar answer choices.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,29,C,A,chemistry_concept_error,1.0,"The model failed to apply the correct chemical reasoning about the reaction of D-glucose with NaOH, which involves the Lobry de Bruyn–Alberda van Ekenstein transformation, leading to a mixture of glucose, fructose, and mannose.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to apply the correct chemical reasoning about the reaction of D-glucose with NaOH, which involves the Lobry de Bruyn–Alberda van Ekenstein transformation, leading to a mixture of glucose, fructose, and mannose.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,30,AC,ABCD,chemistry_concept_error,1.0,"The model selected all options (ABCD) instead of only the correct ones (AC), indicating a misunderstanding of the underlying chemical reactions and properties of the compounds involved.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (AC), indicating a misunderstanding of the underlying chemical reactions and properties of the compounds involved.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,31,B,ABCD,chemistry_concept_error,1.0,"The model selected all options instead of only the correct one, indicating a misunderstanding of the chemical reaction sequence and the correct identification of products.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options instead of only the correct one, indicating a misunderstanding of the chemical reaction sequence and the correct identification of products.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,32,C,A,chemistry_concept_error,1.0,"The model failed to identify the correct molecular orbital diagram for F2, which is a chemistry concept error.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the correct molecular orbital diagram for F2, which is a chemistry concept error.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,33,B,A,chemistry_concept_error,0.95,"The model failed to correctly apply organic reaction mechanisms and product identification, leading to an incorrect answer.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model failed to correctly apply organic reaction mechanisms and product identification, leading to an incorrect answer.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,35,CD,ABCD,chemistry_concept_error,0.95,"The model selected all options (ABCD) instead of only the correct ones (CD), indicating a misunderstanding of the underlying chemistry concepts and the specific reactions/products involved.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (CD), indicating a misunderstanding of the underlying chemistry concepts and the specific reactions/products involved.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,36,B,A,molecular_structure_reasoning,1.0,"The model failed to correctly identify the structure of aspartame from the given molecular diagrams, indicating an error in reasoning about molecular connectivity and ester/peptide formation.","{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify the structure of aspartame from the given molecular diagrams, indicating an error in reasoning about molecular connectivity and ester/peptide formation.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,37,ABD,ABCD,distractor_confusion,1.0,"The model incorrectly selected option C, which is a distractor, in addition to the correct answers ABD.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model incorrectly selected option C, which is a distractor, in addition to the correct answers ABD.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,38,D,A,chemistry_concept_error,1.0,The model failed to correctly apply the chemical reaction sequence and predict the correct chlorinated product from L-glucose.,"{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly apply the chemical reaction sequence and predict the correct chlorinated product from L-glucose.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,39,CD,ABCD,distractor_confusion,1.0,"The model selected all options (ABCD) instead of only the correct ones (CD), indicating confusion among similar distractor options.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (CD), indicating confusion among similar distractor options.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,40,B,A,molecular_structure_reasoning,1.0,The model failed to correctly analyze the acidity of the depicted hydrogens based on their molecular environments.,"{
+  ""failure_type"": ""molecular_structure_reasoning"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly analyze the acidity of the depicted hydrogens based on their molecular environments.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,41,B,ABCD,distractor_confusion,1.0,"The model selected all options (ABCD) instead of only the correct one (B), indicating confusion among distractor options rather than a conceptual or reasoning error.","{
+  ""failure_type"": ""distractor_confusion"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct one (B), indicating confusion among distractor options rather than a conceptual or reasoning error.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,42,D,A,chemistry_concept_error,1.0,"The model failed to correctly identify which product has the highest number of unsaturated carbon atoms, indicating a misunderstanding of the underlying organic reaction mechanisms and concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to correctly identify which product has the highest number of unsaturated carbon atoms, indicating a misunderstanding of the underlying organic reaction mechanisms and concepts.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,43,C,A,chemistry_concept_error,1.0,"The model failed to identify the correct reaction sequence that produces a dicarboxylic acid, indicating a misunderstanding of organic reaction mechanisms and concepts.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model failed to identify the correct reaction sequence that produces a dicarboxylic acid, indicating a misunderstanding of organic reaction mechanisms and concepts.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,44,AC,ABCD,chemistry_concept_error,1.0,"The model selected all options (ABCD), but only AC are correct, indicating a misunderstanding of the chemical transformations and properties of the compounds involved.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 1.0,
+  ""brief_reason"": ""The model selected all options (ABCD), but only AC are correct, indicating a misunderstanding of the chemical transformations and properties of the compounds involved.""
+}"
+LLaVA-NeXT-Mistral-7B,mmjee,45,BC,ABCD,chemistry_concept_error,0.95,"The model selected all options (ABCD) instead of only the correct ones (BC), indicating a misunderstanding of the chemical reactions and properties involved.","{
+  ""failure_type"": ""chemistry_concept_error"",
+  ""confidence"": 0.95,
+  ""brief_reason"": ""The model selected all options (ABCD) instead of only the correct ones (BC), indicating a misunderstanding of the chemical reactions and properties involved.""
+}"

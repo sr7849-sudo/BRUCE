@@ -1,0 +1,2 @@
+model,dataset,perturb_type,severity,perturbation,num_questions,correct,accuracy,accuracy_percent,num_reflections,benchmark_time_sec,avg_latency_sec
+GPT-4.1,mmjee,topdown,0.0,topdown_0p0,46,13,0.2826086956521739,28.26086956521739,33,251.2843647301197,3.037384928406581

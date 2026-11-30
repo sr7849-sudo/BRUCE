@@ -1,0 +1,57 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,C,UNKNOWN,UNKNOWN,False,4.691293908050284,REASONING: Below,REASONING: Below,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,A,A,False,3.2595051880925894,). $pK_a \,). $pK_a \,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,AI,AI,False,3.1899566468782723,"S$).
+Wait,","S$).
+Wait,",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AC,CD,CD,False,5.427464467007667,"$
+Product: Prop","$
+Product: Prop",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AB,CEHI,CEHI,False,2.6750116599723697,CH_3-C\equiv,CH_3-C\equiv,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,CH,CH,False,5.918511867057532,{CHO}$ (,{CHO}$ (,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,UNKNOWN,UNKNOWN,False,2.7243883279152215,REASONING: The given distribution,REASONING: The given distribution,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,C,E,E,False,4.407630948117003,REASONING,REASONING,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,D,E,E,False,2.6914837639778852,"""4-methyl""","""4-methyl""",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,C,A,A,False,2.952688690042123,"wait, let'","wait, let'",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,ABC,UNKNOWN,UNKNOWN,False,4.001404034905136,henylmethane. Its conjugate base,henylmethane. Its conjugate base,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,BD,UNKNOWN,UNKNOWN,False,3.169251005165279,REASONING: Friedel,REASONING: Friedel,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AC,UNKNOWN,UNKNOWN,False,3.2584775839932263,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,ABC,UNKNOWN,UNKNOWN,False,2.8204234100412577,REASONING: Diam,REASONING: Diam,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,A,CEI,CEI,False,3.1072703020181507,"kinetics:**
+  -","kinetics:**
+  -",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,UNKNOWN,UNKNOWN,False,5.992168904049322,"** (N,N-","** (N,N-",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,BC,UNKNOWN,UNKNOWN,False,4.929225564002991,REASONING: Compound $\mathbf,REASONING: Compound $\mathbf,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,E,E,False,2.822967982850969,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,UNKNOWN,UNKNOWN,False,3.613334947032854,REASONING: To find,REASONING: To find,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,UNKNOWN,UNKNOWN,False,3.111284777056426,REASONING: The,REASONING: The,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,CEH,CEH,False,3.086934417951852,$\text{COOH}$,$\text{COOH}$,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AD,UNKNOWN,UNKNOWN,False,2.863345065852627,REASONING: The reaction,REASONING: The reaction,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,ABD,AEGI,AEGI,False,3.022814719006419,REASONING:,REASONING:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,A,UNKNOWN,UNKNOWN,False,3.85708101792261,REASONING: The bond,REASONING: The bond,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,D,UNKNOWN,UNKNOWN,False,5.399439448025078,REASONING: The overall,REASONING: The overall,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AB,AEGI,AEGI,False,2.6118278349749744,REASONING,REASONING,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,CEH,CEH,False,2.737492772983387,}\text{PhCOOH}$.,}\text{PhCOOH}$.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,BCD,UNKNOWN,UNKNOWN,False,3.0459312149323523,- 2.,- 2.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,ABC,DEI,DEI,False,2.7572836310137063,toluidine). So $,toluidine). So $,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,C,H,H,False,3.4230700659099966,OH on left (,OH on left (,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AC,CH,CH,False,2.708024448947981,COOH}$ (4-,COOH}$ (4-,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,CH,CH,False,3.876114579848945,$Ph-CH,$Ph-CH,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,C,F,F,False,3.091182431904599,$ (formed,$ (formed,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,E,E,False,2.887328964890912,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,A,UNKNOWN,UNKNOWN,False,2.831872845068574,REASONING: The dis,REASONING: The dis,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,AEGI,AEGI,False,3.0285478939767927,"REASONING: 
+1","REASONING: 
+1",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,UNKNOWN,UNKNOWN,False,2.8091289000585675,Let's verify the linkage,Let's verify the linkage,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,ABD,A,A,False,2.87415217095986,$ (usually,$ (usually,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,D,UNKNOWN,UNKNOWN,False,4.936133808922023,carbon aldohex,carbon aldohex,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,CD,UNKNOWN,UNKNOWN,False,2.983707930892706,To determine the correct,To determine the correct,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,E,E,False,3.5711630650330335,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,B,E,E,False,2.8776409989222884,\text{,\text{,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,D,UNKNOWN,UNKNOWN,False,2.8954736969899386,anoic acid (PhCH2CH,anoic acid (PhCH2CH,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,C,E,E,False,5.286523855989799,"REASONING: 
+-","REASONING: 
+-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,AC,UNKNOWN,UNKNOWN,False,2.754926095949486,Let's verify this.,Let's verify this.,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,topdown,0.0,topdown_0p0,BC,UNKNOWN,UNKNOWN,False,2.8812279351986945,Let's analyze the starting,Let's analyze the starting,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

@@ -1,0 +1,15 @@
+model,skill,accuracy
+GPT-4.1,scientific reasoning,87.2340425531915
+GPT-4.1,statistical reasoning,79.24528301886792
+GPT-4.1,numeric commonsense,74.35897435897436
+GPT-4.1,arithmetic reasoning,69.6969696969697
+GPT-4.1,algebraic reasoning,50.2092050209205
+GPT-4.1,geometry reasoning,44.339622641509436
+GPT-4.1,logical reasoning,41.66666666666667
+InternVL2.5-8B,arithmetic reasoning,83.83838383838383
+InternVL2.5-8B,scientific reasoning,77.6595744680851
+InternVL2.5-8B,geometry reasoning,75.94339622641509
+InternVL2.5-8B,algebraic reasoning,75.73221757322176
+InternVL2.5-8B,statistical reasoning,72.64150943396226
+InternVL2.5-8B,numeric commonsense,58.97435897435898
+InternVL2.5-8B,logical reasoning,16.666666666666664

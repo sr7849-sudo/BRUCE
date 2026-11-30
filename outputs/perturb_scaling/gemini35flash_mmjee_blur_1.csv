@@ -1,0 +1,59 @@
+idx,model,model_id,dataset,perturb_type,severity,perturbation,ground_truth,prediction,answer_text,correct,latency_sec,raw_output,reasoning,question_type,metadata
+0,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,C,A,A,False,4.299980442970991,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.3697836473584175,REASONING: Comparing the hybridization of,REASONING: Comparing the hybridization of,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,A,A,False,3.8732090555131435,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AC,A,A,False,3.4005296751856804,+ H_2O$),+ H_2O$),MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AB,B,B,False,4.162506612017751,"gives an aromatic compound.
+
+**(B","gives an aromatic compound.
+
+**(B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,A,A,False,5.543348295614123,can give two possible ketones:,can give two possible ketones:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.5231385082006454,avg}$) is also at the center of,avg}$) is also at the center of,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,C,A,A,False,3.351915931329131,C_2H_5$.,C_2H_5$.,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,D,A,A,False,3.5640078708529472,": has a methyl group (""4-methyl",": has a methyl group (""4-methyl",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,C,H,H,False,3.630773726850748,"Since (O, O, H) beats","Since (O, O, H) beats",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,ABC,A,A,False,3.421187100932002,REASONING: Analyzing,REASONING: Analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,BD,A,A,False,3.339040096849203,"6).
+Looking at the structure","6).
+Looking at the structure",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AC,A,A,False,3.2343950420618057,"center?
+      -","center?
+      -",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,ABC,A,A,False,3.6855450961738825,"](s)$, deflection of the pan is","](s)$, deflection of the pan is",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,A,A,A,True,3.723799768835306,REASONING: The reaction of tertiary butyl,REASONING: The reaction of tertiary butyl,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,A,A,False,2.8988180570304394,IV**:,IV**:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,BC,A,A,False,2.882082788273692,REASONING: By analyzing the reaction pathways,REASONING: By analyzing the reaction pathways,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.1397856399416924,REASONING:,REASONING:,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.520534176379442,REASONING: The,REASONING: The,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.5552052706480026,REASONING: Based on the geometry,REASONING: Based on the geometry,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,D,D,False,3.7124121338129044,REASONING: The reaction of D,REASONING: The reaction of D,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AD,A,A,False,3.4238323476165533,REASONING:,REASONING:,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,ABD,A,A,False,4.11109028570354,REASONING: Analyzing the,REASONING: Analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,A,E,E,False,2.9442789629101753,"E in kcal/mol):**
+-","E in kcal/mol):**
+-",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,D,A,A,False,3.2167302779853344,REASONING: Calculating the overall enthalpy,REASONING: Calculating the overall enthalpy,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AB,A,A,False,3.9661682043224573,"}_4, \text{KOH","}_4, \text{KOH",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,A,A,False,2.848603518679738,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,BCD,A,A,False,4.265463350340724,REASONING: The reaction of,REASONING: The reaction of,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,ABC,A,A,False,3.622403670102358,REASONING: By analyzing,REASONING: By analyzing,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,C,D,D,False,3.685926955193281,REASONING: Treatment of D,REASONING: Treatment of D,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AC,A,A,False,3.6726011727005243,- The carboxylic acid group ($\,- The carboxylic acid group ($\,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.8310216516256332,"(phenylacetic acid).
+     - (","(phenylacetic acid).
+     - (",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,C,A,A,False,3.5020399633795023,p_y} < \pi^*_{2,p_y} < \pi^*_{2,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,5.197777276858687,butyl chloride (4 carbons),butyl chloride (4 carbons),MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,A,A,A,True,3.591609189286828,.7^\circ$).,.7^\circ$).,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,A,A,False,3.6497968062758446,REASONING: By analyzing the,REASONING: By analyzing the,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.710712855681777,REASONING: Aspart,REASONING: Aspart,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,ABD,A,A,False,3.334869470447302,REASONING: Based on,REASONING: Based on,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,D,A,A,False,2.946822941303253,xrightarrow{\text{Cr}_2,xrightarrow{\text{Cr}_2,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,CD,A,A,False,3.763321617618203,To determine the correct sequence of reagents,To determine the correct sequence of reagents,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,A,A,False,3.483721327036619,REASONING: Removing the hydrogen in option,REASONING: Removing the hydrogen in option,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,B,H,H,False,3.283257344737649,\text{H}_{11,\text{H}_{11,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,D,A,A,False,3.366432663053274,REASONING: Analyzing the,REASONING: Analyzing the,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,C,A,A,False,4.038663117215037,text{CH}_2-\text{COOH,text{CH}_2-\text{COOH,MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,AC,A,A,False,3.214899694547057,"Wait, the step (ii","Wait, the step (ii",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,Gemini 3.5 Flash,google/gemini-3.5-flash,mmjee,blur,1,blur_1,BC,A,A,False,3.4943151250481606,membered ring lactone (tetrahydro-2H,membered ring lactone (tetrahydro-2H,MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"

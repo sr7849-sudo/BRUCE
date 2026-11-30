@@ -1,0 +1,1 @@
+id,question_type,question,options,ground_truth,internvl_pred,internvl_raw,internvl_correct,llava_pred,llava_raw,llava_correct,qwen_pred,qwen_raw,qwen_correct,molmo_pred,molmo_raw,molmo_correct,num_models_correct,all_failed,all_correct,only_internvl_correct,only_llava_correct

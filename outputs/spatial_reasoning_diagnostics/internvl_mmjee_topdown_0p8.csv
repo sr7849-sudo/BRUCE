@@ -1,0 +1,213 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata
+0,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,C,A,False,6.6219337824732065,125,18.876661124405583,"REASONING: The image shows two diagrams of a reaction coordinate, indicating the energy changes during a chemical reaction. In the first diagram, the reaction proceeds from reactants to products, with the energy of the products being lower than that of the reactants, indicating an exothermic reaction. In the second diagram, the reaction proceeds from reactants to products, but the energy of the products is higher than that of the reactants, indicating an endothermic reaction. The correct answer is the one that correctly identifies the type of reaction based on the energy changes shown in the diagrams.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+1,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,3.654471006244421,74,20.249168723340716,"REASONING: The image shows a sequence of elements: C, I, III, and W. The correct order based on the periodic table is Carbon (C), Iodine (I), Phosphorus (P), and Tungsten (W). The correct sequence is C > I > P > W.
+FINAL_ANSWER: (C)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+2,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,A,False,3.6533746495842934,74,20.25524538207989,"REASONING: The image shows four different organic compounds labeled S, U, U, and T. The correct answer is the one that correctly identifies the compound with the given structure. The compound labeled T has a bromine (Br) atom attached to a carbon atom, which is the correct structure for the compound in question.
+
+FINAL_ANSWER: T",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+3,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AC,AC,True,4.2743966486305,87,20.3537498158657,"REASONING: The reaction shown in the image is a nucleophilic substitution reaction where a bromo compound reacts with zinc to form a new compound. The correct product is formed when the bromo compound undergoes a substitution reaction with zinc, resulting in the formation of a new compound with the bromo group replaced by a different group. The correct answer is option C.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+4,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AB,AB,True,3.503388775512576,71,20.26609221798745,"REASONING: The image shows a reaction of benzene with chlorine gas in the presence of ultraviolet light and heat. This reaction is known as the chlorination of benzene. The product formed is chlorobenzene. The other options are not relevant to the reaction shown in the image.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+5,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,A,False,4.227918349206448,86,20.34097938909857,"REASONING: The image shows two chemical structures labeled R and S. The structure labeled R has a higher priority substituent (methoxy group) on the chiral center compared to the structure labeled S. According to the Cahn-Ingold-Prelog priority rules, the molecule with the higher priority substituent is assigned the R configuration. Therefore, the correct answer is R.
+
+FINAL_ANSWER: R",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+6,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,5.910997616127133,121,20.470317847848975,"REASONING: The image shows a question related to the periodic table, specifically focusing on the electron configuration of an element. The correct answer is option (B) 1s² 1p⁶ 1s² 2p⁶, which represents the electron configuration of an element with an atomic number of 12 (Magnesium, Mg). The configuration shows the distribution of electrons in the different orbitals, with the 1s and 2s orbitals being filled first, followed by the 2p orbitals.
+FINAL_ANSWER: B",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+7,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,C,B,False,3.311289619654417,67,20.233808484258304,"REASONING: To determine which option represents identical molecules, we need to compare the molecular formulas of the given options. The molecular formula is the same for identical molecules. In the image, option (B) Q and S have the same molecular formula, indicating they are identical molecules.
+        
+FINAL_ANSWER: (B)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+8,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,D,A,False,4.943870132789016,101,20.42933921951996,"REASONING: The image shows two structural formulas of the same molecule, which is 2-butanol. The structural formula on the left is the Fischer projection, and the one on the right is the standard line-angle formula. Both representations depict the same molecule with the hydroxyl group (-OH) attached to the second carbon atom in a butane chain. The correct answer is the one that correctly identifies the structural formula of 2-butanol.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+9,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,C,A,False,10.632442567497492,220,20.691388512412193,"REASONING: The given structure is a cyclohexane derivative with multiple hydroxyl groups. To determine the correct option, we need to consider the number of chiral centers and the stereochemistry of the compound.
+
+1. **Chiral Centers**: A chiral center is a carbon atom bonded to four different groups. In the given structure, there are three chiral centers (marked as ""R"" or ""S"").
+
+2. **Stereochemistry**: The stereochemistry of the compound is determined by the configuration of the chiral centers. The given structure has three chiral centers, and the configuration is given as ""R"" for two of them and ""S"" for one.
+
+3. **Option Analysis**:
+   - Option (A) has 2 chiral centers, which is incorrect.
+   - Option (B) has 3 chiral centers, but the configuration is incorrect.
+   - Option (C) has 3 chiral centers, but the configuration is incorrect.
+   - Option (D) has 3 chiral centers and",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+10,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,ABC,ABCDHI,False,10.625184327363968,220,20.705523144046992,"REASONING: 
+To determine the correct answer, we need to analyze the given statements about the acidity of compounds.
+
+(A) The conjugate base of Compound IV is anion. This statement is true if Compound IV is a strong acid, as its conjugate base would be an anion. However, without knowing the specific compound, we cannot confirm this.
+
+(B) The conjugate base of Compound IV is anion. This statement is true if Compound IV is a strong acid, as its conjugate base would be an anion. However, without knowing the specific compound, we cannot confirm this.
+
+(C) Compound H becomes more acidic when it has a -NO2 substituent. This statement is true because the -NO2 group is a strong electron-withdrawing group, which increases the acidity of the compound.
+
+(D) The acidity of compounds follows the order I > IV > V > III. This statement is true if we consider the order of acidity based on the given compounds. Without knowing the specific compounds, we cannot confirm this.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+11,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,BD,AB,False,4.0854818150401115,83,20.315841253887726,"REASONING: The image shows two structural formulas of a compound. The compound is a cyclohexane derivative with a hydroxyl group (-OH) and a methyl group (-CH3) attached to the ring. The correct answer is B because it correctly identifies the compound as a cyclohexane derivative with a hydroxyl group and a methyl group.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+12,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AC,ABCD,False,10.633070841431618,220,20.690165924858974,"REASONING: 
+To determine the correct options, we need to analyze the given statements about the crystal structure and bonding in the material.
+
+(A) The statement about the crystal structure being face-centered cubic (FCC) is correct. This is a common structure for many metals, including aluminum.
+
+(C) The ratio of the M-X bond length to the cubic unit cell edge length being 0.866 is correct. This is a characteristic of the FCC structure, where the bond length is approximately 0.866 times the edge length of the unit cell.
+
+(D) The ratio of the ionic radii of cation M to anion X being 0.414 is correct. This is a typical ratio for the FCC structure, where the cation radius is about 0.414 times the anion radius.
+
+(B) The statement about the coordination number being 12 is incorrect. In the FCC structure, the coordination number is 12, but this is not a unique feature of the material described in the question.
+
+Therefore, the correct options are A, C, and D.",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+13,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,ABC,AB,False,8.427996281534433,173,20.526824433826512,"REASONING: To determine the correct answer, we need to consider the molecular geometry and the polarity of the molecules. The deflection of the pan indicates the direction of the dipole moment. 
+
+- For H₂O, the molecule is bent with a polar bond, resulting in a net dipole moment pointing upwards.
+- For KF, the molecule is linear with a polar bond, resulting in a net dipole moment pointing upwards.
+- For O₂, the molecule is linear with nonpolar bonds, resulting in no net dipole moment.
+- For CH₄, the molecule is tetrahedral with nonpolar bonds, resulting in no net dipole moment.
+
+Therefore, the correct options are A and B, as they both have a net dipole moment pointing upwards.
+
+FINAL_ANSWER: AB",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+14,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,A,AB,False,4.469638703390956,91,20.35958743845706,"REASONING: The image shows two graphs. The left graph represents the first-order reaction, where the concentration of the reactant decreases exponentially over time. The right graph represents the second-order reaction, where the natural logarithm of the concentration of the reactant decreases linearly over time. The correct answer is the one that matches the characteristics of a second-order reaction, which is represented by the right graph.
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+15,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,ABCDI,False,10.646211851388216,220,20.664627293821233,"REASONING: 
+To answer this question, we need to analyze the given statements in the context of the periodic table and the properties of elements.
+
+(A) The magnitude of ρx, difference between I and II is more than that between III and IV.
+This statement is incorrect because the difference in electronegativity between groups I and II is generally less than the difference between groups III and IV.
+
+(B) The magnitude of ρx, difference between I and II is more than that between III and IV.
+This statement is correct because the difference in electronegativity between groups I and II is generally more than the difference between groups III and IV.
+
+(C) Resonance effect is more in III than IV.
+This statement is incorrect because the resonance effect is generally more in groups IV and V than in groups III and IV.
+
+(D) Steric effect makes compound IV more basic than III.
+This statement is correct because the steric effect can make compound IV more basic than III due to the larger size of the atom in group IV.
+
+Therefore, the correct options are B and",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+16,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,BC,AC,False,4.139711160212755,84,20.291270755151654,"REASONING: The image shows two structural formulas of organic compounds. The left structure has a double bond between two carbon atoms, indicating it is an alkene. The right structure has a carbonyl group (C=O) attached to a carbon chain, indicating it is a ketone. The correct answer is the option that correctly identifies the functional group in the right structure.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+17,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,D,False,2.6440812405198812,53,20.04476987612495,"REASONING: The correct answer is option (D). The image shows a structure with a double bond between two carbon atoms, which is characteristic of an alkene. The other options do not show this double bond.
+FINAL_ANSWER: (D)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+18,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,3.8500385247170925,78,20.2595375342982,"REASONING: The image shows two molecular structures of a compound. The left structure has a hydrogen atom (H) attached to the carbon atom (C) in the middle, while the right structure has a methyl group (Me) attached to the same carbon atom. The correct answer is the one that correctly identifies the difference between the two structures.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+19,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,3.707701427862048,75,20.22816601045647,"REASONING: The image shows a question with multiple-choice options, but the question itself is not visible. Without the context of the question, it is impossible to determine the correct answer. The options provided are numerical values, but without knowing what they pertain to, it is not possible to select the correct option.
+
+FINAL_ANSWER: Cannot be determined.",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+20,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,A,False,4.138887025415897,84,20.295311151083965,"REASONING: The image shows two structures of ethanol (CH₃CH₂OH). The correct structure has the hydroxyl group (-OH) attached to the carbon atom, which is bonded to three hydrogen atoms. The incorrect structure has the hydroxyl group attached to a carbon atom bonded to only two hydrogen atoms. The correct structure is on the left.
+FINAL_ANSWER: A",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+21,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AD,A,False,10.626746069639921,220,20.702480190858132,"REASONING: The image shows two chemical structures. The first structure is a benzene ring with a bromine (Br) atom and a nitro (NO2) group attached. The second structure is a benzene ring with a methylsulfonate (MeSO2) group attached. Both structures are aromatic compounds, and the presence of the nitro group in the first structure makes it a nitrobenzene derivative. The second structure is a sulfonate benzene derivative. Both structures are aromatic, and the presence of the nitro group in the first structure makes it a nitrobenzene derivative. The second structure is a sulfonate benzene derivative. Both structures are aromatic, and the presence of the nitro group in the first structure makes it a nitrobenzene derivative. The second structure is a sulfonate benzene derivative. Both structures are aromatic, and the presence of the nitro group in the first structure makes it a nitrobenzene derivative. The second structure",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+22,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,ABD,ABHI,False,5.6212847251445055,115,20.457956787990973,"REASONING: The image shows two diagrams labeled I, II, III, and S. The diagram on the left shows a magnetic field (H) and a current (I) in a loop, which is a representation of a solenoid. The diagram on the right shows a magnetic field (T) and a current (I) in a loop, which is a representation of a current-carrying straight conductor. The correct answer is the one that correctly identifies the solenoid and the current-carrying straight conductor.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+23,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,A,A,True,6.681856155395508,137,20.503284837907557,"REASONING: The given structure is a compound with the molecular formula C4H8S. The structure shows a sulfur atom (S) bonded to a carbon chain. The sulfur atom is bonded to three carbon atoms, indicating a tertiary sulfur compound. The structure also shows a double bond between two carbon atoms, indicating the presence of an alkene group. The correct option should reflect these features.
+
+Option (B) P-i -i -ii -R -iii -S -iv matches the given structure, where P represents the sulfur atom, and the other groups represent the carbon chain and double bond.
+
+FINAL_ANSWER: B",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+24,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,D,A,False,10.33583571948111,213,20.60791268175199,"REASONING: The question involves the enthalpy change (ΔH) of a reaction. The propagation step involving CH₃ formation is exothermic with ΔH⁰ = -2 kcal mol⁻¹. The propagation step involving CHCl formation is endothermic with ΔH⁰ = +27 kcal mol⁻¹. The overall reaction is the sum of these two steps. Since the exothermic step has a negative ΔH and the endothermic step has a positive ΔH, the overall reaction will be exothermic if the absolute value of the exothermic step is greater than the endothermic step. In this case, the absolute value of -2 kcal mol⁻¹ (exothermic) is less than the absolute value of +27 kcal mol⁻¹ (endothermic), so the overall reaction is endothermic. Therefore, option (D) is correct.
+FINAL_ANSWER: D",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+25,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AB,AB,True,6.3872758485376835,131,20.509525986730544,"REASONING: The image shows a reaction sequence where a compound is converted into another compound. The first reaction involves the addition of hydrogen bromide (HBr) to a benzene ring, followed by the addition of sodium hydroxide (NaOH) to form a hydroxyl group. The second reaction involves the conversion of a benzene ring into a cyclohexene ring using sodium amide (NaNH2) and potassium hydroxide (KOH) in the presence of heat. The correct answer is the one that correctly identifies the sequence of reactions and the reagents used.
+
+FINAL_ANSWER: B",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+26,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,ABCD,False,10.610668459907174,220,20.73384922272132,"REASONING: 
+To determine the correct options, we need to identify the correct combinations of reagents and products in the given reactions.
+
+(A) The reaction between potassium nitrate (KNO₃) and lithium aluminum hydride (LiAlH₄) is not typical. Lithium aluminum hydride is usually used for the reduction of esters and carboxylic acids, not nitrates.
+
+(B) Benzenamine (C₆H₅NH₂) reacts with potassium cyanide (KCN) to form cyanobenzene (C₆H₅CN). This is a substitution reaction where the hydrogen atom in benzenamine is replaced by a cyanide group.
+
+(C) The reaction between silver nitrate (AgNO₃) and phenylmethanamine (C₆H₅CH₂NH₂) is not typical. Silver nitrate is usually used for precipitating halides, not amines.
+
+(D) The reaction between lithium aluminum hy",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+27,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,BCD,ABCD,False,8.64271761663258,178,20.595373804351283,"REASONING: 
+To determine the correct answer, we need to analyze the given statements:
+
+(C) Treating Q with a solution of NaNO2 in aq HCl produces N2. This statement is incorrect because nitrite (NO2-) does not react with hydrochloric acid (HCl) to produce nitrogen gas (N2). Instead, nitrite reacts with acid to form nitrous acid (HNO2).
+
+(D) P is more acidic than CH3CH2COOH. This statement is incorrect because P (phosphoric acid, H3PO4) is not more acidic than acetic acid (CH3CH2COOH). Acetic acid is a stronger acid than phosphoric acid.
+
+The correct answer is (A) and (B), as they are the only correct statements.
+
+FINAL_ANSWER: AB",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+28,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,ABC,AC,False,3.7457114718854427,76,20.289870314475827,"REASONING: The image shows a chemical reaction where a nitrobenzene (Q) is reduced to an aniline (T) using hydrogen gas (H2) in the presence of a palladium catalyst (Pd) and ethanol as a solvent. The correct option is the one that correctly represents this reaction mechanism.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+29,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,C,A,False,8.314980642870069,171,20.565291411307026,"REASONING: The image shows three different structures of alcohols. The first structure has a hydroxyl group (-OH) attached to a carbon atom that is also bonded to a carbonyl group (C=O). This structure is an aldehyde, specifically formaldehyde. The second structure has a hydroxyl group attached to a carbon atom that is also bonded to two other carbon atoms. This structure is an alcohol, specifically ethanol. The third structure has a hydroxyl group attached to a carbon atom that is also bonded to a carbonyl group and a hydrogen atom. This structure is an aldehyde, specifically acetaldehyde. Therefore, the correct answer is option C, which includes both aldehydes and alcohols.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+30,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AC,ABCD,False,10.616137888282537,220,20.723167155055787,"REASONING: 
+To determine the correct answer, we need to analyze the given statements and their implications:
+
+(A) The statement ""Compound S decolorizes bromine water"" suggests that compound S is likely a reducing agent. This is because reducing agents can cause bromine water to lose its color, indicating the reduction of bromine.
+
+(B) The statement ""Compound P reacts with hydrochloric acid to give the corresponding oxides"" suggests that compound P is likely an acidic oxide. This is because acidic oxides react with hydrochloric acid to form the corresponding oxides.
+
+(C) The statement ""Compounds P and S react with hydrochloric acid to give the corresponding oxides"" suggests that both compounds P and S are likely acidic oxides. This is because both compounds react with hydrochloric acid to form the corresponding oxides.
+
+(D) The statement ""Compound R reacts with diethylaluminum chloride to give the corresponding tertiary alcohol"" suggests that compound R is likely an alcohol. This is because al",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+31,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,ACD,False,8.184958629310131,168,20.52545499721846,"REASONING: The image shows three chemical structures labeled Q, R, and S. To determine the correct answer, we need to identify the functional groups present in each structure.
+
+- Structure Q has a carbonyl group (C=O) and a chlorine atom (Cl) attached to a benzene ring.
+- Structure R has an amine group (NH2) and a carbonyl group (C=O) attached to a benzene ring.
+- Structure S has an amine group (NH2), a sulfonic acid group (SO3H), and a carbonyl group (C=O) attached to a benzene ring.
+
+Based on the presence of these functional groups, the correct answer is option D, which includes structures Q and S.
+
+FINAL_ANSWER: D",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+32,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,C,C,True,4.513548418879509,92,20.383075899923337,"REASONING: The image shows two molecular structures labeled (C) and (D). Both structures have the same molecular formula, but the arrangement of atoms is different. The structure labeled (C) has a hexagonal ring with alternating double bonds, while the structure labeled (D) has a different arrangement of double bonds. The correct answer is (C) because it represents the correct molecular structure for the given formula.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+33,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,10.6385975535959,220,20.67941746002403,"REASONING: 
+To determine the correct statement, we need to analyze the given options and their descriptions:
+
+(A) P is a primary alcohol with four carbons.
+- This statement is incorrect because P is actually a primary amine with four carbons, not an alcohol.
+
+(B) Q undergoes Kolbe's electrolysis to give an eight-carbon product.
+- This statement is correct. Q is a primary amine with six carbons, and Kolbe's electrolysis of aniline (a primary amine) typically results in an eight-carbon product.
+
+(C) R has six carbons and it undergoes Cannizzaro reaction.
+- This statement is incorrect because R is a primary alcohol with six carbons, and the Cannizzaro reaction typically involves aldehydes, not alcohols.
+
+(D) S is a primary amine with six carbons.
+- This statement is incorrect because S is a primary alcohol with six carbons, not an amine.
+
+Based on the analysis, the correct statement is (B).
+
+FINAL_ANSWER: B",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+34,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,A,A,True,3.4566927328705788,70,20.250570533606307,"REASONING: The given image shows the structure of a compound with multiple hydroxyl groups (-OH) attached to a carbon chain. The correct answer is option (D) because it matches the structure shown in the image, which has a central carbon atom bonded to multiple hydroxyl groups.
+FINAL_ANSWER: (D)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+35,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,ABCD,False,10.619647156447172,220,20.716319173225855,"REASONING: 
+(A) P and Q are monomers of polymers dacron and glyptal, respectively. This is correct as dacron is a polyester made from terephthalic acid (P) and ethylene glycol (Q), and glyptal is a polyester made from adipic acid (P) and hexane-1,6-diol (Q).
+
+(B) P, Q, and R are dicarboxylic acids. This is incorrect as P and Q are dicarboxylic acids, but R is a diol, not a dicarboxylic acid.
+
+(C) Compounds Q and R are the same. This is incorrect as Q is ethylene glycol and R is hexane-1,6-diol, which are different compounds.
+
+(D) R does not undergo aldol condensation and S does not undergo Cannizzaro reaction. This is incorrect as R (hexane-1,6-diol) can undergo aldol condensation, and S (adipic",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+36,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,4.756812585517764,97,20.39180612146019,"REASONING: The image shows two chemical structures. The left structure has a hydroxyl group (-OH) attached to a carbon atom, which is a characteristic of alcohols. The right structure has a methoxy group (-OCH3) attached to a carbon atom, which is a characteristic of ethers. Therefore, the correct answer is option C, which identifies the left structure as an alcohol and the right structure as an ether.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+37,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,ABD,ACD,False,6.201542723923922,127,20.478775307000205,"REASONING: The image shows a multiple-choice question with two options. Option (C) states that a substance reacts with aqueous NaOH to produce ClCH₂OH and ClCOONa. This reaction is consistent with the hydrolysis of an alkyl chloride, where the chlorine atom is replaced by a hydroxyl group, and the carboxylate anion is formed. Option (D) mentions that a substance on heating gives P, but the image does not provide enough information to determine what P is, making it an incomplete statement.
+
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+38,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,D,A,False,6.528780914843082,134,20.524505531400674,"REASONING: The image shows two chemical structures. The left structure is benzene, which is a simple aromatic hydrocarbon with the formula C6H6. The right structure is a chlorinated derivative of benzene, specifically 1,2,4,5-tetrachlorobenzene. This compound has four chlorine atoms attached to the benzene ring at the 1, 2, 4, and 5 positions. The correct answer is the one that correctly identifies the structure on the right as 1,2,4,5-tetrachlorobenzene.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+39,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,CD,ACI,False,8.362543432042003,172,20.567905135292108,"REASONING: The correct answer is option (C). The image shows a series of chemical reactions and reagents. The question asks for the correct sequence of reagents and conditions for a specific chemical reaction. The correct sequence is: (i) NaBH₄, (ii) SnCl₂/AC, (iii) H₂O₂, (iv) Lindlar's catalyst, H₂. This sequence is used to perform a reduction reaction, where NaBH₄ is used to reduce an aldehyde or ketone to an alcohol, followed by the use of Lindlar's catalyst and H₂ to reduce a double bond to a single bond. The other options do not follow the correct sequence for this type of reaction.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+40,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,A,False,3.7910009007900953,77,20.311258692645566,"REASONING: The image shows a chemical structure with a double bond between two carbon atoms. The presence of a double bond indicates that the compound is an alkene. The structure also has a hydroxyl group (-OH) attached to one of the carbon atoms, which is characteristic of alcohols. Therefore, the compound is an alcohol.
+
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+41,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,B,ACD,False,6.726408580318093,138,20.51614890058819,"REASONING: The image shows two statements about the relative reactivity and pKa values in different conditions. For the first statement, it is given that the relative reactivity toward S2 reaction in P and R follows the order P > Q. This means that P is more reactive than Q. For the second statement, it is given that the pKa value of the conjugate acids of the leaving groups in P and R follows the order R > Q > P. This means that the conjugate acid in R has a higher pKa value compared to P and Q. Therefore, the correct options are C and D.
+FINAL_ANSWER: CD",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+42,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,D,D,True,3.2636085115373135,66,20.223013810229,"REASONING: To determine the product with the highest number of unsaturated carbon atoms, we need to count the number of double or triple bonds in each product. In the image, product S has the most double bonds, indicating it has the highest number of unsaturated carbon atoms.
+FINAL_ANSWER: (D)",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+43,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,C,A,False,4.848195243626833,99,20.419969705250605,"REASONING: The image shows a chemical reaction where a hydroxyl group (-OH) is being removed from a molecule. The product of this reaction is a ketone, which is characterized by a carbonyl group (C=O) bonded to two carbon atoms. The given structure is a ketone, and the reaction is likely a dehydration reaction where water (H₂O) is removed to form the ketone.
+FINAL_ANSWER: C",MCQ-Single,"{'subject': 'Chemistry', 'question_type': 'MCQ-Single'}"
+44,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,AC,ACD,False,5.186196388676763,106,20.438871198829684,"REASONING: The image shows two options for a chemistry question. Option (C) states ""Z reacts with Hinsberg's reagent,"" which is a common test for amines. Option (D) states ""Z is an aromatic primary amine,"" which describes a specific type of amine. Since the question is asking for the correct option, and both options are related to the properties of Z, the correct answer would be both (C) and (D).
+
+FINAL_ANSWER: CD",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
+45,InternVL2.5-8B,mmjee,topdown,0.8,topdown_0p8,BC,AC,False,4.513947710394859,92,20.381272868566807,"REASONING: The image shows a chemistry question with multiple-choice options. The correct answer is option (C), which states that ""Q gives effervescence with an NaHCO₃."" This indicates that the substance Q reacts with sodium bicarbonate to produce a fizzy or effervescent reaction, typically involving carbon dioxide gas. The other options are not supported by the information in the image.
+FINAL_ANSWER: C",MCQ-Multiple,"{'subject': 'Chemistry', 'question_type': 'MCQ-Multiple'}"
