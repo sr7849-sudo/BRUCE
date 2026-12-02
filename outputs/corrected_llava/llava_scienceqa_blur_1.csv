@@ -1,0 +1,1320 @@
+idx,model,dataset,perturb_type,severity,perturbation,ground_truth,prediction,correct,latency_sec,output_tokens_est,tokens_per_sec_est,raw_output,question_type,metadata,corrected_prediction,corrected_correct
+0,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,1.0099409837275743,3,2.9704706001011565,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. carbon tetrachloride
+B. acetaldehyde
+C. bromine
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,1
+1,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4776564328931272,3,6.280664916055327,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,0
+2,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5274513522163033,3,5.687728332469466,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",A,1
+3,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.45178357139229774,3,6.640347701787072,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethane is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",B,1
+4,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.47729430673643947,3,6.2854300955586115,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+5,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4766051582992077,3,6.294518529144058,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+6,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5034467210061848,3,5.958922513199059,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Beryllium is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+7,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.4774866821244359,3,6.28289774837779,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,1
+8,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5036536939442158,3,5.956473735964056,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. acetaldehyde
+B. hydrazine
+C. ozone
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",B,0
+9,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5049593527801335,3,5.9410722536042275,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. cyclopropane
+B. chloroform
+C. nitrogen
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,1
+10,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4790163137950003,3,6.2628347169066965,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,0
+11,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.4755040081217885,3,6.3090950838665165,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,1
+12,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.5054197390563786,3,5.9356605375188085,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. fluoromethanol
+B. tetraphosphorus
+C. methane
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,0
+13,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.6842253901995718,3,4.384520134695634,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,1
+14,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.47855995362624526,3,6.268807026722082,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,1
+15,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4770514750853181,3,6.288629543517219,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+16,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4770105220377445,3,6.289169444699625,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",B,1
+17,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.4774900828488171,3,6.282853001053552,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,1
+18,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.47754640877246857,3,6.282111947426198,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+19,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.5053016659803689,3,5.9370475143387935,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. carbon tetrachloride
+B. nitrogen
+C. fluoromethanol
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",B,1
+20,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.5043428707867861,3,5.948334305429823,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. silane
+B. nitrogen
+C. ethane
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,0
+21,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.4777371920645237,3,6.279603199900787,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+22,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.47933472599834204,3,6.258674444568359,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+23,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6837265002541244,3,4.387719356913873,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+24,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4774620020762086,3,6.283222511853759,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+25,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.7372529893182218,3,4.069159492692277,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Silicon carbide is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+26,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.47931105038151145,3,6.258983592412748,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,1
+27,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5053317192941904,3,5.936694423596001,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. propane
+B. hydrazine
+C. iodine
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,1
+28,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6826742780394852,3,4.394482253843586,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+29,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.4798071379773319,3,6.252512233658626,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",C,0
+30,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5009084497578442,3,5.989118373727374,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. He2O2
+B. HO3
+C. H2O2
+D. CH2O2
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",C,1
+31,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.5101208672858775,3,5.880959185146931,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethane is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",B,1
+32,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5059071471914649,3,5.929941920477799,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. oxygen
+B. fluoromethane
+C. carbon tetrachloride
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",A,1
+33,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4845392289571464,3,6.191449155637563,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Ethanol is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",B,1
+34,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.4271904961206019,3,7.0226281418794905,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. BF3
+B. BFe3
+C. HB3F
+D. B2F3
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",C,0
+35,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6821045451797545,3,4.398152777605978,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,0
+36,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.4808608330786228,3,6.238811301791941,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,1
+37,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.683020249940455,3,4.3922563061073765,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+38,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.4783999309875071,3,6.270903914654498,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",C,1
+39,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.47928548604249954,3,6.259317436818819,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+40,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.687049204017967,3,4.366499491529208,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Nickel is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+41,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.5288889710791409,3,5.672268026082722,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen fluoride is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",B,1
+42,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6840212810784578,3,4.385828457369146,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+43,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.481365738902241,3,6.2322673957675665,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which of the following statements is true?
+
+Options:
+A. A flavorant might be both found in nature and made in a chemical factory.
+B. A substance's chemical structure depends only on the number and types of atoms in each molecule of the substance.
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Chemical reactions', 'grade': 'grade7'}",A,1
+44,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.4523515463806689,3,6.632010046176343,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Iodine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",A,1
+45,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.48001543432474136,3,6.249799038691809,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,1
+46,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.47996704606339335,3,6.250429117176858,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",C,0
+47,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.507877969648689,3,5.9069307575502235,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. tetraphosphorus
+B. fluoromethane
+C. chloromethane
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,0
+48,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5090007199905813,3,5.893901289678948,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. bromine
+B. hydrazine
+C. trichlorofluoromethane
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",B,0
+49,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.47977268183603883,3,6.252961274325417,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,1
+50,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.7363123837858438,3,4.074357658600169,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Potassium bromide is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",B,1
+51,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.45751950796693563,3,6.557097452152371,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Chloroform is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",A,1
+52,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4812025399878621,3,6.234381057248102,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+53,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.684377902187407,3,4.383543054811395,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the right than to the left
+B. to the left than to the right
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+54,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.4802368660457432,3,6.246917327905113,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",C,1
+55,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.47997403983026743,3,6.250338041325914,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",B,0
+56,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4810730102472007,3,6.236059675138378,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+57,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4795698821544647,3,6.255605515764499,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+58,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4794133808463812,3,6.257647616559314,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,0
+59,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5085241761989892,3,5.899424531639334,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. bromomethane
+B. trichlorofluoromethane
+C. tetraphosphorus
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",A,0
+60,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.4795835819095373,3,6.255426818522496,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of yellow particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+61,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5049913949333131,3,5.940695287285373,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Phosphine is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",B,0
+62,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.48027010494843125,3,6.246484986447623,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+63,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4792614709585905,3,6.259631081963624,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+64,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.6855136440135539,3,4.376280510531581,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,1
+65,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4806078700348735,3,6.242095036401124,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",B,1
+66,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5036172033287585,3,5.95690532446251,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrogen peroxide is ().
+
+Options:
+A. a compound
+B. an elementary substance
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",B,0
+67,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.42969233077019453,3,6.981739689472005,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. PCl5N
+B. PCl5
+C. P2Cl6
+D. Cl6
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",B,1
+68,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6870838501490653,3,4.366279311250206,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the text to describe the diagram.
+Solute particles moved in both directions across the permeable membrane. But more solute particles moved across the membrane (). When there was an equal concentration on both sides, the particles reached equilibrium.
+
+Options:
+A. to the left than to the right
+B. to the right than to the left
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+69,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.47865339927375317,3,6.2675831918290195,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+70,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.48008172400295734,3,6.248936066521707,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,1
+71,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.48333222698420286,3,6.2069107593316994,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Hydrazine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade8'}",B,1
+72,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5074337772093713,3,5.912101509084555,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. oxygen
+B. bromomethane
+C. methane
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,0
+73,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.48158026998862624,3,6.229491087894553,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of purple particles?
+
+Options:
+A. Solution A
+B. neither; their concentrations are the same
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,0
+74,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.3857244858518243,3,7.77757210143109,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Iodine is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",A,1
+75,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.47977024083957076,3,6.252993088421178,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of pink particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",B,0
+76,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.48103540018200874,3,6.236547245514351,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,1
+77,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.47943350160494447,3,6.257384996995922,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,0
+78,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.3844370278529823,3,7.803618753257218,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Oxygen is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+79,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6904198857955635,3,4.345181912805324,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Gold is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+80,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.6901603257283568,3,4.3468160776033695,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Silver is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+81,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.48566983081400394,3,6.17703594018156,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Select the chemical formula for this molecule.
+
+Options:
+A. H3S2
+B. He2S2
+C. H2S
+D. H2SN
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade5'}",C,1
+82,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.5067741698585451,3,5.919796584812885,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Magnesium is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",A,1
+83,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4805888021364808,3,6.242342698505156,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution A
+B. Solution B
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",B,1
+84,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.4804921639151871,3,6.243598179739592,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",B,1
+85,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.4804387129843235,3,6.244292807640355,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade8'}",C,0
+86,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.48131832713261247,3,6.232881298894405,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. Solution B
+B. Solution A
+C. neither; their concentrations are the same
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",B,0
+87,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.48087392188608646,3,6.238641488882123,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution B
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade6'}",C,0
+88,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5072725783102214,3,5.913980231285746,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. acetaldehyde
+B. chloroform
+C. oxygen
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",C,1
+89,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.45590857695788145,3,6.5802666403381815,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Carbon tetrachloride is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",B,1
+90,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.48193464195355773,3,6.224910473003721,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of green particles?
+
+Options:
+A. neither; their concentrations are the same
+B. Solution A
+C. Solution B
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
+91,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,C,A,False,0.5092874779365957,3,5.890582686530315,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Look at the models of molecules below. Select the elementary substance.
+
+Options:
+A. fluoromethanol
+B. dichloromethane
+C. chlorine
+
+Output only the correct option letter.
+
+Answer: [/INST] A ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade6'}",A,0
+92,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,B,A,False,0.7410824312828481,3,4.048132668327949,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Complete the statement.
+Calcium oxide is ().
+
+Options:
+A. an elementary substance
+B. a compound
+
+Output only the correct option letter.
+
+Answer: [/INST] B ",MCQ,"{'topic': 'chemistry', 'category': 'Atoms and molecules', 'grade': 'grade7'}",B,1
+93,LLaVA-NeXT-Mistral-7B,scienceqa,blur,1,blur_1,A,A,True,0.48308205185458064,3,6.2101251505470385,"[INST]  
+Answer the visual multiple-choice question using the image.
+
+Question:
+Which solution has a higher concentration of blue particles?
+
+Options:
+A. Solution B
+B. neither; their concentrations are the same
+C. Solution A
+
+Output only the correct option letter.
+
+Answer: [/INST] C ",MCQ,"{'topic': 'chemistry', 'category': 'Solutions', 'grade': 'grade7'}",C,0
